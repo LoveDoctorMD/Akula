@@ -15,9 +15,9 @@ Get these from the SPT Forge (<https://sp-mod.com/>). Use the SPT 4.1 builds, no
 |---|---|---|---|
 | WTT-ServerCommonLib and WTT-ClientCommonLib | Required | 3.0.7 | Registers Akula's trader, items, tasks and text, and loads the card models |
 | WTT-ContentBackport | Required | 2.0.7 | Two of Akula's task and weekly rewards are items it adds |
+| SCOURGE | Required | 1.0.4 | Scourge and his guards carry cards, and The Wall asks for his card |
+| WTT Black Division | Required | 0.0.1 | Wedge and Black Division carry cards, and The Wall asks for their cards |
 | BigBrain | Recommended | 1.5.0 | Lets the debt collectors hunt you down instead of patrolling |
-| SCOURGE | Optional | 1.0.4 | Adds Scourge and his guards as card carriers, and his card to the collection |
-| WTT Black Division | Optional | 0.0.1 | Adds Wedge and Black Division as card carriers, and their cards to the collection |
 
 Works alongside Fika, SAIN, QuestingBots, Looting Bots, UIFixes and large mod lists. MoreBotsAPI is not needed.
 
