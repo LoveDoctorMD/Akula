@@ -1,0 +1,45 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <LangVersion>14.0</LangVersion>
+    <AssemblyName>Akula.Server</AssemblyName>
+    <RootNamespace>Akula.Server</RootNamespace>
+    <Version>$(AkulaVersion)</Version>
+    <AppendTargetFrameworkToOutputPath>false</AppendTargetFrameworkToOutputPath>
+    <CopyLocalLockFileAssemblies>false</CopyLocalLockFileAssemblies>
+    <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Compile Include="src\**\*.cs" />
+    <Compile Include="..\shared\AkulaIds.g.cs" Link="Shared\AkulaIds.g.cs" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Reference Include="SPTarkov.Server.Core"><HintPath>$(SptRuntime)\SPTarkov.Server.Core.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="SPTarkov.DI"><HintPath>$(SptRuntime)\SPTarkov.DI.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="SPTarkov.Common"><HintPath>$(SptRuntime)\SPTarkov.Common.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="SPTarkov.Reflection"><HintPath>$(SptRuntime)\SPTarkov.Reflection.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="SemanticVersioning"><HintPath>$(SptRuntime)\SemanticVersioning.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="0Harmony"><HintPath>$(SptRuntime)\0Harmony.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="WTT-ServerCommonLib"><HintPath>$(SptServerMods)\WTT-ServerCommonLib\WTT-ServerCommonLib.dll</HintPath><Private>false</Private></Reference>
+  </ItemGroup>
+
+  <!-- Lay the build out exactly as it ships: user/mods/Akula -->
+  <Target Name="StageMod" AfterTargets="Build">
+    <PropertyGroup>
+      <StageDir>$(MSBuildThisFileDirectory)..\dist\SPT_Runtime\user\mods\Akula</StageDir>
+    </PropertyGroup>
+    <ItemGroup>
+      <ModDb Include="$(MSBuildThisFileDirectory)db\**\*" />
+      <!-- Card models (tools/cards/build_cards.ps1). SPT serves any mod folder's bundles.json. -->
+      <ModBundles Include="$(MSBuildThisFileDirectory)bundles\**\*.bundle" />
+    </ItemGroup>
+    <RemoveDir Directories="$(StageDir)" />
+    <Copy SourceFiles="$(TargetPath)" DestinationFolder="$(StageDir)" />
+    <Copy SourceFiles="@(ModDb)" DestinationFiles="@(ModDb->'$(StageDir)\db\%(RecursiveDir)%(Filename)%(Extension)')" />
+    <Copy SourceFiles="@(ModBundles)" DestinationFiles="@(ModBundles->'$(StageDir)\bundles\%(RecursiveDir)%(Filename)%(Extension)')" />
+    <Copy SourceFiles="$(MSBuildThisFileDirectory)bundles.json" DestinationFolder="$(StageDir)" Condition="Exists('$(MSBuildThisFileDirectory)bundles.json')" />
+    <Copy SourceFiles="$(MSBuildThisFileDirectory)config.jsonc" DestinationFolder="$(StageDir)" />
+  </Target>
+</Project>

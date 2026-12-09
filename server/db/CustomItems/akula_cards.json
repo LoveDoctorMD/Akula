@@ -1,0 +1,2480 @@
+{
+  "7b2df3a63e2e7378cdbd9eb1": {
+    "itemTplToClone": "590c621186f774138d11ea29",
+    "parentId": "5448ecbe4bdc2d60728b4568",
+    "handbookParentId": "5c518ed586f774119a772aee",
+    "registerInHandbook": true,
+    "handbookPriceRoubles": 50000,
+    "registerInFleaPrices": false,
+    "overrideProperties": {
+      "Name": "AKULA FINANCIAL account card (Minnow)",
+      "ShortName": "Account",
+      "Description": "AKULA FINANCIAL account card (Minnow)",
+      "Width": 1,
+      "Height": 2,
+      "Weight": 0.01,
+      "BackgroundColor": "orange",
+      "Prefab": {
+        "path": "akula/card_personal_minnow.bundle",
+        "rcid": ""
+      },
+      "UsePrefab": {
+        "path": "",
+        "rcid": ""
+      },
+      "ItemSound": "item_plastic_generic",
+      "DropSoundType": "None",
+      "StackMaxSize": 1,
+      "StackObjectsCount": 1,
+      "CanSellOnRagfair": false,
+      "CanRequireOnRagfair": false,
+      "InsuranceDisabled": true,
+      "IsAlwaysAvailableForInsurance": false,
+      "IsUnsaleable": true,
+      "IsUnbuyable": false,
+      "QuestItem": false,
+      "ExaminedByDefault": true,
+      "ExamineTime": 1,
+      "ExamineExperience": 10,
+      "LootExperience": 20,
+      "DiscardLimit": -1,
+      "MergesWithChildren": false
+    },
+    "locales": {
+      "en": {
+        "name": "AKULA FINANCIAL account card (Minnow)",
+        "shortName": "Account",
+        "description": "Your personal account with AKULA FINANCIAL, Minnow tier. The strip holds dirty money swiped from other cards at Akula's ATMs; it cannot hold cash. The card answers to you alone. If it does not come home from a raid, neither does the balance. At Akula's counter, open the card's menu to wash the balance, take a loan or pay one back. Cannot be insured or kept in a secure container or case."
+      }
+    },
+    "addtoInventorySlots": [],
+    "addtoModSlots": false,
+    "modSlot": [],
+    "addtoSpecialSlots": false,
+    "addtoSecureFilters": false,
+    "addtoTraders": false,
+    "addtoBots": false,
+    "addtoStaticLootContainers": false,
+    "masteries": false,
+    "addWeaponPreset": false
+  },
+  "641b9c65789b1ecb97b406d8": {
+    "itemTplToClone": "590c621186f774138d11ea29",
+    "parentId": "5448ecbe4bdc2d60728b4568",
+    "handbookParentId": "5c518ed586f774119a772aee",
+    "registerInHandbook": true,
+    "handbookPriceRoubles": 50000,
+    "registerInFleaPrices": false,
+    "overrideProperties": {
+      "Name": "AKULA FINANCIAL account card (Hammerhead)",
+      "ShortName": "Account",
+      "Description": "AKULA FINANCIAL account card (Hammerhead)",
+      "Width": 1,
+      "Height": 2,
+      "Weight": 0.01,
+      "BackgroundColor": "orange",
+      "Prefab": {
+        "path": "akula/card_personal_hammerhead.bundle",
+        "rcid": ""
+      },
+      "UsePrefab": {
+        "path": "",
+        "rcid": ""
+      },
+      "ItemSound": "item_plastic_generic",
+      "DropSoundType": "None",
+      "StackMaxSize": 1,
+      "StackObjectsCount": 1,
+      "CanSellOnRagfair": false,
+      "CanRequireOnRagfair": false,
+      "InsuranceDisabled": true,
+      "IsAlwaysAvailableForInsurance": false,
+      "IsUnsaleable": true,
+      "IsUnbuyable": false,
+      "QuestItem": false,
+      "ExaminedByDefault": true,
+      "ExamineTime": 1,
+      "ExamineExperience": 10,
+      "LootExperience": 20,
+      "DiscardLimit": -1,
+      "MergesWithChildren": false
+    },
+    "locales": {
+      "en": {
+        "name": "AKULA FINANCIAL account card (Hammerhead)",
+        "shortName": "Account",
+        "description": "Your personal account with AKULA FINANCIAL, Hammerhead tier. The strip holds dirty money swiped from other cards at Akula's ATMs; it cannot hold cash. The card answers to you alone. If it does not come home from a raid, neither does the balance. At Akula's counter, open the card's menu to wash the balance, take a loan or pay one back. Cannot be insured or kept in a secure container or case."
+      }
+    },
+    "addtoInventorySlots": [],
+    "addtoModSlots": false,
+    "modSlot": [],
+    "addtoSpecialSlots": false,
+    "addtoSecureFilters": false,
+    "addtoTraders": false,
+    "addtoBots": false,
+    "addtoStaticLootContainers": false,
+    "masteries": false,
+    "addWeaponPreset": false
+  },
+  "e735aeefa9263a8c29ea7c2c": {
+    "itemTplToClone": "590c621186f774138d11ea29",
+    "parentId": "5448ecbe4bdc2d60728b4568",
+    "handbookParentId": "5c518ed586f774119a772aee",
+    "registerInHandbook": true,
+    "handbookPriceRoubles": 50000,
+    "registerInFleaPrices": false,
+    "overrideProperties": {
+      "Name": "AKULA FINANCIAL account card (Tiger)",
+      "ShortName": "Account",
+      "Description": "AKULA FINANCIAL account card (Tiger)",
+      "Width": 1,
+      "Height": 2,
+      "Weight": 0.01,
+      "BackgroundColor": "orange",
+      "Prefab": {
+        "path": "akula/card_personal_tiger.bundle",
+        "rcid": ""
+      },
+      "UsePrefab": {
+        "path": "",
+        "rcid": ""
+      },
+      "ItemSound": "item_plastic_generic",
+      "DropSoundType": "None",
+      "StackMaxSize": 1,
+      "StackObjectsCount": 1,
+      "CanSellOnRagfair": false,
+      "CanRequireOnRagfair": false,
+      "InsuranceDisabled": true,
+      "IsAlwaysAvailableForInsurance": false,
+      "IsUnsaleable": true,
+      "IsUnbuyable": false,
+      "QuestItem": false,
+      "ExaminedByDefault": true,
+      "ExamineTime": 1,
+      "ExamineExperience": 10,
+      "LootExperience": 20,
+      "DiscardLimit": -1,
+      "MergesWithChildren": false
+    },
+    "locales": {
+      "en": {
+        "name": "AKULA FINANCIAL account card (Tiger)",
+        "shortName": "Account",
+        "description": "Your personal account with AKULA FINANCIAL, Tiger tier. The strip holds dirty money swiped from other cards at Akula's ATMs; it cannot hold cash. The card answers to you alone. If it does not come home from a raid, neither does the balance. At Akula's counter, open the card's menu to wash the balance, take a loan or pay one back. Cannot be insured or kept in a secure container or case."
+      }
+    },
+    "addtoInventorySlots": [],
+    "addtoModSlots": false,
+    "modSlot": [],
+    "addtoSpecialSlots": false,
+    "addtoSecureFilters": false,
+    "addtoTraders": false,
+    "addtoBots": false,
+    "addtoStaticLootContainers": false,
+    "masteries": false,
+    "addWeaponPreset": false
+  },
+  "c04da57ba2a7312e9b19c64b": {
+    "itemTplToClone": "590c621186f774138d11ea29",
+    "parentId": "5448ecbe4bdc2d60728b4568",
+    "handbookParentId": "5c518ed586f774119a772aee",
+    "registerInHandbook": true,
+    "handbookPriceRoubles": 50000,
+    "registerInFleaPrices": false,
+    "overrideProperties": {
+      "Name": "AKULA FINANCIAL account card (Great White)",
+      "ShortName": "Account",
+      "Description": "AKULA FINANCIAL account card (Great White)",
+      "Width": 1,
+      "Height": 2,
+      "Weight": 0.01,
+      "BackgroundColor": "orange",
+      "Prefab": {
+        "path": "akula/card_personal_greatwhite.bundle",
+        "rcid": ""
+      },
+      "UsePrefab": {
+        "path": "",
+        "rcid": ""
+      },
+      "ItemSound": "item_plastic_generic",
+      "DropSoundType": "None",
+      "StackMaxSize": 1,
+      "StackObjectsCount": 1,
+      "CanSellOnRagfair": false,
+      "CanRequireOnRagfair": false,
+      "InsuranceDisabled": true,
+      "IsAlwaysAvailableForInsurance": false,
+      "IsUnsaleable": true,
+      "IsUnbuyable": false,
+      "QuestItem": false,
+      "ExaminedByDefault": true,
+      "ExamineTime": 1,
+      "ExamineExperience": 10,
+      "LootExperience": 20,
+      "DiscardLimit": -1,
+      "MergesWithChildren": false
+    },
+    "locales": {
+      "en": {
+        "name": "AKULA FINANCIAL account card (Great White)",
+        "shortName": "Account",
+        "description": "Your personal account with AKULA FINANCIAL, Great White tier. The strip holds dirty money swiped from other cards at Akula's ATMs; it cannot hold cash. The card answers to you alone. If it does not come home from a raid, neither does the balance. At Akula's counter, open the card's menu to wash the balance, take a loan or pay one back. Cannot be insured or kept in a secure container or case."
+      }
+    },
+    "addtoInventorySlots": [],
+    "addtoModSlots": false,
+    "modSlot": [],
+    "addtoSpecialSlots": false,
+    "addtoSecureFilters": false,
+    "addtoTraders": false,
+    "addtoBots": false,
+    "addtoStaticLootContainers": false,
+    "masteries": false,
+    "addWeaponPreset": false
+  },
+  "04754c6153486b38e74dbb10": {
+    "itemTplToClone": "590c621186f774138d11ea29",
+    "parentId": "5448ecbe4bdc2d60728b4568",
+    "handbookParentId": "5c518ed586f774119a772aee",
+    "registerInHandbook": true,
+    "handbookPriceRoubles": 50000,
+    "registerInFleaPrices": false,
+    "overrideProperties": {
+      "Name": "AKULA FINANCIAL account card (Megalodon)",
+      "ShortName": "Account",
+      "Description": "AKULA FINANCIAL account card (Megalodon)",
+      "Width": 1,
+      "Height": 2,
+      "Weight": 0.01,
+      "BackgroundColor": "orange",
+      "Prefab": {
+        "path": "akula/card_personal_megalodon.bundle",
+        "rcid": ""
+      },
+      "UsePrefab": {
+        "path": "",
+        "rcid": ""
+      },
+      "ItemSound": "item_plastic_generic",
+      "DropSoundType": "None",
+      "StackMaxSize": 1,
+      "StackObjectsCount": 1,
+      "CanSellOnRagfair": false,
+      "CanRequireOnRagfair": false,
+      "InsuranceDisabled": true,
+      "IsAlwaysAvailableForInsurance": false,
+      "IsUnsaleable": true,
+      "IsUnbuyable": false,
+      "QuestItem": false,
+      "ExaminedByDefault": true,
+      "ExamineTime": 1,
+      "ExamineExperience": 10,
+      "LootExperience": 20,
+      "DiscardLimit": -1,
+      "MergesWithChildren": false
+    },
+    "locales": {
+      "en": {
+        "name": "AKULA FINANCIAL account card (Megalodon)",
+        "shortName": "Account",
+        "description": "Your personal account with AKULA FINANCIAL, Megalodon tier. The strip holds dirty money swiped from other cards at Akula's ATMs; it cannot hold cash. The card answers to you alone. If it does not come home from a raid, neither does the balance. At Akula's counter, open the card's menu to wash the balance, take a loan or pay one back. Cannot be insured or kept in a secure container or case."
+      }
+    },
+    "addtoInventorySlots": [],
+    "addtoModSlots": false,
+    "modSlot": [],
+    "addtoSpecialSlots": false,
+    "addtoSecureFilters": false,
+    "addtoTraders": false,
+    "addtoBots": false,
+    "addtoStaticLootContainers": false,
+    "masteries": false,
+    "addWeaponPreset": false
+  },
+  "2df0d0f8112a54b014af7e5b": {
+    "itemTplToClone": "590c621186f774138d11ea29",
+    "parentId": "5448ecbe4bdc2d60728b4568",
+    "handbookParentId": "5c518ed586f774119a772aee",
+    "registerInHandbook": true,
+    "handbookPriceRoubles": 12000,
+    "registerInFleaPrices": false,
+    "overrideProperties": {
+      "Name": "AKULA FINANCIAL debit card (Minnow)",
+      "ShortName": "Minnow",
+      "Description": "AKULA FINANCIAL debit card (Minnow)",
+      "Width": 1,
+      "Height": 1,
+      "Weight": 0.01,
+      "BackgroundColor": "blue",
+      "Prefab": {
+        "path": "akula/card_looted_minnow.bundle",
+        "rcid": ""
+      },
+      "UsePrefab": {
+        "path": "",
+        "rcid": ""
+      },
+      "ItemSound": "item_plastic_generic",
+      "DropSoundType": "None",
+      "StackMaxSize": 1,
+      "StackObjectsCount": 1,
+      "CanSellOnRagfair": false,
+      "CanRequireOnRagfair": false,
+      "InsuranceDisabled": true,
+      "IsAlwaysAvailableForInsurance": false,
+      "IsUnsaleable": false,
+      "IsUnbuyable": false,
+      "QuestItem": false,
+      "ExaminedByDefault": false,
+      "ExamineTime": 1,
+      "ExamineExperience": 10,
+      "LootExperience": 20,
+      "DiscardLimit": -1,
+      "MergesWithChildren": false
+    },
+    "locales": {
+      "en": {
+        "name": "AKULA FINANCIAL debit card (Minnow)",
+        "shortName": "Minnow",
+        "description": "An AKULA FINANCIAL Minnow card, issued to someone who will not be needing it anymore. The strip still carries their balance. Swipe it at an ATM during a raid with your own account card on you, or hand it to Akula. He buys the plastic, balance and all."
+      }
+    },
+    "addtoInventorySlots": [],
+    "addtoModSlots": false,
+    "modSlot": [],
+    "addtoSpecialSlots": false,
+    "addtoSecureFilters": false,
+    "addtoTraders": false,
+    "addtoBots": false,
+    "addtoStaticLootContainers": false,
+    "masteries": false,
+    "addWeaponPreset": false
+  },
+  "3f9006755d7d8ccd5f58ec3a": {
+    "itemTplToClone": "590c621186f774138d11ea29",
+    "parentId": "5448ecbe4bdc2d60728b4568",
+    "handbookParentId": "5c518ed586f774119a772aee",
+    "registerInHandbook": true,
+    "handbookPriceRoubles": 30000,
+    "registerInFleaPrices": false,
+    "overrideProperties": {
+      "Name": "AKULA FINANCIAL debit card (Hammerhead)",
+      "ShortName": "Hammer",
+      "Description": "AKULA FINANCIAL debit card (Hammerhead)",
+      "Width": 1,
+      "Height": 1,
+      "Weight": 0.01,
+      "BackgroundColor": "blue",
+      "Prefab": {
+        "path": "akula/card_looted_hammerhead.bundle",
+        "rcid": ""
+      },
+      "UsePrefab": {
+        "path": "",
+        "rcid": ""
+      },
+      "ItemSound": "item_plastic_generic",
+      "DropSoundType": "None",
+      "StackMaxSize": 1,
+      "StackObjectsCount": 1,
+      "CanSellOnRagfair": false,
+      "CanRequireOnRagfair": false,
+      "InsuranceDisabled": true,
+      "IsAlwaysAvailableForInsurance": false,
+      "IsUnsaleable": false,
+      "IsUnbuyable": false,
+      "QuestItem": false,
+      "ExaminedByDefault": false,
+      "ExamineTime": 1,
+      "ExamineExperience": 10,
+      "LootExperience": 20,
+      "DiscardLimit": -1,
+      "MergesWithChildren": false
+    },
+    "locales": {
+      "en": {
+        "name": "AKULA FINANCIAL debit card (Hammerhead)",
+        "shortName": "Hammer",
+        "description": "An AKULA FINANCIAL Hammerhead card, issued to someone who will not be needing it anymore. The strip still carries their balance. Swipe it at an ATM during a raid with your own account card on you, or hand it to Akula. He buys the plastic, balance and all."
+      }
+    },
+    "addtoInventorySlots": [],
+    "addtoModSlots": false,
+    "modSlot": [],
+    "addtoSpecialSlots": false,
+    "addtoSecureFilters": false,
+    "addtoTraders": false,
+    "addtoBots": false,
+    "addtoStaticLootContainers": false,
+    "masteries": false,
+    "addWeaponPreset": false
+  },
+  "cf1c0c3bd0bb46526a2bd089": {
+    "itemTplToClone": "590c621186f774138d11ea29",
+    "parentId": "5448ecbe4bdc2d60728b4568",
+    "handbookParentId": "5c518ed586f774119a772aee",
+    "registerInHandbook": true,
+    "handbookPriceRoubles": 70000,
+    "registerInFleaPrices": false,
+    "overrideProperties": {
+      "Name": "AKULA FINANCIAL debit card (Tiger)",
+      "ShortName": "Tiger",
+      "Description": "AKULA FINANCIAL debit card (Tiger)",
+      "Width": 1,
+      "Height": 1,
+      "Weight": 0.01,
+      "BackgroundColor": "blue",
+      "Prefab": {
+        "path": "akula/card_looted_tiger.bundle",
+        "rcid": ""
+      },
+      "UsePrefab": {
+        "path": "",
+        "rcid": ""
+      },
+      "ItemSound": "item_plastic_generic",
+      "DropSoundType": "None",
+      "StackMaxSize": 1,
+      "StackObjectsCount": 1,
+      "CanSellOnRagfair": false,
+      "CanRequireOnRagfair": false,
+      "InsuranceDisabled": true,
+      "IsAlwaysAvailableForInsurance": false,
+      "IsUnsaleable": false,
+      "IsUnbuyable": false,
+      "QuestItem": false,
+      "ExaminedByDefault": false,
+      "ExamineTime": 1,
+      "ExamineExperience": 10,
+      "LootExperience": 20,
+      "DiscardLimit": -1,
+      "MergesWithChildren": false
+    },
+    "locales": {
+      "en": {
+        "name": "AKULA FINANCIAL debit card (Tiger)",
+        "shortName": "Tiger",
+        "description": "An AKULA FINANCIAL Tiger card, issued to someone who will not be needing it anymore. The strip still carries their balance. Swipe it at an ATM during a raid with your own account card on you, or hand it to Akula. He buys the plastic, balance and all."
+      }
+    },
+    "addtoInventorySlots": [],
+    "addtoModSlots": false,
+    "modSlot": [],
+    "addtoSpecialSlots": false,
+    "addtoSecureFilters": false,
+    "addtoTraders": false,
+    "addtoBots": false,
+    "addtoStaticLootContainers": false,
+    "masteries": false,
+    "addWeaponPreset": false
+  },
+  "097df8c7a43673e8a8c8a5a3": {
+    "itemTplToClone": "590c621186f774138d11ea29",
+    "parentId": "5448ecbe4bdc2d60728b4568",
+    "handbookParentId": "5c518ed586f774119a772aee",
+    "registerInHandbook": true,
+    "handbookPriceRoubles": 140000,
+    "registerInFleaPrices": false,
+    "overrideProperties": {
+      "Name": "AKULA FINANCIAL debit card (Great White)",
+      "ShortName": "G.White",
+      "Description": "AKULA FINANCIAL debit card (Great White)",
+      "Width": 1,
+      "Height": 1,
+      "Weight": 0.01,
+      "BackgroundColor": "blue",
+      "Prefab": {
+        "path": "akula/card_looted_greatwhite.bundle",
+        "rcid": ""
+      },
+      "UsePrefab": {
+        "path": "",
+        "rcid": ""
+      },
+      "ItemSound": "item_plastic_generic",
+      "DropSoundType": "None",
+      "StackMaxSize": 1,
+      "StackObjectsCount": 1,
+      "CanSellOnRagfair": false,
+      "CanRequireOnRagfair": false,
+      "InsuranceDisabled": true,
+      "IsAlwaysAvailableForInsurance": false,
+      "IsUnsaleable": false,
+      "IsUnbuyable": false,
+      "QuestItem": false,
+      "ExaminedByDefault": false,
+      "ExamineTime": 1,
+      "ExamineExperience": 10,
+      "LootExperience": 20,
+      "DiscardLimit": -1,
+      "MergesWithChildren": false
+    },
+    "locales": {
+      "en": {
+        "name": "AKULA FINANCIAL debit card (Great White)",
+        "shortName": "G.White",
+        "description": "An AKULA FINANCIAL Great White card, issued to someone who will not be needing it anymore. The strip still carries their balance. Swipe it at an ATM during a raid with your own account card on you, or hand it to Akula. He buys the plastic, balance and all."
+      }
+    },
+    "addtoInventorySlots": [],
+    "addtoModSlots": false,
+    "modSlot": [],
+    "addtoSpecialSlots": false,
+    "addtoSecureFilters": false,
+    "addtoTraders": false,
+    "addtoBots": false,
+    "addtoStaticLootContainers": false,
+    "masteries": false,
+    "addWeaponPreset": false
+  },
+  "90d7d6b905509a98827479a4": {
+    "itemTplToClone": "590c621186f774138d11ea29",
+    "parentId": "5448ecbe4bdc2d60728b4568",
+    "handbookParentId": "5c518ed586f774119a772aee",
+    "registerInHandbook": true,
+    "handbookPriceRoubles": 250000,
+    "registerInFleaPrices": false,
+    "overrideProperties": {
+      "Name": "AKULA FINANCIAL card \"Interchange Express\"",
+      "ShortName": "Express",
+      "Description": "AKULA FINANCIAL card \"Interchange Express\"",
+      "Width": 1,
+      "Height": 1,
+      "Weight": 0.01,
+      "BackgroundColor": "violet",
+      "Prefab": {
+        "path": "akula/card_named_killa.bundle",
+        "rcid": ""
+      },
+      "UsePrefab": {
+        "path": "",
+        "rcid": ""
+      },
+      "ItemSound": "item_plastic_generic",
+      "DropSoundType": "None",
+      "StackMaxSize": 1,
+      "StackObjectsCount": 1,
+      "CanSellOnRagfair": false,
+      "CanRequireOnRagfair": false,
+      "InsuranceDisabled": true,
+      "IsAlwaysAvailableForInsurance": false,
+      "IsUnsaleable": false,
+      "IsUnbuyable": false,
+      "QuestItem": false,
+      "ExaminedByDefault": false,
+      "ExamineTime": 1,
+      "ExamineExperience": 10,
+      "LootExperience": 20,
+      "DiscardLimit": -1,
+      "MergesWithChildren": false
+    },
+    "locales": {
+      "en": {
+        "name": "AKULA FINANCIAL card \"Interchange Express\"",
+        "shortName": "Express",
+        "description": "A card Akula issued personally to Killa. Issued to a man who treats the mall as his living room and a machine gun as a conversation. It carries a heavy balance. Swipe it, or take it to Akula intact for his Collection. Not both."
+      }
+    },
+    "addtoInventorySlots": [],
+    "addtoModSlots": false,
+    "modSlot": [],
+    "addtoSpecialSlots": false,
+    "addtoSecureFilters": false,
+    "addtoTraders": false,
+    "addtoBots": false,
+    "addtoStaticLootContainers": false,
+    "masteries": false,
+    "addWeaponPreset": false
+  },
+  "49190a76e6635e39001fc7ca": {
+    "itemTplToClone": "590c621186f774138d11ea29",
+    "parentId": "5448ecbe4bdc2d60728b4568",
+    "handbookParentId": "5c518ed586f774119a772aee",
+    "registerInHandbook": true,
+    "handbookPriceRoubles": 60000,
+    "registerInFleaPrices": false,
+    "overrideProperties": {
+      "Name": "AKULA FINANCIAL card \"Interchange Express\" (swiped)",
+      "ShortName": "Express",
+      "Description": "AKULA FINANCIAL card \"Interchange Express\" (swiped)",
+      "Width": 1,
+      "Height": 1,
+      "Weight": 0.01,
+      "BackgroundColor": "grey",
+      "Prefab": {
+        "path": "akula/card_drained_killa.bundle",
+        "rcid": ""
+      },
+      "UsePrefab": {
+        "path": "",
+        "rcid": ""
+      },
+      "ItemSound": "item_plastic_generic",
+      "DropSoundType": "None",
+      "StackMaxSize": 1,
+      "StackObjectsCount": 1,
+      "CanSellOnRagfair": false,
+      "CanRequireOnRagfair": false,
+      "InsuranceDisabled": true,
+      "IsAlwaysAvailableForInsurance": false,
+      "IsUnsaleable": false,
+      "IsUnbuyable": false,
+      "QuestItem": false,
+      "ExaminedByDefault": true,
+      "ExamineTime": 1,
+      "ExamineExperience": 10,
+      "LootExperience": 20,
+      "DiscardLimit": -1,
+      "MergesWithChildren": false
+    },
+    "locales": {
+      "en": {
+        "name": "AKULA FINANCIAL card \"Interchange Express\" (swiped)",
+        "shortName": "Express",
+        "description": "The card Akula issued to Killa. Someone has swiped it, so the balance is no longer intact and it will never hang on Akula's wall. He will still buy the plastic."
+      }
+    },
+    "addtoInventorySlots": [],
+    "addtoModSlots": false,
+    "modSlot": [],
+    "addtoSpecialSlots": false,
+    "addtoSecureFilters": false,
+    "addtoTraders": false,
+    "addtoBots": false,
+    "addtoStaticLootContainers": false,
+    "masteries": false,
+    "addWeaponPreset": false
+  },
+  "087d3f9f239b837bb0667a3d": {
+    "itemTplToClone": "590c621186f774138d11ea29",
+    "parentId": "5448ecbe4bdc2d60728b4568",
+    "handbookParentId": "5c518ed586f774119a772aee",
+    "registerInHandbook": true,
+    "handbookPriceRoubles": 250000,
+    "registerInFleaPrices": false,
+    "overrideProperties": {
+      "Name": "AKULA FINANCIAL card \"Factory Floor\"",
+      "ShortName": "Floor",
+      "Description": "AKULA FINANCIAL card \"Factory Floor\"",
+      "Width": 1,
+      "Height": 1,
+      "Weight": 0.01,
+      "BackgroundColor": "violet",
+      "Prefab": {
+        "path": "akula/card_named_tagilla.bundle",
+        "rcid": ""
+      },
+      "UsePrefab": {
+        "path": "",
+        "rcid": ""
+      },
+      "ItemSound": "item_plastic_generic",
+      "DropSoundType": "None",
+      "StackMaxSize": 1,
+      "StackObjectsCount": 1,
+      "CanSellOnRagfair": false,
+      "CanRequireOnRagfair": false,
+      "InsuranceDisabled": true,
+      "IsAlwaysAvailableForInsurance": false,
+      "IsUnsaleable": false,
+      "IsUnbuyable": false,
+      "QuestItem": false,
+      "ExaminedByDefault": false,
+      "ExamineTime": 1,
+      "ExamineExperience": 10,
+      "LootExperience": 20,
+      "DiscardLimit": -1,
+      "MergesWithChildren": false
+    },
+    "locales": {
+      "en": {
+        "name": "AKULA FINANCIAL card \"Factory Floor\"",
+        "shortName": "Floor",
+        "description": "A card Akula issued personally to Tagilla. The account holder signs with a sledgehammer. Akula accepted the signature. It carries a heavy balance. Swipe it, or take it to Akula intact for his Collection. Not both."
+      }
+    },
+    "addtoInventorySlots": [],
+    "addtoModSlots": false,
+    "modSlot": [],
+    "addtoSpecialSlots": false,
+    "addtoSecureFilters": false,
+    "addtoTraders": false,
+    "addtoBots": false,
+    "addtoStaticLootContainers": false,
+    "masteries": false,
+    "addWeaponPreset": false
+  },
+  "8528251a2133ac05811eda36": {
+    "itemTplToClone": "590c621186f774138d11ea29",
+    "parentId": "5448ecbe4bdc2d60728b4568",
+    "handbookParentId": "5c518ed586f774119a772aee",
+    "registerInHandbook": true,
+    "handbookPriceRoubles": 60000,
+    "registerInFleaPrices": false,
+    "overrideProperties": {
+      "Name": "AKULA FINANCIAL card \"Factory Floor\" (swiped)",
+      "ShortName": "Floor",
+      "Description": "AKULA FINANCIAL card \"Factory Floor\" (swiped)",
+      "Width": 1,
+      "Height": 1,
+      "Weight": 0.01,
+      "BackgroundColor": "grey",
+      "Prefab": {
+        "path": "akula/card_drained_tagilla.bundle",
+        "rcid": ""
+      },
+      "UsePrefab": {
+        "path": "",
+        "rcid": ""
+      },
+      "ItemSound": "item_plastic_generic",
+      "DropSoundType": "None",
+      "StackMaxSize": 1,
+      "StackObjectsCount": 1,
+      "CanSellOnRagfair": false,
+      "CanRequireOnRagfair": false,
+      "InsuranceDisabled": true,
+      "IsAlwaysAvailableForInsurance": false,
+      "IsUnsaleable": false,
+      "IsUnbuyable": false,
+      "QuestItem": false,
+      "ExaminedByDefault": true,
+      "ExamineTime": 1,
+      "ExamineExperience": 10,
+      "LootExperience": 20,
+      "DiscardLimit": -1,
+      "MergesWithChildren": false
+    },
+    "locales": {
+      "en": {
+        "name": "AKULA FINANCIAL card \"Factory Floor\" (swiped)",
+        "shortName": "Floor",
+        "description": "The card Akula issued to Tagilla. Someone has swiped it, so the balance is no longer intact and it will never hang on Akula's wall. He will still buy the plastic."
+      }
+    },
+    "addtoInventorySlots": [],
+    "addtoModSlots": false,
+    "modSlot": [],
+    "addtoSpecialSlots": false,
+    "addtoSecureFilters": false,
+    "addtoTraders": false,
+    "addtoBots": false,
+    "addtoStaticLootContainers": false,
+    "masteries": false,
+    "addWeaponPreset": false
+  },
+  "5e11d71dff1159c123939f52": {
+    "itemTplToClone": "590c621186f774138d11ea29",
+    "parentId": "5448ecbe4bdc2d60728b4568",
+    "handbookParentId": "5c518ed586f774119a772aee",
+    "registerInHandbook": true,
+    "handbookPriceRoubles": 250000,
+    "registerInFleaPrices": false,
+    "overrideProperties": {
+      "Name": "AKULA FINANCIAL card \"Customs House\"",
+      "ShortName": "Customs",
+      "Description": "AKULA FINANCIAL card \"Customs House\"",
+      "Width": 1,
+      "Height": 1,
+      "Weight": 0.01,
+      "BackgroundColor": "violet",
+      "Prefab": {
+        "path": "akula/card_named_reshala.bundle",
+        "rcid": ""
+      },
+      "UsePrefab": {
+        "path": "",
+        "rcid": ""
+      },
+      "ItemSound": "item_plastic_generic",
+      "DropSoundType": "None",
+      "StackMaxSize": 1,
+      "StackObjectsCount": 1,
+      "CanSellOnRagfair": false,
+      "CanRequireOnRagfair": false,
+      "InsuranceDisabled": true,
+      "IsAlwaysAvailableForInsurance": false,
+      "IsUnsaleable": false,
+      "IsUnbuyable": false,
+      "QuestItem": false,
+      "ExaminedByDefault": false,
+      "ExamineTime": 1,
+      "ExamineExperience": 10,
+      "LootExperience": 20,
+      "DiscardLimit": -1,
+      "MergesWithChildren": false
+    },
+    "locales": {
+      "en": {
+        "name": "AKULA FINANCIAL card \"Customs House\"",
+        "shortName": "Customs",
+        "description": "A card Akula issued personally to Reshala. Reshala's protection money had to sit somewhere. It sat here. It carries a heavy balance. Swipe it, or take it to Akula intact for his Collection. Not both."
+      }
+    },
+    "addtoInventorySlots": [],
+    "addtoModSlots": false,
+    "modSlot": [],
+    "addtoSpecialSlots": false,
+    "addtoSecureFilters": false,
+    "addtoTraders": false,
+    "addtoBots": false,
+    "addtoStaticLootContainers": false,
+    "masteries": false,
+    "addWeaponPreset": false
+  },
+  "8f1fed4ad505d2ccf9894e1d": {
+    "itemTplToClone": "590c621186f774138d11ea29",
+    "parentId": "5448ecbe4bdc2d60728b4568",
+    "handbookParentId": "5c518ed586f774119a772aee",
+    "registerInHandbook": true,
+    "handbookPriceRoubles": 60000,
+    "registerInFleaPrices": false,
+    "overrideProperties": {
+      "Name": "AKULA FINANCIAL card \"Customs House\" (swiped)",
+      "ShortName": "Customs",
+      "Description": "AKULA FINANCIAL card \"Customs House\" (swiped)",
+      "Width": 1,
+      "Height": 1,
+      "Weight": 0.01,
+      "BackgroundColor": "grey",
+      "Prefab": {
+        "path": "akula/card_drained_reshala.bundle",
+        "rcid": ""
+      },
+      "UsePrefab": {
+        "path": "",
+        "rcid": ""
+      },
+      "ItemSound": "item_plastic_generic",
+      "DropSoundType": "None",
+      "StackMaxSize": 1,
+      "StackObjectsCount": 1,
+      "CanSellOnRagfair": false,
+      "CanRequireOnRagfair": false,
+      "InsuranceDisabled": true,
+      "IsAlwaysAvailableForInsurance": false,
+      "IsUnsaleable": false,
+      "IsUnbuyable": false,
+      "QuestItem": false,
+      "ExaminedByDefault": true,
+      "ExamineTime": 1,
+      "ExamineExperience": 10,
+      "LootExperience": 20,
+      "DiscardLimit": -1,
+      "MergesWithChildren": false
+    },
+    "locales": {
+      "en": {
+        "name": "AKULA FINANCIAL card \"Customs House\" (swiped)",
+        "shortName": "Customs",
+        "description": "The card Akula issued to Reshala. Someone has swiped it, so the balance is no longer intact and it will never hang on Akula's wall. He will still buy the plastic."
+      }
+    },
+    "addtoInventorySlots": [],
+    "addtoModSlots": false,
+    "modSlot": [],
+    "addtoSpecialSlots": false,
+    "addtoSecureFilters": false,
+    "addtoTraders": false,
+    "addtoBots": false,
+    "addtoStaticLootContainers": false,
+    "masteries": false,
+    "addWeaponPreset": false
+  },
+  "b44617c810729c8e116129c4": {
+    "itemTplToClone": "590c621186f774138d11ea29",
+    "parentId": "5448ecbe4bdc2d60728b4568",
+    "handbookParentId": "5c518ed586f774119a772aee",
+    "registerInHandbook": true,
+    "handbookPriceRoubles": 250000,
+    "registerInFleaPrices": false,
+    "overrideProperties": {
+      "Name": "AKULA FINANCIAL card \"Reserve Account\"",
+      "ShortName": "Reserve",
+      "Description": "AKULA FINANCIAL card \"Reserve Account\"",
+      "Width": 1,
+      "Height": 1,
+      "Weight": 0.01,
+      "BackgroundColor": "violet",
+      "Prefab": {
+        "path": "akula/card_named_glukhar.bundle",
+        "rcid": ""
+      },
+      "UsePrefab": {
+        "path": "",
+        "rcid": ""
+      },
+      "ItemSound": "item_plastic_generic",
+      "DropSoundType": "None",
+      "StackMaxSize": 1,
+      "StackObjectsCount": 1,
+      "CanSellOnRagfair": false,
+      "CanRequireOnRagfair": false,
+      "InsuranceDisabled": true,
+      "IsAlwaysAvailableForInsurance": false,
+      "IsUnsaleable": false,
+      "IsUnbuyable": false,
+      "QuestItem": false,
+      "ExaminedByDefault": false,
+      "ExamineTime": 1,
+      "ExamineExperience": 10,
+      "LootExperience": 20,
+      "DiscardLimit": -1,
+      "MergesWithChildren": false
+    },
+    "locales": {
+      "en": {
+        "name": "AKULA FINANCIAL card \"Reserve Account\"",
+        "shortName": "Reserve",
+        "description": "A card Akula issued personally to Glukhar. Opened in Glukhar's name at the base. Most of the deposits were stolen from the military first. It carries a heavy balance. Swipe it, or take it to Akula intact for his Collection. Not both."
+      }
+    },
+    "addtoInventorySlots": [],
+    "addtoModSlots": false,
+    "modSlot": [],
+    "addtoSpecialSlots": false,
+    "addtoSecureFilters": false,
+    "addtoTraders": false,
+    "addtoBots": false,
+    "addtoStaticLootContainers": false,
+    "masteries": false,
+    "addWeaponPreset": false
+  },
+  "e0cccecc8534d5bb36d30d94": {
+    "itemTplToClone": "590c621186f774138d11ea29",
+    "parentId": "5448ecbe4bdc2d60728b4568",
+    "handbookParentId": "5c518ed586f774119a772aee",
+    "registerInHandbook": true,
+    "handbookPriceRoubles": 60000,
+    "registerInFleaPrices": false,
+    "overrideProperties": {
+      "Name": "AKULA FINANCIAL card \"Reserve Account\" (swiped)",
+      "ShortName": "Reserve",
+      "Description": "AKULA FINANCIAL card \"Reserve Account\" (swiped)",
+      "Width": 1,
+      "Height": 1,
+      "Weight": 0.01,
+      "BackgroundColor": "grey",
+      "Prefab": {
+        "path": "akula/card_drained_glukhar.bundle",
+        "rcid": ""
+      },
+      "UsePrefab": {
+        "path": "",
+        "rcid": ""
+      },
+      "ItemSound": "item_plastic_generic",
+      "DropSoundType": "None",
+      "StackMaxSize": 1,
+      "StackObjectsCount": 1,
+      "CanSellOnRagfair": false,
+      "CanRequireOnRagfair": false,
+      "InsuranceDisabled": true,
+      "IsAlwaysAvailableForInsurance": false,
+      "IsUnsaleable": false,
+      "IsUnbuyable": false,
+      "QuestItem": false,
+      "ExaminedByDefault": true,
+      "ExamineTime": 1,
+      "ExamineExperience": 10,
+      "LootExperience": 20,
+      "DiscardLimit": -1,
+      "MergesWithChildren": false
+    },
+    "locales": {
+      "en": {
+        "name": "AKULA FINANCIAL card \"Reserve Account\" (swiped)",
+        "shortName": "Reserve",
+        "description": "The card Akula issued to Glukhar. Someone has swiped it, so the balance is no longer intact and it will never hang on Akula's wall. He will still buy the plastic."
+      }
+    },
+    "addtoInventorySlots": [],
+    "addtoModSlots": false,
+    "modSlot": [],
+    "addtoSpecialSlots": false,
+    "addtoSecureFilters": false,
+    "addtoTraders": false,
+    "addtoBots": false,
+    "addtoStaticLootContainers": false,
+    "masteries": false,
+    "addWeaponPreset": false
+  },
+  "827cb88b91e7c1c62ce6d18e": {
+    "itemTplToClone": "590c621186f774138d11ea29",
+    "parentId": "5448ecbe4bdc2d60728b4568",
+    "handbookParentId": "5c518ed586f774119a772aee",
+    "registerInHandbook": true,
+    "handbookPriceRoubles": 250000,
+    "registerInFleaPrices": false,
+    "overrideProperties": {
+      "Name": "AKULA FINANCIAL card \"Private Practice\"",
+      "ShortName": "Practice",
+      "Description": "AKULA FINANCIAL card \"Private Practice\"",
+      "Width": 1,
+      "Height": 1,
+      "Weight": 0.01,
+      "BackgroundColor": "violet",
+      "Prefab": {
+        "path": "akula/card_named_sanitar.bundle",
+        "rcid": ""
+      },
+      "UsePrefab": {
+        "path": "",
+        "rcid": ""
+      },
+      "ItemSound": "item_plastic_generic",
+      "DropSoundType": "None",
+      "StackMaxSize": 1,
+      "StackObjectsCount": 1,
+      "CanSellOnRagfair": false,
+      "CanRequireOnRagfair": false,
+      "InsuranceDisabled": true,
+      "IsAlwaysAvailableForInsurance": false,
+      "IsUnsaleable": false,
+      "IsUnbuyable": false,
+      "QuestItem": false,
+      "ExaminedByDefault": false,
+      "ExamineTime": 1,
+      "ExamineExperience": 10,
+      "LootExperience": 20,
+      "DiscardLimit": -1,
+      "MergesWithChildren": false
+    },
+    "locales": {
+      "en": {
+        "name": "AKULA FINANCIAL card \"Private Practice\"",
+        "shortName": "Practice",
+        "description": "A card Akula issued personally to Sanitar. Fees for discreet medicine on the shoreline. The patients never complained, or never could. It carries a heavy balance. Swipe it, or take it to Akula intact for his Collection. Not both."
+      }
+    },
+    "addtoInventorySlots": [],
+    "addtoModSlots": false,
+    "modSlot": [],
+    "addtoSpecialSlots": false,
+    "addtoSecureFilters": false,
+    "addtoTraders": false,
+    "addtoBots": false,
+    "addtoStaticLootContainers": false,
+    "masteries": false,
+    "addWeaponPreset": false
+  },
+  "f37c8a67166fb10fa6b0cc1f": {
+    "itemTplToClone": "590c621186f774138d11ea29",
+    "parentId": "5448ecbe4bdc2d60728b4568",
+    "handbookParentId": "5c518ed586f774119a772aee",
+    "registerInHandbook": true,
+    "handbookPriceRoubles": 60000,
+    "registerInFleaPrices": false,
+    "overrideProperties": {
+      "Name": "AKULA FINANCIAL card \"Private Practice\" (swiped)",
+      "ShortName": "Practice",
+      "Description": "AKULA FINANCIAL card \"Private Practice\" (swiped)",
+      "Width": 1,
+      "Height": 1,
+      "Weight": 0.01,
+      "BackgroundColor": "grey",
+      "Prefab": {
+        "path": "akula/card_drained_sanitar.bundle",
+        "rcid": ""
+      },
+      "UsePrefab": {
+        "path": "",
+        "rcid": ""
+      },
+      "ItemSound": "item_plastic_generic",
+      "DropSoundType": "None",
+      "StackMaxSize": 1,
+      "StackObjectsCount": 1,
+      "CanSellOnRagfair": false,
+      "CanRequireOnRagfair": false,
+      "InsuranceDisabled": true,
+      "IsAlwaysAvailableForInsurance": false,
+      "IsUnsaleable": false,
+      "IsUnbuyable": false,
+      "QuestItem": false,
+      "ExaminedByDefault": true,
+      "ExamineTime": 1,
+      "ExamineExperience": 10,
+      "LootExperience": 20,
+      "DiscardLimit": -1,
+      "MergesWithChildren": false
+    },
+    "locales": {
+      "en": {
+        "name": "AKULA FINANCIAL card \"Private Practice\" (swiped)",
+        "shortName": "Practice",
+        "description": "The card Akula issued to Sanitar. Someone has swiped it, so the balance is no longer intact and it will never hang on Akula's wall. He will still buy the plastic."
+      }
+    },
+    "addtoInventorySlots": [],
+    "addtoModSlots": false,
+    "modSlot": [],
+    "addtoSpecialSlots": false,
+    "addtoSecureFilters": false,
+    "addtoTraders": false,
+    "addtoBots": false,
+    "addtoStaticLootContainers": false,
+    "masteries": false,
+    "addWeaponPreset": false
+  },
+  "d4d6151a83e4d145f77061ba": {
+    "itemTplToClone": "590c621186f774138d11ea29",
+    "parentId": "5448ecbe4bdc2d60728b4568",
+    "handbookParentId": "5c518ed586f774119a772aee",
+    "registerInHandbook": true,
+    "handbookPriceRoubles": 250000,
+    "registerInFleaPrices": false,
+    "overrideProperties": {
+      "Name": "AKULA FINANCIAL card \"Timberline\"",
+      "ShortName": "Timber",
+      "Description": "AKULA FINANCIAL card \"Timberline\"",
+      "Width": 1,
+      "Height": 1,
+      "Weight": 0.01,
+      "BackgroundColor": "violet",
+      "Prefab": {
+        "path": "akula/card_named_shturman.bundle",
+        "rcid": ""
+      },
+      "UsePrefab": {
+        "path": "",
+        "rcid": ""
+      },
+      "ItemSound": "item_plastic_generic",
+      "DropSoundType": "None",
+      "StackMaxSize": 1,
+      "StackObjectsCount": 1,
+      "CanSellOnRagfair": false,
+      "CanRequireOnRagfair": false,
+      "InsuranceDisabled": true,
+      "IsAlwaysAvailableForInsurance": false,
+      "IsUnsaleable": false,
+      "IsUnbuyable": false,
+      "QuestItem": false,
+      "ExaminedByDefault": false,
+      "ExamineTime": 1,
+      "ExamineExperience": 10,
+      "LootExperience": 20,
+      "DiscardLimit": -1,
+      "MergesWithChildren": false
+    },
+    "locales": {
+      "en": {
+        "name": "AKULA FINANCIAL card \"Timberline\"",
+        "shortName": "Timber",
+        "description": "A card Akula issued personally to Shturman. Lumber money from the woods. Akula never asked where the lumber went. It carries a heavy balance. Swipe it, or take it to Akula intact for his Collection. Not both."
+      }
+    },
+    "addtoInventorySlots": [],
+    "addtoModSlots": false,
+    "modSlot": [],
+    "addtoSpecialSlots": false,
+    "addtoSecureFilters": false,
+    "addtoTraders": false,
+    "addtoBots": false,
+    "addtoStaticLootContainers": false,
+    "masteries": false,
+    "addWeaponPreset": false
+  },
+  "5df87ac9f648bba3b1267c7e": {
+    "itemTplToClone": "590c621186f774138d11ea29",
+    "parentId": "5448ecbe4bdc2d60728b4568",
+    "handbookParentId": "5c518ed586f774119a772aee",
+    "registerInHandbook": true,
+    "handbookPriceRoubles": 60000,
+    "registerInFleaPrices": false,
+    "overrideProperties": {
+      "Name": "AKULA FINANCIAL card \"Timberline\" (swiped)",
+      "ShortName": "Timber",
+      "Description": "AKULA FINANCIAL card \"Timberline\" (swiped)",
+      "Width": 1,
+      "Height": 1,
+      "Weight": 0.01,
+      "BackgroundColor": "grey",
+      "Prefab": {
+        "path": "akula/card_drained_shturman.bundle",
+        "rcid": ""
+      },
+      "UsePrefab": {
+        "path": "",
+        "rcid": ""
+      },
+      "ItemSound": "item_plastic_generic",
+      "DropSoundType": "None",
+      "StackMaxSize": 1,
+      "StackObjectsCount": 1,
+      "CanSellOnRagfair": false,
+      "CanRequireOnRagfair": false,
+      "InsuranceDisabled": true,
+      "IsAlwaysAvailableForInsurance": false,
+      "IsUnsaleable": false,
+      "IsUnbuyable": false,
+      "QuestItem": false,
+      "ExaminedByDefault": true,
+      "ExamineTime": 1,
+      "ExamineExperience": 10,
+      "LootExperience": 20,
+      "DiscardLimit": -1,
+      "MergesWithChildren": false
+    },
+    "locales": {
+      "en": {
+        "name": "AKULA FINANCIAL card \"Timberline\" (swiped)",
+        "shortName": "Timber",
+        "description": "The card Akula issued to Shturman. Someone has swiped it, so the balance is no longer intact and it will never hang on Akula's wall. He will still buy the plastic."
+      }
+    },
+    "addtoInventorySlots": [],
+    "addtoModSlots": false,
+    "modSlot": [],
+    "addtoSpecialSlots": false,
+    "addtoSecureFilters": false,
+    "addtoTraders": false,
+    "addtoBots": false,
+    "addtoStaticLootContainers": false,
+    "masteries": false,
+    "addWeaponPreset": false
+  },
+  "73442091fdbe130e9750aa51": {
+    "itemTplToClone": "590c621186f774138d11ea29",
+    "parentId": "5448ecbe4bdc2d60728b4568",
+    "handbookParentId": "5c518ed586f774119a772aee",
+    "registerInHandbook": true,
+    "handbookPriceRoubles": 250000,
+    "registerInFleaPrices": false,
+    "overrideProperties": {
+      "Name": "AKULA FINANCIAL card \"Contractor Black\"",
+      "ShortName": "Contract",
+      "Description": "AKULA FINANCIAL card \"Contractor Black\"",
+      "Width": 1,
+      "Height": 1,
+      "Weight": 0.01,
+      "BackgroundColor": "violet",
+      "Prefab": {
+        "path": "akula/card_named_goons.bundle",
+        "rcid": ""
+      },
+      "UsePrefab": {
+        "path": "",
+        "rcid": ""
+      },
+      "ItemSound": "item_plastic_generic",
+      "DropSoundType": "None",
+      "StackMaxSize": 1,
+      "StackObjectsCount": 1,
+      "CanSellOnRagfair": false,
+      "CanRequireOnRagfair": false,
+      "InsuranceDisabled": true,
+      "IsAlwaysAvailableForInsurance": false,
+      "IsUnsaleable": false,
+      "IsUnbuyable": false,
+      "QuestItem": false,
+      "ExaminedByDefault": false,
+      "ExamineTime": 1,
+      "ExamineExperience": 10,
+      "LootExperience": 20,
+      "DiscardLimit": -1,
+      "MergesWithChildren": false
+    },
+    "locales": {
+      "en": {
+        "name": "AKULA FINANCIAL card \"Contractor Black\"",
+        "shortName": "Contract",
+        "description": "A card Akula issued personally to the Goons. A shared account for a team that settles invoices with rifles. One card, three signatures. It carries a heavy balance. Swipe it, or take it to Akula intact for his Collection. Not both."
+      }
+    },
+    "addtoInventorySlots": [],
+    "addtoModSlots": false,
+    "modSlot": [],
+    "addtoSpecialSlots": false,
+    "addtoSecureFilters": false,
+    "addtoTraders": false,
+    "addtoBots": false,
+    "addtoStaticLootContainers": false,
+    "masteries": false,
+    "addWeaponPreset": false
+  },
+  "4a5842fb3126c1734656d013": {
+    "itemTplToClone": "590c621186f774138d11ea29",
+    "parentId": "5448ecbe4bdc2d60728b4568",
+    "handbookParentId": "5c518ed586f774119a772aee",
+    "registerInHandbook": true,
+    "handbookPriceRoubles": 60000,
+    "registerInFleaPrices": false,
+    "overrideProperties": {
+      "Name": "AKULA FINANCIAL card \"Contractor Black\" (swiped)",
+      "ShortName": "Contract",
+      "Description": "AKULA FINANCIAL card \"Contractor Black\" (swiped)",
+      "Width": 1,
+      "Height": 1,
+      "Weight": 0.01,
+      "BackgroundColor": "grey",
+      "Prefab": {
+        "path": "akula/card_drained_goons.bundle",
+        "rcid": ""
+      },
+      "UsePrefab": {
+        "path": "",
+        "rcid": ""
+      },
+      "ItemSound": "item_plastic_generic",
+      "DropSoundType": "None",
+      "StackMaxSize": 1,
+      "StackObjectsCount": 1,
+      "CanSellOnRagfair": false,
+      "CanRequireOnRagfair": false,
+      "InsuranceDisabled": true,
+      "IsAlwaysAvailableForInsurance": false,
+      "IsUnsaleable": false,
+      "IsUnbuyable": false,
+      "QuestItem": false,
+      "ExaminedByDefault": true,
+      "ExamineTime": 1,
+      "ExamineExperience": 10,
+      "LootExperience": 20,
+      "DiscardLimit": -1,
+      "MergesWithChildren": false
+    },
+    "locales": {
+      "en": {
+        "name": "AKULA FINANCIAL card \"Contractor Black\" (swiped)",
+        "shortName": "Contract",
+        "description": "The card Akula issued to the Goons. Someone has swiped it, so the balance is no longer intact and it will never hang on Akula's wall. He will still buy the plastic."
+      }
+    },
+    "addtoInventorySlots": [],
+    "addtoModSlots": false,
+    "modSlot": [],
+    "addtoSpecialSlots": false,
+    "addtoSecureFilters": false,
+    "addtoTraders": false,
+    "addtoBots": false,
+    "addtoStaticLootContainers": false,
+    "masteries": false,
+    "addWeaponPreset": false
+  },
+  "0db8146c283a0501f712e7d5": {
+    "itemTplToClone": "590c621186f774138d11ea29",
+    "parentId": "5448ecbe4bdc2d60728b4568",
+    "handbookParentId": "5c518ed586f774119a772aee",
+    "registerInHandbook": true,
+    "handbookPriceRoubles": 250000,
+    "registerInFleaPrices": false,
+    "overrideProperties": {
+      "Name": "AKULA FINANCIAL card \"Long Watch\"",
+      "ShortName": "L.Watch",
+      "Description": "AKULA FINANCIAL card \"Long Watch\"",
+      "Width": 1,
+      "Height": 1,
+      "Weight": 0.01,
+      "BackgroundColor": "violet",
+      "Prefab": {
+        "path": "assets/content/items/spec/item_keycard_lab/item_keycard_lab_violet.bundle",
+        "rcid": ""
+      },
+      "UsePrefab": {
+        "path": "",
+        "rcid": ""
+      },
+      "ItemSound": "item_plastic_generic",
+      "DropSoundType": "None",
+      "StackMaxSize": 1,
+      "StackObjectsCount": 1,
+      "CanSellOnRagfair": false,
+      "CanRequireOnRagfair": false,
+      "InsuranceDisabled": true,
+      "IsAlwaysAvailableForInsurance": false,
+      "IsUnsaleable": false,
+      "IsUnbuyable": false,
+      "QuestItem": false,
+      "ExaminedByDefault": false,
+      "ExamineTime": 1,
+      "ExamineExperience": 10,
+      "LootExperience": 20,
+      "DiscardLimit": -1,
+      "MergesWithChildren": false
+    },
+    "locales": {
+      "en": {
+        "name": "AKULA FINANCIAL card \"Long Watch\"",
+        "shortName": "L.Watch",
+        "description": "A card Akula issued personally to Zryachiy. Lighthouse tithes from the faithful. The account has never once been seen. It carries a heavy balance. Swipe it, or take it to Akula intact for his Collection. Not both."
+      }
+    },
+    "addtoInventorySlots": [],
+    "addtoModSlots": false,
+    "modSlot": [],
+    "addtoSpecialSlots": false,
+    "addtoSecureFilters": false,
+    "addtoTraders": false,
+    "addtoBots": false,
+    "addtoStaticLootContainers": false,
+    "masteries": false,
+    "addWeaponPreset": false
+  },
+  "45fdd5d8b9446680624c2f73": {
+    "itemTplToClone": "590c621186f774138d11ea29",
+    "parentId": "5448ecbe4bdc2d60728b4568",
+    "handbookParentId": "5c518ed586f774119a772aee",
+    "registerInHandbook": true,
+    "handbookPriceRoubles": 60000,
+    "registerInFleaPrices": false,
+    "overrideProperties": {
+      "Name": "AKULA FINANCIAL card \"Long Watch\" (swiped)",
+      "ShortName": "L.Watch",
+      "Description": "AKULA FINANCIAL card \"Long Watch\" (swiped)",
+      "Width": 1,
+      "Height": 1,
+      "Weight": 0.01,
+      "BackgroundColor": "grey",
+      "Prefab": {
+        "path": "assets/content/items/spec/item_keycard_lab/item_keycard_lab_violet.bundle",
+        "rcid": ""
+      },
+      "UsePrefab": {
+        "path": "",
+        "rcid": ""
+      },
+      "ItemSound": "item_plastic_generic",
+      "DropSoundType": "None",
+      "StackMaxSize": 1,
+      "StackObjectsCount": 1,
+      "CanSellOnRagfair": false,
+      "CanRequireOnRagfair": false,
+      "InsuranceDisabled": true,
+      "IsAlwaysAvailableForInsurance": false,
+      "IsUnsaleable": false,
+      "IsUnbuyable": false,
+      "QuestItem": false,
+      "ExaminedByDefault": true,
+      "ExamineTime": 1,
+      "ExamineExperience": 10,
+      "LootExperience": 20,
+      "DiscardLimit": -1,
+      "MergesWithChildren": false
+    },
+    "locales": {
+      "en": {
+        "name": "AKULA FINANCIAL card \"Long Watch\" (swiped)",
+        "shortName": "L.Watch",
+        "description": "The card Akula issued to Zryachiy. Someone has swiped it, so the balance is no longer intact and it will never hang on Akula's wall. He will still buy the plastic."
+      }
+    },
+    "addtoInventorySlots": [],
+    "addtoModSlots": false,
+    "modSlot": [],
+    "addtoSpecialSlots": false,
+    "addtoSecureFilters": false,
+    "addtoTraders": false,
+    "addtoBots": false,
+    "addtoStaticLootContainers": false,
+    "masteries": false,
+    "addWeaponPreset": false
+  },
+  "78d56ce03c1d42360df089d3": {
+    "itemTplToClone": "590c621186f774138d11ea29",
+    "parentId": "5448ecbe4bdc2d60728b4568",
+    "handbookParentId": "5c518ed586f774119a772aee",
+    "registerInHandbook": true,
+    "handbookPriceRoubles": 250000,
+    "registerInFleaPrices": false,
+    "overrideProperties": {
+      "Name": "AKULA FINANCIAL card \"Factory Ghost\"",
+      "ShortName": "Ghost",
+      "Description": "AKULA FINANCIAL card \"Factory Ghost\"",
+      "Width": 1,
+      "Height": 1,
+      "Weight": 0.01,
+      "BackgroundColor": "violet",
+      "Prefab": {
+        "path": "akula/card_named_shadow.bundle",
+        "rcid": ""
+      },
+      "UsePrefab": {
+        "path": "",
+        "rcid": ""
+      },
+      "ItemSound": "item_plastic_generic",
+      "DropSoundType": "None",
+      "StackMaxSize": 1,
+      "StackObjectsCount": 1,
+      "CanSellOnRagfair": false,
+      "CanRequireOnRagfair": false,
+      "InsuranceDisabled": true,
+      "IsAlwaysAvailableForInsurance": false,
+      "IsUnsaleable": false,
+      "IsUnbuyable": false,
+      "QuestItem": false,
+      "ExaminedByDefault": false,
+      "ExamineTime": 1,
+      "ExamineExperience": 10,
+      "LootExperience": 20,
+      "DiscardLimit": -1,
+      "MergesWithChildren": false
+    },
+    "locales": {
+      "en": {
+        "name": "AKULA FINANCIAL card \"Factory Ghost\"",
+        "shortName": "Ghost",
+        "description": "A card Akula issued personally to Shadow of Tagilla. Opened for something that lives under the ground. Akula opened it himself, then washed his hands twice. It carries a heavy balance. Swipe it, or take it to Akula intact for his Collection. Not both."
+      }
+    },
+    "addtoInventorySlots": [],
+    "addtoModSlots": false,
+    "modSlot": [],
+    "addtoSpecialSlots": false,
+    "addtoSecureFilters": false,
+    "addtoTraders": false,
+    "addtoBots": false,
+    "addtoStaticLootContainers": false,
+    "masteries": false,
+    "addWeaponPreset": false
+  },
+  "b0c2e3175cee1c8cdc17d226": {
+    "itemTplToClone": "590c621186f774138d11ea29",
+    "parentId": "5448ecbe4bdc2d60728b4568",
+    "handbookParentId": "5c518ed586f774119a772aee",
+    "registerInHandbook": true,
+    "handbookPriceRoubles": 60000,
+    "registerInFleaPrices": false,
+    "overrideProperties": {
+      "Name": "AKULA FINANCIAL card \"Factory Ghost\" (swiped)",
+      "ShortName": "Ghost",
+      "Description": "AKULA FINANCIAL card \"Factory Ghost\" (swiped)",
+      "Width": 1,
+      "Height": 1,
+      "Weight": 0.01,
+      "BackgroundColor": "grey",
+      "Prefab": {
+        "path": "akula/card_drained_shadow.bundle",
+        "rcid": ""
+      },
+      "UsePrefab": {
+        "path": "",
+        "rcid": ""
+      },
+      "ItemSound": "item_plastic_generic",
+      "DropSoundType": "None",
+      "StackMaxSize": 1,
+      "StackObjectsCount": 1,
+      "CanSellOnRagfair": false,
+      "CanRequireOnRagfair": false,
+      "InsuranceDisabled": true,
+      "IsAlwaysAvailableForInsurance": false,
+      "IsUnsaleable": false,
+      "IsUnbuyable": false,
+      "QuestItem": false,
+      "ExaminedByDefault": true,
+      "ExamineTime": 1,
+      "ExamineExperience": 10,
+      "LootExperience": 20,
+      "DiscardLimit": -1,
+      "MergesWithChildren": false
+    },
+    "locales": {
+      "en": {
+        "name": "AKULA FINANCIAL card \"Factory Ghost\" (swiped)",
+        "shortName": "Ghost",
+        "description": "The card Akula issued to Shadow of Tagilla. Someone has swiped it, so the balance is no longer intact and it will never hang on Akula's wall. He will still buy the plastic."
+      }
+    },
+    "addtoInventorySlots": [],
+    "addtoModSlots": false,
+    "modSlot": [],
+    "addtoSpecialSlots": false,
+    "addtoSecureFilters": false,
+    "addtoTraders": false,
+    "addtoBots": false,
+    "addtoStaticLootContainers": false,
+    "masteries": false,
+    "addWeaponPreset": false
+  },
+  "749c97779f4c9aa45b047b9c": {
+    "itemTplToClone": "590c621186f774138d11ea29",
+    "parentId": "5448ecbe4bdc2d60728b4568",
+    "handbookParentId": "5c518ed586f774119a772aee",
+    "registerInHandbook": true,
+    "handbookPriceRoubles": 250000,
+    "registerInFleaPrices": false,
+    "overrideProperties": {
+      "Name": "AKULA FINANCIAL card \"Whip Hand\"",
+      "ShortName": "Whip",
+      "Description": "AKULA FINANCIAL card \"Whip Hand\"",
+      "Width": 1,
+      "Height": 1,
+      "Weight": 0.01,
+      "BackgroundColor": "violet",
+      "Prefab": {
+        "path": "akula/card_named_scourge.bundle",
+        "rcid": ""
+      },
+      "UsePrefab": {
+        "path": "",
+        "rcid": ""
+      },
+      "ItemSound": "item_plastic_generic",
+      "DropSoundType": "None",
+      "StackMaxSize": 1,
+      "StackObjectsCount": 1,
+      "CanSellOnRagfair": false,
+      "CanRequireOnRagfair": false,
+      "InsuranceDisabled": true,
+      "IsAlwaysAvailableForInsurance": false,
+      "IsUnsaleable": false,
+      "IsUnbuyable": false,
+      "QuestItem": false,
+      "ExaminedByDefault": false,
+      "ExamineTime": 1,
+      "ExamineExperience": 10,
+      "LootExperience": 20,
+      "DiscardLimit": -1,
+      "MergesWithChildren": false
+    },
+    "locales": {
+      "en": {
+        "name": "AKULA FINANCIAL card \"Whip Hand\"",
+        "shortName": "Whip",
+        "description": "A card Akula issued personally to Scourge. Paid out of the Labs. TerraGroup never noticed the leak; Scourge was the leak. It carries a heavy balance. Swipe it, or take it to Akula intact for his Collection. Not both."
+      }
+    },
+    "addtoInventorySlots": [],
+    "addtoModSlots": false,
+    "modSlot": [],
+    "addtoSpecialSlots": false,
+    "addtoSecureFilters": false,
+    "addtoTraders": false,
+    "addtoBots": false,
+    "addtoStaticLootContainers": false,
+    "masteries": false,
+    "addWeaponPreset": false
+  },
+  "2300b0c36991b85bb6ce5bf5": {
+    "itemTplToClone": "590c621186f774138d11ea29",
+    "parentId": "5448ecbe4bdc2d60728b4568",
+    "handbookParentId": "5c518ed586f774119a772aee",
+    "registerInHandbook": true,
+    "handbookPriceRoubles": 60000,
+    "registerInFleaPrices": false,
+    "overrideProperties": {
+      "Name": "AKULA FINANCIAL card \"Whip Hand\" (swiped)",
+      "ShortName": "Whip",
+      "Description": "AKULA FINANCIAL card \"Whip Hand\" (swiped)",
+      "Width": 1,
+      "Height": 1,
+      "Weight": 0.01,
+      "BackgroundColor": "grey",
+      "Prefab": {
+        "path": "akula/card_drained_scourge.bundle",
+        "rcid": ""
+      },
+      "UsePrefab": {
+        "path": "",
+        "rcid": ""
+      },
+      "ItemSound": "item_plastic_generic",
+      "DropSoundType": "None",
+      "StackMaxSize": 1,
+      "StackObjectsCount": 1,
+      "CanSellOnRagfair": false,
+      "CanRequireOnRagfair": false,
+      "InsuranceDisabled": true,
+      "IsAlwaysAvailableForInsurance": false,
+      "IsUnsaleable": false,
+      "IsUnbuyable": false,
+      "QuestItem": false,
+      "ExaminedByDefault": true,
+      "ExamineTime": 1,
+      "ExamineExperience": 10,
+      "LootExperience": 20,
+      "DiscardLimit": -1,
+      "MergesWithChildren": false
+    },
+    "locales": {
+      "en": {
+        "name": "AKULA FINANCIAL card \"Whip Hand\" (swiped)",
+        "shortName": "Whip",
+        "description": "The card Akula issued to Scourge. Someone has swiped it, so the balance is no longer intact and it will never hang on Akula's wall. He will still buy the plastic."
+      }
+    },
+    "addtoInventorySlots": [],
+    "addtoModSlots": false,
+    "modSlot": [],
+    "addtoSpecialSlots": false,
+    "addtoSecureFilters": false,
+    "addtoTraders": false,
+    "addtoBots": false,
+    "addtoStaticLootContainers": false,
+    "masteries": false,
+    "addWeaponPreset": false
+  },
+  "7d5e7620c89f4125dc1e9927": {
+    "itemTplToClone": "590c621186f774138d11ea29",
+    "parentId": "5448ecbe4bdc2d60728b4568",
+    "handbookParentId": "5c518ed586f774119a772aee",
+    "registerInHandbook": true,
+    "handbookPriceRoubles": 250000,
+    "registerInFleaPrices": false,
+    "overrideProperties": {
+      "Name": "AKULA FINANCIAL card \"Night Ledger\"",
+      "ShortName": "Ledger",
+      "Description": "AKULA FINANCIAL card \"Night Ledger\"",
+      "Width": 1,
+      "Height": 1,
+      "Weight": 0.01,
+      "BackgroundColor": "violet",
+      "Prefab": {
+        "path": "akula/card_named_wedge.bundle",
+        "rcid": ""
+      },
+      "UsePrefab": {
+        "path": "",
+        "rcid": ""
+      },
+      "ItemSound": "item_plastic_generic",
+      "DropSoundType": "None",
+      "StackMaxSize": 1,
+      "StackObjectsCount": 1,
+      "CanSellOnRagfair": false,
+      "CanRequireOnRagfair": false,
+      "InsuranceDisabled": true,
+      "IsAlwaysAvailableForInsurance": false,
+      "IsUnsaleable": false,
+      "IsUnbuyable": false,
+      "QuestItem": false,
+      "ExaminedByDefault": false,
+      "ExamineTime": 1,
+      "ExamineExperience": 10,
+      "LootExperience": 20,
+      "DiscardLimit": -1,
+      "MergesWithChildren": false
+    },
+    "locales": {
+      "en": {
+        "name": "AKULA FINANCIAL card \"Night Ledger\"",
+        "shortName": "Ledger",
+        "description": "A card Akula issued personally to Wedge. Black Division's commander keeps a private book. Akula keeps the copy. It carries a heavy balance. Swipe it, or take it to Akula intact for his Collection. Not both."
+      }
+    },
+    "addtoInventorySlots": [],
+    "addtoModSlots": false,
+    "modSlot": [],
+    "addtoSpecialSlots": false,
+    "addtoSecureFilters": false,
+    "addtoTraders": false,
+    "addtoBots": false,
+    "addtoStaticLootContainers": false,
+    "masteries": false,
+    "addWeaponPreset": false
+  },
+  "95f88f87e76276c2b3aa6e46": {
+    "itemTplToClone": "590c621186f774138d11ea29",
+    "parentId": "5448ecbe4bdc2d60728b4568",
+    "handbookParentId": "5c518ed586f774119a772aee",
+    "registerInHandbook": true,
+    "handbookPriceRoubles": 60000,
+    "registerInFleaPrices": false,
+    "overrideProperties": {
+      "Name": "AKULA FINANCIAL card \"Night Ledger\" (swiped)",
+      "ShortName": "Ledger",
+      "Description": "AKULA FINANCIAL card \"Night Ledger\" (swiped)",
+      "Width": 1,
+      "Height": 1,
+      "Weight": 0.01,
+      "BackgroundColor": "grey",
+      "Prefab": {
+        "path": "akula/card_drained_wedge.bundle",
+        "rcid": ""
+      },
+      "UsePrefab": {
+        "path": "",
+        "rcid": ""
+      },
+      "ItemSound": "item_plastic_generic",
+      "DropSoundType": "None",
+      "StackMaxSize": 1,
+      "StackObjectsCount": 1,
+      "CanSellOnRagfair": false,
+      "CanRequireOnRagfair": false,
+      "InsuranceDisabled": true,
+      "IsAlwaysAvailableForInsurance": false,
+      "IsUnsaleable": false,
+      "IsUnbuyable": false,
+      "QuestItem": false,
+      "ExaminedByDefault": true,
+      "ExamineTime": 1,
+      "ExamineExperience": 10,
+      "LootExperience": 20,
+      "DiscardLimit": -1,
+      "MergesWithChildren": false
+    },
+    "locales": {
+      "en": {
+        "name": "AKULA FINANCIAL card \"Night Ledger\" (swiped)",
+        "shortName": "Ledger",
+        "description": "The card Akula issued to Wedge. Someone has swiped it, so the balance is no longer intact and it will never hang on Akula's wall. He will still buy the plastic."
+      }
+    },
+    "addtoInventorySlots": [],
+    "addtoModSlots": false,
+    "modSlot": [],
+    "addtoSpecialSlots": false,
+    "addtoSecureFilters": false,
+    "addtoTraders": false,
+    "addtoBots": false,
+    "addtoStaticLootContainers": false,
+    "masteries": false,
+    "addWeaponPreset": false
+  },
+  "a75d524a5a04728fc48e2289": {
+    "itemTplToClone": "590c621186f774138d11ea29",
+    "parentId": "5448ecbe4bdc2d60728b4568",
+    "handbookParentId": "5c518ed586f774119a772aee",
+    "registerInHandbook": true,
+    "handbookPriceRoubles": 250000,
+    "registerInFleaPrices": false,
+    "overrideProperties": {
+      "Name": "AKULA FINANCIAL card \"Division Issue\"",
+      "ShortName": "Division",
+      "Description": "AKULA FINANCIAL card \"Division Issue\"",
+      "Width": 1,
+      "Height": 1,
+      "Weight": 0.01,
+      "BackgroundColor": "violet",
+      "Prefab": {
+        "path": "akula/card_named_blackdiv.bundle",
+        "rcid": ""
+      },
+      "UsePrefab": {
+        "path": "",
+        "rcid": ""
+      },
+      "ItemSound": "item_plastic_generic",
+      "DropSoundType": "None",
+      "StackMaxSize": 1,
+      "StackObjectsCount": 1,
+      "CanSellOnRagfair": false,
+      "CanRequireOnRagfair": false,
+      "InsuranceDisabled": true,
+      "IsAlwaysAvailableForInsurance": false,
+      "IsUnsaleable": false,
+      "IsUnbuyable": false,
+      "QuestItem": false,
+      "ExaminedByDefault": false,
+      "ExamineTime": 1,
+      "ExamineExperience": 10,
+      "LootExperience": 20,
+      "DiscardLimit": -1,
+      "MergesWithChildren": false
+    },
+    "locales": {
+      "en": {
+        "name": "AKULA FINANCIAL card \"Division Issue\"",
+        "shortName": "Division",
+        "description": "A card Akula issued personally to Black Division. Standard issue to Black Division operators. One account for the unit, paid out of somebody's war chest. It carries a heavy balance. Swipe it, or take it to Akula intact for his Collection. Not both."
+      }
+    },
+    "addtoInventorySlots": [],
+    "addtoModSlots": false,
+    "modSlot": [],
+    "addtoSpecialSlots": false,
+    "addtoSecureFilters": false,
+    "addtoTraders": false,
+    "addtoBots": false,
+    "addtoStaticLootContainers": false,
+    "masteries": false,
+    "addWeaponPreset": false
+  },
+  "cbb2614e4c2a73a5035e87e9": {
+    "itemTplToClone": "590c621186f774138d11ea29",
+    "parentId": "5448ecbe4bdc2d60728b4568",
+    "handbookParentId": "5c518ed586f774119a772aee",
+    "registerInHandbook": true,
+    "handbookPriceRoubles": 60000,
+    "registerInFleaPrices": false,
+    "overrideProperties": {
+      "Name": "AKULA FINANCIAL card \"Division Issue\" (swiped)",
+      "ShortName": "Division",
+      "Description": "AKULA FINANCIAL card \"Division Issue\" (swiped)",
+      "Width": 1,
+      "Height": 1,
+      "Weight": 0.01,
+      "BackgroundColor": "grey",
+      "Prefab": {
+        "path": "akula/card_drained_blackdiv.bundle",
+        "rcid": ""
+      },
+      "UsePrefab": {
+        "path": "",
+        "rcid": ""
+      },
+      "ItemSound": "item_plastic_generic",
+      "DropSoundType": "None",
+      "StackMaxSize": 1,
+      "StackObjectsCount": 1,
+      "CanSellOnRagfair": false,
+      "CanRequireOnRagfair": false,
+      "InsuranceDisabled": true,
+      "IsAlwaysAvailableForInsurance": false,
+      "IsUnsaleable": false,
+      "IsUnbuyable": false,
+      "QuestItem": false,
+      "ExaminedByDefault": true,
+      "ExamineTime": 1,
+      "ExamineExperience": 10,
+      "LootExperience": 20,
+      "DiscardLimit": -1,
+      "MergesWithChildren": false
+    },
+    "locales": {
+      "en": {
+        "name": "AKULA FINANCIAL card \"Division Issue\" (swiped)",
+        "shortName": "Division",
+        "description": "The card Akula issued to Black Division. Someone has swiped it, so the balance is no longer intact and it will never hang on Akula's wall. He will still buy the plastic."
+      }
+    },
+    "addtoInventorySlots": [],
+    "addtoModSlots": false,
+    "modSlot": [],
+    "addtoSpecialSlots": false,
+    "addtoSecureFilters": false,
+    "addtoTraders": false,
+    "addtoBots": false,
+    "addtoStaticLootContainers": false,
+    "masteries": false,
+    "addWeaponPreset": false
+  },
+  "c48f4345cf720d351cba8074": {
+    "itemTplToClone": "590c621186f774138d11ea29",
+    "parentId": "5448ecbe4bdc2d60728b4568",
+    "handbookParentId": "5c518ed586f774119a772aee",
+    "registerInHandbook": true,
+    "handbookPriceRoubles": 250000,
+    "registerInFleaPrices": false,
+    "overrideProperties": {
+      "Name": "AKULA FINANCIAL card \"Klimov Beat\"",
+      "ShortName": "Klimov",
+      "Description": "AKULA FINANCIAL card \"Klimov Beat\"",
+      "Width": 1,
+      "Height": 1,
+      "Weight": 0.01,
+      "BackgroundColor": "violet",
+      "Prefab": {
+        "path": "akula/card_named_kolontay.bundle",
+        "rcid": ""
+      },
+      "UsePrefab": {
+        "path": "",
+        "rcid": ""
+      },
+      "ItemSound": "item_plastic_generic",
+      "DropSoundType": "None",
+      "StackMaxSize": 1,
+      "StackObjectsCount": 1,
+      "CanSellOnRagfair": false,
+      "CanRequireOnRagfair": false,
+      "InsuranceDisabled": true,
+      "IsAlwaysAvailableForInsurance": false,
+      "IsUnsaleable": false,
+      "IsUnbuyable": false,
+      "QuestItem": false,
+      "ExaminedByDefault": false,
+      "ExamineTime": 1,
+      "ExamineExperience": 10,
+      "LootExperience": 20,
+      "DiscardLimit": -1,
+      "MergesWithChildren": false
+    },
+    "locales": {
+      "en": {
+        "name": "AKULA FINANCIAL card \"Klimov Beat\"",
+        "shortName": "Klimov",
+        "description": "A card Akula issued personally to Kolontay. Opened in his patrol days on Klimov Street. The fines he collected on the beat never reached the station. It carries a heavy balance. Swipe it, or take it to Akula intact for his Collection. Not both."
+      }
+    },
+    "addtoInventorySlots": [],
+    "addtoModSlots": false,
+    "modSlot": [],
+    "addtoSpecialSlots": false,
+    "addtoSecureFilters": false,
+    "addtoTraders": false,
+    "addtoBots": false,
+    "addtoStaticLootContainers": false,
+    "masteries": false,
+    "addWeaponPreset": false
+  },
+  "e48f6aac3164ff21ca5f0ccb": {
+    "itemTplToClone": "590c621186f774138d11ea29",
+    "parentId": "5448ecbe4bdc2d60728b4568",
+    "handbookParentId": "5c518ed586f774119a772aee",
+    "registerInHandbook": true,
+    "handbookPriceRoubles": 60000,
+    "registerInFleaPrices": false,
+    "overrideProperties": {
+      "Name": "AKULA FINANCIAL card \"Klimov Beat\" (swiped)",
+      "ShortName": "Klimov",
+      "Description": "AKULA FINANCIAL card \"Klimov Beat\" (swiped)",
+      "Width": 1,
+      "Height": 1,
+      "Weight": 0.01,
+      "BackgroundColor": "grey",
+      "Prefab": {
+        "path": "akula/card_drained_kolontay.bundle",
+        "rcid": ""
+      },
+      "UsePrefab": {
+        "path": "",
+        "rcid": ""
+      },
+      "ItemSound": "item_plastic_generic",
+      "DropSoundType": "None",
+      "StackMaxSize": 1,
+      "StackObjectsCount": 1,
+      "CanSellOnRagfair": false,
+      "CanRequireOnRagfair": false,
+      "InsuranceDisabled": true,
+      "IsAlwaysAvailableForInsurance": false,
+      "IsUnsaleable": false,
+      "IsUnbuyable": false,
+      "QuestItem": false,
+      "ExaminedByDefault": true,
+      "ExamineTime": 1,
+      "ExamineExperience": 10,
+      "LootExperience": 20,
+      "DiscardLimit": -1,
+      "MergesWithChildren": false
+    },
+    "locales": {
+      "en": {
+        "name": "AKULA FINANCIAL card \"Klimov Beat\" (swiped)",
+        "shortName": "Klimov",
+        "description": "The card Akula issued to Kolontay. Someone has swiped it, so the balance is no longer intact and it will never hang on Akula's wall. He will still buy the plastic."
+      }
+    },
+    "addtoInventorySlots": [],
+    "addtoModSlots": false,
+    "modSlot": [],
+    "addtoSpecialSlots": false,
+    "addtoSecureFilters": false,
+    "addtoTraders": false,
+    "addtoBots": false,
+    "addtoStaticLootContainers": false,
+    "masteries": false,
+    "addWeaponPreset": false
+  },
+  "6cd4e03638b1161ed60c6fb8": {
+    "itemTplToClone": "590c621186f774138d11ea29",
+    "parentId": "5448ecbe4bdc2d60728b4568",
+    "handbookParentId": "5c518ed586f774119a772aee",
+    "registerInHandbook": true,
+    "handbookPriceRoubles": 250000,
+    "registerInFleaPrices": false,
+    "overrideProperties": {
+      "Name": "AKULA FINANCIAL card \"Motor Pool\"",
+      "ShortName": "M.Pool",
+      "Description": "AKULA FINANCIAL card \"Motor Pool\"",
+      "Width": 1,
+      "Height": 1,
+      "Weight": 0.01,
+      "BackgroundColor": "violet",
+      "Prefab": {
+        "path": "akula/card_named_kaban.bundle",
+        "rcid": ""
+      },
+      "UsePrefab": {
+        "path": "",
+        "rcid": ""
+      },
+      "ItemSound": "item_plastic_generic",
+      "DropSoundType": "None",
+      "StackMaxSize": 1,
+      "StackObjectsCount": 1,
+      "CanSellOnRagfair": false,
+      "CanRequireOnRagfair": false,
+      "InsuranceDisabled": true,
+      "IsAlwaysAvailableForInsurance": false,
+      "IsUnsaleable": false,
+      "IsUnbuyable": false,
+      "QuestItem": false,
+      "ExaminedByDefault": false,
+      "ExamineTime": 1,
+      "ExamineExperience": 10,
+      "LootExperience": 20,
+      "DiscardLimit": -1,
+      "MergesWithChildren": false
+    },
+    "locales": {
+      "en": {
+        "name": "AKULA FINANCIAL card \"Motor Pool\"",
+        "shortName": "M.Pool",
+        "description": "A card Akula issued personally to Kaban. Opened at the dealership on the Streets to keep the motor pool running: fuel, tyres and belt-fed ammunition, all paid for in cash nobody could trace. It carries a heavy balance. Swipe it, or take it to Akula intact for his Collection. Not both."
+      }
+    },
+    "addtoInventorySlots": [],
+    "addtoModSlots": false,
+    "modSlot": [],
+    "addtoSpecialSlots": false,
+    "addtoSecureFilters": false,
+    "addtoTraders": false,
+    "addtoBots": false,
+    "addtoStaticLootContainers": false,
+    "masteries": false,
+    "addWeaponPreset": false
+  },
+  "cda3ea64682189d9b853b3e7": {
+    "itemTplToClone": "590c621186f774138d11ea29",
+    "parentId": "5448ecbe4bdc2d60728b4568",
+    "handbookParentId": "5c518ed586f774119a772aee",
+    "registerInHandbook": true,
+    "handbookPriceRoubles": 60000,
+    "registerInFleaPrices": false,
+    "overrideProperties": {
+      "Name": "AKULA FINANCIAL card \"Motor Pool\" (swiped)",
+      "ShortName": "M.Pool",
+      "Description": "AKULA FINANCIAL card \"Motor Pool\" (swiped)",
+      "Width": 1,
+      "Height": 1,
+      "Weight": 0.01,
+      "BackgroundColor": "grey",
+      "Prefab": {
+        "path": "akula/card_drained_kaban.bundle",
+        "rcid": ""
+      },
+      "UsePrefab": {
+        "path": "",
+        "rcid": ""
+      },
+      "ItemSound": "item_plastic_generic",
+      "DropSoundType": "None",
+      "StackMaxSize": 1,
+      "StackObjectsCount": 1,
+      "CanSellOnRagfair": false,
+      "CanRequireOnRagfair": false,
+      "InsuranceDisabled": true,
+      "IsAlwaysAvailableForInsurance": false,
+      "IsUnsaleable": false,
+      "IsUnbuyable": false,
+      "QuestItem": false,
+      "ExaminedByDefault": true,
+      "ExamineTime": 1,
+      "ExamineExperience": 10,
+      "LootExperience": 20,
+      "DiscardLimit": -1,
+      "MergesWithChildren": false
+    },
+    "locales": {
+      "en": {
+        "name": "AKULA FINANCIAL card \"Motor Pool\" (swiped)",
+        "shortName": "M.Pool",
+        "description": "The card Akula issued to Kaban. Someone has swiped it, so the balance is no longer intact and it will never hang on Akula's wall. He will still buy the plastic."
+      }
+    },
+    "addtoInventorySlots": [],
+    "addtoModSlots": false,
+    "modSlot": [],
+    "addtoSpecialSlots": false,
+    "addtoSecureFilters": false,
+    "addtoTraders": false,
+    "addtoBots": false,
+    "addtoStaticLootContainers": false,
+    "masteries": false,
+    "addWeaponPreset": false
+  },
+  "075dd1cbea415019fad88392": {
+    "itemTplToClone": "590c621186f774138d11ea29",
+    "parentId": "5448ecbe4bdc2d60728b4568",
+    "handbookParentId": "5c518ed586f774119a772aee",
+    "registerInHandbook": true,
+    "handbookPriceRoubles": 250000,
+    "registerInFleaPrices": false,
+    "overrideProperties": {
+      "Name": "AKULA FINANCIAL card \"Night Flock\"",
+      "ShortName": "Flock",
+      "Description": "AKULA FINANCIAL card \"Night Flock\"",
+      "Width": 1,
+      "Height": 1,
+      "Weight": 0.01,
+      "BackgroundColor": "violet",
+      "Prefab": {
+        "path": "akula/card_named_cultists.bundle",
+        "rcid": ""
+      },
+      "UsePrefab": {
+        "path": "",
+        "rcid": ""
+      },
+      "ItemSound": "item_plastic_generic",
+      "DropSoundType": "None",
+      "StackMaxSize": 1,
+      "StackObjectsCount": 1,
+      "CanSellOnRagfair": false,
+      "CanRequireOnRagfair": false,
+      "InsuranceDisabled": true,
+      "IsAlwaysAvailableForInsurance": false,
+      "IsUnsaleable": false,
+      "IsUnbuyable": false,
+      "QuestItem": false,
+      "ExaminedByDefault": false,
+      "ExamineTime": 1,
+      "ExamineExperience": 10,
+      "LootExperience": 20,
+      "DiscardLimit": -1,
+      "MergesWithChildren": false
+    },
+    "locales": {
+      "en": {
+        "name": "AKULA FINANCIAL card \"Night Flock\"",
+        "shortName": "Flock",
+        "description": "A card Akula issued personally to the Cultists. One account for a flock that gathers after dark. The tithes arrive in envelopes, still warm, and nobody signs for them. It carries a heavy balance. Swipe it, or take it to Akula intact for his Collection. Not both."
+      }
+    },
+    "addtoInventorySlots": [],
+    "addtoModSlots": false,
+    "modSlot": [],
+    "addtoSpecialSlots": false,
+    "addtoSecureFilters": false,
+    "addtoTraders": false,
+    "addtoBots": false,
+    "addtoStaticLootContainers": false,
+    "masteries": false,
+    "addWeaponPreset": false
+  },
+  "b7de6fcd0ad982237a032f94": {
+    "itemTplToClone": "590c621186f774138d11ea29",
+    "parentId": "5448ecbe4bdc2d60728b4568",
+    "handbookParentId": "5c518ed586f774119a772aee",
+    "registerInHandbook": true,
+    "handbookPriceRoubles": 60000,
+    "registerInFleaPrices": false,
+    "overrideProperties": {
+      "Name": "AKULA FINANCIAL card \"Night Flock\" (swiped)",
+      "ShortName": "Flock",
+      "Description": "AKULA FINANCIAL card \"Night Flock\" (swiped)",
+      "Width": 1,
+      "Height": 1,
+      "Weight": 0.01,
+      "BackgroundColor": "grey",
+      "Prefab": {
+        "path": "akula/card_drained_cultists.bundle",
+        "rcid": ""
+      },
+      "UsePrefab": {
+        "path": "",
+        "rcid": ""
+      },
+      "ItemSound": "item_plastic_generic",
+      "DropSoundType": "None",
+      "StackMaxSize": 1,
+      "StackObjectsCount": 1,
+      "CanSellOnRagfair": false,
+      "CanRequireOnRagfair": false,
+      "InsuranceDisabled": true,
+      "IsAlwaysAvailableForInsurance": false,
+      "IsUnsaleable": false,
+      "IsUnbuyable": false,
+      "QuestItem": false,
+      "ExaminedByDefault": true,
+      "ExamineTime": 1,
+      "ExamineExperience": 10,
+      "LootExperience": 20,
+      "DiscardLimit": -1,
+      "MergesWithChildren": false
+    },
+    "locales": {
+      "en": {
+        "name": "AKULA FINANCIAL card \"Night Flock\" (swiped)",
+        "shortName": "Flock",
+        "description": "The card Akula issued to the Cultists. Someone has swiped it, so the balance is no longer intact and it will never hang on Akula's wall. He will still buy the plastic."
+      }
+    },
+    "addtoInventorySlots": [],
+    "addtoModSlots": false,
+    "modSlot": [],
+    "addtoSpecialSlots": false,
+    "addtoSecureFilters": false,
+    "addtoTraders": false,
+    "addtoBots": false,
+    "addtoStaticLootContainers": false,
+    "masteries": false,
+    "addWeaponPreset": false
+  },
+  "761cedba0409c974d5508200": {
+    "itemTplToClone": "590c621186f774138d11ea29",
+    "parentId": "5448ecbe4bdc2d60728b4568",
+    "handbookParentId": "5c518ed586f774119a772aee",
+    "registerInHandbook": true,
+    "handbookPriceRoubles": 250000,
+    "registerInFleaPrices": false,
+    "overrideProperties": {
+      "Name": "AKULA FINANCIAL card \"Marked Rite\"",
+      "ShortName": "Rite",
+      "Description": "AKULA FINANCIAL card \"Marked Rite\"",
+      "Width": 1,
+      "Height": 1,
+      "Weight": 0.01,
+      "BackgroundColor": "violet",
+      "Prefab": {
+        "path": "akula/card_named_priest.bundle",
+        "rcid": ""
+      },
+      "UsePrefab": {
+        "path": "",
+        "rcid": ""
+      },
+      "ItemSound": "item_plastic_generic",
+      "DropSoundType": "None",
+      "StackMaxSize": 1,
+      "StackObjectsCount": 1,
+      "CanSellOnRagfair": false,
+      "CanRequireOnRagfair": false,
+      "InsuranceDisabled": true,
+      "IsAlwaysAvailableForInsurance": false,
+      "IsUnsaleable": false,
+      "IsUnbuyable": false,
+      "QuestItem": false,
+      "ExaminedByDefault": false,
+      "ExamineTime": 1,
+      "ExamineExperience": 10,
+      "LootExperience": 20,
+      "DiscardLimit": -1,
+      "MergesWithChildren": false
+    },
+    "locales": {
+      "en": {
+        "name": "AKULA FINANCIAL card \"Marked Rite\"",
+        "shortName": "Rite",
+        "description": "A card Akula issued personally to the Priest. The Priest's own account, marked for the rites alone. Akula does not ask what the faithful are paying for. He suspects he knows. It carries a heavy balance. Swipe it, or take it to Akula intact for his Collection. Not both."
+      }
+    },
+    "addtoInventorySlots": [],
+    "addtoModSlots": false,
+    "modSlot": [],
+    "addtoSpecialSlots": false,
+    "addtoSecureFilters": false,
+    "addtoTraders": false,
+    "addtoBots": false,
+    "addtoStaticLootContainers": false,
+    "masteries": false,
+    "addWeaponPreset": false
+  },
+  "9a752787bdd99ff5f33a129b": {
+    "itemTplToClone": "590c621186f774138d11ea29",
+    "parentId": "5448ecbe4bdc2d60728b4568",
+    "handbookParentId": "5c518ed586f774119a772aee",
+    "registerInHandbook": true,
+    "handbookPriceRoubles": 60000,
+    "registerInFleaPrices": false,
+    "overrideProperties": {
+      "Name": "AKULA FINANCIAL card \"Marked Rite\" (swiped)",
+      "ShortName": "Rite",
+      "Description": "AKULA FINANCIAL card \"Marked Rite\" (swiped)",
+      "Width": 1,
+      "Height": 1,
+      "Weight": 0.01,
+      "BackgroundColor": "grey",
+      "Prefab": {
+        "path": "akula/card_drained_priest.bundle",
+        "rcid": ""
+      },
+      "UsePrefab": {
+        "path": "",
+        "rcid": ""
+      },
+      "ItemSound": "item_plastic_generic",
+      "DropSoundType": "None",
+      "StackMaxSize": 1,
+      "StackObjectsCount": 1,
+      "CanSellOnRagfair": false,
+      "CanRequireOnRagfair": false,
+      "InsuranceDisabled": true,
+      "IsAlwaysAvailableForInsurance": false,
+      "IsUnsaleable": false,
+      "IsUnbuyable": false,
+      "QuestItem": false,
+      "ExaminedByDefault": true,
+      "ExamineTime": 1,
+      "ExamineExperience": 10,
+      "LootExperience": 20,
+      "DiscardLimit": -1,
+      "MergesWithChildren": false
+    },
+    "locales": {
+      "en": {
+        "name": "AKULA FINANCIAL card \"Marked Rite\" (swiped)",
+        "shortName": "Rite",
+        "description": "The card Akula issued to the Priest. Someone has swiped it, so the balance is no longer intact and it will never hang on Akula's wall. He will still buy the plastic."
+      }
+    },
+    "addtoInventorySlots": [],
+    "addtoModSlots": false,
+    "modSlot": [],
+    "addtoSpecialSlots": false,
+    "addtoSecureFilters": false,
+    "addtoTraders": false,
+    "addtoBots": false,
+    "addtoStaticLootContainers": false,
+    "masteries": false,
+    "addWeaponPreset": false
+  },
+  "90057cf900293737118e917c": {
+    "itemTplToClone": "590c621186f774138d11ea29",
+    "parentId": "5448ecbe4bdc2d60728b4568",
+    "handbookParentId": "5c518ed586f774119a772aee",
+    "registerInHandbook": true,
+    "handbookPriceRoubles": 150000,
+    "registerInFleaPrices": false,
+    "overrideProperties": {
+      "Name": "AKULA FINANCIAL tribute seal",
+      "ShortName": "Seal",
+      "Description": "AKULA FINANCIAL tribute seal",
+      "Width": 1,
+      "Height": 1,
+      "Weight": 0.01,
+      "BackgroundColor": "violet",
+      "Prefab": {
+        "path": "akula/item_tribute_seal.bundle",
+        "rcid": ""
+      },
+      "UsePrefab": {
+        "path": "",
+        "rcid": ""
+      },
+      "ItemSound": "jewelry",
+      "DropSoundType": "None",
+      "StackMaxSize": 1,
+      "StackObjectsCount": 1,
+      "CanSellOnRagfair": false,
+      "CanRequireOnRagfair": false,
+      "InsuranceDisabled": true,
+      "IsAlwaysAvailableForInsurance": false,
+      "IsUnsaleable": true,
+      "IsUnbuyable": false,
+      "QuestItem": false,
+      "ExaminedByDefault": true,
+      "ExamineTime": 1,
+      "ExamineExperience": 10,
+      "LootExperience": 20,
+      "DiscardLimit": -1,
+      "MergesWithChildren": false
+    },
+    "locales": {
+      "en": {
+        "name": "AKULA FINANCIAL tribute seal",
+        "shortName": "Seal",
+        "description": "Akula's closing seal, struck when one of his personal accounts dies with its holder. He trades it for the spent plastic of any boss card, and asks for it back when he sells the things he does not show to everyone. It proves you were there when the account closed."
+      }
+    },
+    "addtoInventorySlots": [],
+    "addtoModSlots": false,
+    "modSlot": [],
+    "addtoSpecialSlots": false,
+    "addtoSecureFilters": false,
+    "addtoTraders": false,
+    "addtoBots": false,
+    "addtoStaticLootContainers": false,
+    "masteries": false,
+    "addWeaponPreset": false
+  }
+}

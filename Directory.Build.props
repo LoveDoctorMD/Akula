@@ -1,0 +1,20 @@
+<Project>
+  <!--
+    Path to the SPT 4.1 install the mod is compiled against and deployed to.
+    Override per machine without editing this file:
+      dotnet build -p:SptDir="C:\Games\SPT"
+  -->
+  <PropertyGroup>
+    <SptDir Condition="'$(SptDir)' == ''">C:\SPTarkov\SPT 4.1</SptDir>
+    <SptRuntime>$(SptDir)\SPT_Runtime</SptRuntime>
+    <SptServerMods>$(SptRuntime)\user\mods</SptServerMods>
+    <SptManaged>$(SptDir)\EscapeFromTarkov_Data\Managed</SptManaged>
+    <SptPlugins>$(SptDir)\BepInEx\plugins</SptPlugins>
+    <SptBepInExCore>$(SptDir)\BepInEx\core</SptBepInExCore>
+    <AkulaVersion>1.2.68</AkulaVersion>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>disable</ImplicitUsings>
+    <TreatWarningsAsErrors>false</TreatWarningsAsErrors>
+    <GenerateDocumentationFile>false</GenerateDocumentationFile>
+  </PropertyGroup>
+</Project>

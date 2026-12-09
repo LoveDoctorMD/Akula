@@ -1,0 +1,33 @@
+# Allowlist: only the mod's source is tracked. Everything else in this
+# folder (build output, dev notes, test tools, art sources) stays local.
+/*
+!/.gitignore
+!/LICENSE
+!/README.md
+!/Directory.Build.props
+
+!/client/
+/client/*
+!/client/Akula.Client.csproj
+!/client/src/
+!/client/res/
+
+!/server/
+/server/*
+!/server/Akula.Server.csproj
+!/server/config.jsonc
+!/server/bundles.json
+!/server/src/
+!/server/db/
+!/server/bundles/
+
+!/shared/
+
+!/tools/
+/tools/*
+!/tools/generate.py
+!/tools/akula_content.py
+
+bin/
+obj/
+__pycache__/

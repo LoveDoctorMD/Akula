@@ -1,0 +1,32 @@
+{
+  // Akula server settings. The locked economy lives in db/akula_data.json
+  // (generated from tools/akula_content.py); this file holds only the
+  // decisions the Ledger leaves open, plus diagnostics.
+
+  // Open decision 2: maps whose existing ATMs work. "*" means every map that
+  // has ATM machines (Streets, Interchange and others). Use location ids such
+  // as "TarkovStreets", "Interchange", "bigmap", "Shoreline" to restrict.
+  "atmMaps": ["*"],
+
+  // Share of a map's broken ATMs that start the raid already repaired and working
+  // (0.30 = about 3 in 10, picked fresh every raid, the same for everyone in a Fika
+  // raid). 0 = every ATM needs a Toolset and a D Size battery; 1 = all of them work.
+  "atmStartWorking": 0.30,
+
+  // Open decision 1: also scale the collector chance with the size of the debt.
+  // When true, every full loan cap owed adds collectorDebtStep to the chance
+  // (still capped at the Ledger's 50%).
+  "collectorScalesWithDebt": false,
+  "collectorDebtStep": 0.05,
+
+  // Open decision 3: raids during which borrowing is blocked after Proof of
+  // Loyalty fails. 0 = no block.
+  "borrowBlockAfterFailedProofRaids": 0,
+
+  // Collectors (debt enforcement) on/off. They are vanilla raiders sent after you;
+  // with BigBrain installed they also hunt you down instead of patrolling.
+  "collectorsEnabled": true,
+
+  // Extra server log lines for playtesting. Leave off for normal play.
+  "debugLogging": false
+}

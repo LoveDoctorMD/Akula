@@ -1,0 +1,244 @@
+{
+    "manifest":  [
+                     {
+                         "key":  "akula/card_drained_blackdiv.bundle",
+                         "dependencyKeys":  [
+
+                                            ]
+                     },
+                     {
+                         "key":  "akula/card_drained_cultists.bundle",
+                         "dependencyKeys":  [
+
+                                            ]
+                     },
+                     {
+                         "key":  "akula/card_drained_glukhar.bundle",
+                         "dependencyKeys":  [
+
+                                            ]
+                     },
+                     {
+                         "key":  "akula/card_drained_goons.bundle",
+                         "dependencyKeys":  [
+
+                                            ]
+                     },
+                     {
+                         "key":  "akula/card_drained_kaban.bundle",
+                         "dependencyKeys":  [
+
+                                            ]
+                     },
+                     {
+                         "key":  "akula/card_drained_killa.bundle",
+                         "dependencyKeys":  [
+
+                                            ]
+                     },
+                     {
+                         "key":  "akula/card_drained_kolontay.bundle",
+                         "dependencyKeys":  [
+
+                                            ]
+                     },
+                     {
+                         "key":  "akula/card_drained_priest.bundle",
+                         "dependencyKeys":  [
+
+                                            ]
+                     },
+                     {
+                         "key":  "akula/card_drained_reshala.bundle",
+                         "dependencyKeys":  [
+
+                                            ]
+                     },
+                     {
+                         "key":  "akula/card_drained_sanitar.bundle",
+                         "dependencyKeys":  [
+
+                                            ]
+                     },
+                     {
+                         "key":  "akula/card_drained_scourge.bundle",
+                         "dependencyKeys":  [
+
+                                            ]
+                     },
+                     {
+                         "key":  "akula/card_drained_shadow.bundle",
+                         "dependencyKeys":  [
+
+                                            ]
+                     },
+                     {
+                         "key":  "akula/card_drained_shturman.bundle",
+                         "dependencyKeys":  [
+
+                                            ]
+                     },
+                     {
+                         "key":  "akula/card_drained_tagilla.bundle",
+                         "dependencyKeys":  [
+
+                                            ]
+                     },
+                     {
+                         "key":  "akula/card_drained_wedge.bundle",
+                         "dependencyKeys":  [
+
+                                            ]
+                     },
+                     {
+                         "key":  "akula/card_looted_greatwhite.bundle",
+                         "dependencyKeys":  [
+
+                                            ]
+                     },
+                     {
+                         "key":  "akula/card_looted_hammerhead.bundle",
+                         "dependencyKeys":  [
+
+                                            ]
+                     },
+                     {
+                         "key":  "akula/card_looted_minnow.bundle",
+                         "dependencyKeys":  [
+
+                                            ]
+                     },
+                     {
+                         "key":  "akula/card_looted_tiger.bundle",
+                         "dependencyKeys":  [
+
+                                            ]
+                     },
+                     {
+                         "key":  "akula/card_named_blackdiv.bundle",
+                         "dependencyKeys":  [
+
+                                            ]
+                     },
+                     {
+                         "key":  "akula/card_named_cultists.bundle",
+                         "dependencyKeys":  [
+
+                                            ]
+                     },
+                     {
+                         "key":  "akula/card_named_glukhar.bundle",
+                         "dependencyKeys":  [
+
+                                            ]
+                     },
+                     {
+                         "key":  "akula/card_named_goons.bundle",
+                         "dependencyKeys":  [
+
+                                            ]
+                     },
+                     {
+                         "key":  "akula/card_named_kaban.bundle",
+                         "dependencyKeys":  [
+
+                                            ]
+                     },
+                     {
+                         "key":  "akula/card_named_killa.bundle",
+                         "dependencyKeys":  [
+
+                                            ]
+                     },
+                     {
+                         "key":  "akula/card_named_kolontay.bundle",
+                         "dependencyKeys":  [
+
+                                            ]
+                     },
+                     {
+                         "key":  "akula/card_named_priest.bundle",
+                         "dependencyKeys":  [
+
+                                            ]
+                     },
+                     {
+                         "key":  "akula/card_named_reshala.bundle",
+                         "dependencyKeys":  [
+
+                                            ]
+                     },
+                     {
+                         "key":  "akula/card_named_sanitar.bundle",
+                         "dependencyKeys":  [
+
+                                            ]
+                     },
+                     {
+                         "key":  "akula/card_named_scourge.bundle",
+                         "dependencyKeys":  [
+
+                                            ]
+                     },
+                     {
+                         "key":  "akula/card_named_shadow.bundle",
+                         "dependencyKeys":  [
+
+                                            ]
+                     },
+                     {
+                         "key":  "akula/card_named_shturman.bundle",
+                         "dependencyKeys":  [
+
+                                            ]
+                     },
+                     {
+                         "key":  "akula/card_named_tagilla.bundle",
+                         "dependencyKeys":  [
+
+                                            ]
+                     },
+                     {
+                         "key":  "akula/card_named_wedge.bundle",
+                         "dependencyKeys":  [
+
+                                            ]
+                     },
+                     {
+                         "key":  "akula/card_personal_greatwhite.bundle",
+                         "dependencyKeys":  [
+
+                                            ]
+                     },
+                     {
+                         "key":  "akula/card_personal_hammerhead.bundle",
+                         "dependencyKeys":  [
+
+                                            ]
+                     },
+                     {
+                         "key":  "akula/card_personal_megalodon.bundle",
+                         "dependencyKeys":  [
+
+                                            ]
+                     },
+                     {
+                         "key":  "akula/card_personal_minnow.bundle",
+                         "dependencyKeys":  [
+
+                                            ]
+                     },
+                     {
+                         "key":  "akula/card_personal_tiger.bundle",
+                         "dependencyKeys":  [
+
+                                            ]
+                     },
+                     {
+                         "key":  "akula/item_tribute_seal.bundle",
+                         "dependencyKeys":  [
+
+                                            ]
+                     }
+                 ]
+}

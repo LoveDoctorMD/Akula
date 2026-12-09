@@ -1,0 +1,137 @@
+{
+  "_id": "a43b081b729988f2641a4777",
+  "availableInRaid": false,
+  "avatar": "/files/trader/avatar/a43b081b729988f2641a4777.png",
+  "balance_dol": 0,
+  "balance_eur": 0,
+  "balance_rub": 250000000,
+  "buyer_up": false,
+  "currency": "RUB",
+  "customization_seller": false,
+  "discount": 0,
+  "discount_end": 0,
+  "gridHeight": 100,
+  "insurance": {
+    "availability": false,
+    "excluded_category": [],
+    "max_return_hour": 0,
+    "max_storage_time": 0,
+    "min_payment": 0,
+    "min_return_hour": 0
+  },
+  "isAvailableInPVE": true,
+  "isCanTransferItems": false,
+  "items_buy": {
+    "category": [
+      "57864a3d24597754843f8721"
+    ],
+    "id_list": [
+      "2df0d0f8112a54b014af7e5b",
+      "3f9006755d7d8ccd5f58ec3a",
+      "cf1c0c3bd0bb46526a2bd089",
+      "097df8c7a43673e8a8c8a5a3",
+      "90d7d6b905509a98827479a4",
+      "087d3f9f239b837bb0667a3d",
+      "5e11d71dff1159c123939f52",
+      "b44617c810729c8e116129c4",
+      "827cb88b91e7c1c62ce6d18e",
+      "d4d6151a83e4d145f77061ba",
+      "73442091fdbe130e9750aa51",
+      "0db8146c283a0501f712e7d5",
+      "78d56ce03c1d42360df089d3",
+      "749c97779f4c9aa45b047b9c",
+      "7d5e7620c89f4125dc1e9927",
+      "a75d524a5a04728fc48e2289",
+      "c48f4345cf720d351cba8074",
+      "6cd4e03638b1161ed60c6fb8",
+      "075dd1cbea415019fad88392",
+      "761cedba0409c974d5508200",
+      "49190a76e6635e39001fc7ca",
+      "8528251a2133ac05811eda36",
+      "8f1fed4ad505d2ccf9894e1d",
+      "e0cccecc8534d5bb36d30d94",
+      "f37c8a67166fb10fa6b0cc1f",
+      "5df87ac9f648bba3b1267c7e",
+      "4a5842fb3126c1734656d013",
+      "45fdd5d8b9446680624c2f73",
+      "b0c2e3175cee1c8cdc17d226",
+      "2300b0c36991b85bb6ce5bf5",
+      "95f88f87e76276c2b3aa6e46",
+      "cbb2614e4c2a73a5035e87e9",
+      "e48f6aac3164ff21ca5f0ccb",
+      "cda3ea64682189d9b853b3e7",
+      "b7de6fcd0ad982237a032f94",
+      "9a752787bdd99ff5f33a129b"
+    ]
+  },
+  "items_buy_prohibited": {
+    "category": [],
+    "id_list": [
+      "7b2df3a63e2e7378cdbd9eb1",
+      "641b9c65789b1ecb97b406d8",
+      "e735aeefa9263a8c29ea7c2c",
+      "c04da57ba2a7312e9b19c64b",
+      "04754c6153486b38e74dbb10"
+    ]
+  },
+  "location": "AKULA FINANCIAL",
+  "loyaltyLevels": [
+    {
+      "minLevel": 1,
+      "minSalesSum": 0,
+      "minStanding": 0.0,
+      "buy_price_coef": 45,
+      "exchange_price_coef": 0,
+      "heal_price_coef": 0,
+      "insurance_price_coef": 0,
+      "repair_price_coef": 0
+    },
+    {
+      "minLevel": 9,
+      "minSalesSum": 300000,
+      "minStanding": 0.8,
+      "buy_price_coef": 42,
+      "exchange_price_coef": 0,
+      "heal_price_coef": 0,
+      "insurance_price_coef": 0,
+      "repair_price_coef": 0
+    },
+    {
+      "minLevel": 17,
+      "minSalesSum": 1200000,
+      "minStanding": 1.2,
+      "buy_price_coef": 38,
+      "exchange_price_coef": 0,
+      "heal_price_coef": 0,
+      "insurance_price_coef": 0,
+      "repair_price_coef": 0
+    },
+    {
+      "minLevel": 33,
+      "minSalesSum": 3500000,
+      "minStanding": 2.6,
+      "buy_price_coef": 35,
+      "exchange_price_coef": 0,
+      "heal_price_coef": 0,
+      "insurance_price_coef": 0,
+      "repair_price_coef": 0
+    }
+  ],
+  "medic": false,
+  "name": "Akula",
+  "nextResupply": 1631486713,
+  "nickname": "Akula",
+  "repair": {
+    "availability": false,
+    "currency": "5449016a4bdc2d6f028b456f",
+    "currency_coefficient": 1,
+    "excluded_category": [],
+    "excluded_id_list": [],
+    "price_rate": 0,
+    "quality": "0"
+  },
+  "sell_category": [],
+  "surname": "",
+  "unlockedByDefault": true,
+  "working": true
+}

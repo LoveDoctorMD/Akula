@@ -1,0 +1,3760 @@
+{
+  "traderId": "a43b081b729988f2641a4777",
+  "tiers": [
+    {
+      "tier": 1,
+      "name": "Minnow",
+      "slots": 4,
+      "loanCap": 200000,
+      "cut": 0.3,
+      "interest": 0.12,
+      "level": 1,
+      "rep": 0.0,
+      "upgradePrice": 0,
+      "personalTpl": "7b2df3a63e2e7378cdbd9eb1",
+      "upgradeAssortId": null,
+      "replaceAssortId": "b71e00e5adfc5400e1e0a711"
+    },
+    {
+      "tier": 2,
+      "name": "Hammerhead",
+      "slots": 8,
+      "loanCap": 700000,
+      "cut": 0.25,
+      "interest": 0.105,
+      "level": 9,
+      "rep": 0.8,
+      "upgradePrice": 0,
+      "personalTpl": "641b9c65789b1ecb97b406d8",
+      "upgradeAssortId": "55b08851b7213ba663b852df",
+      "replaceAssortId": "063602ee218a675fdbdae12e"
+    },
+    {
+      "tier": 3,
+      "name": "Tiger",
+      "slots": 12,
+      "loanCap": 2000000,
+      "cut": 0.2,
+      "interest": 0.09,
+      "level": 16,
+      "rep": 1.2,
+      "upgradePrice": 0,
+      "personalTpl": "e735aeefa9263a8c29ea7c2c",
+      "upgradeAssortId": "99c703f922bf61f5ff7784f3",
+      "replaceAssortId": "26d7de721d4c9c2266d2cefa"
+    },
+    {
+      "tier": 4,
+      "name": "Great White",
+      "slots": 18,
+      "loanCap": 7000000,
+      "cut": 0.15,
+      "interest": 0.075,
+      "level": 32,
+      "rep": 2.6,
+      "upgradePrice": 0,
+      "personalTpl": "c04da57ba2a7312e9b19c64b",
+      "upgradeAssortId": "2c913d4f972298216a94ba3a",
+      "replaceAssortId": "78ce2ac1e81c36cd7e504284"
+    },
+    {
+      "tier": 5,
+      "name": "Megalodon",
+      "slots": 100,
+      "loanCap": 100000000,
+      "cut": 0.05,
+      "interest": 0.03,
+      "level": 48,
+      "rep": 5.15,
+      "upgradePrice": 0,
+      "personalTpl": "04754c6153486b38e74dbb10",
+      "upgradeAssortId": "6fba2c8b38eb0fdb889385a5",
+      "replaceAssortId": "a2d82957d4342e71375e6da1"
+    }
+  ],
+  "looted": {
+    "1": "2df0d0f8112a54b014af7e5b",
+    "2": "3f9006755d7d8ccd5f58ec3a",
+    "3": "cf1c0c3bd0bb46526a2bd089",
+    "4": "097df8c7a43673e8a8c8a5a3"
+  },
+  "named": [
+    {
+      "key": "killa",
+      "name": "Interchange Express",
+      "tpl": "90d7d6b905509a98827479a4",
+      "drainedTpl": "49190a76e6635e39001fc7ca",
+      "roles": [
+        "bosskilla",
+        "bosskillaagro"
+      ],
+      "chance": null,
+      "squad": false,
+      "stash": true,
+      "stashMaps": [
+        "Interchange"
+      ]
+    },
+    {
+      "key": "tagilla",
+      "name": "Factory Floor",
+      "tpl": "087d3f9f239b837bb0667a3d",
+      "drainedTpl": "8528251a2133ac05811eda36",
+      "roles": [
+        "bosstagilla",
+        "infectedtagilla"
+      ],
+      "chance": null,
+      "squad": false,
+      "stash": true,
+      "stashMaps": [
+        "factory4_day",
+        "factory4_night"
+      ]
+    },
+    {
+      "key": "reshala",
+      "name": "Customs House",
+      "tpl": "5e11d71dff1159c123939f52",
+      "drainedTpl": "8f1fed4ad505d2ccf9894e1d",
+      "roles": [
+        "bossbully"
+      ],
+      "chance": null,
+      "squad": false,
+      "stash": true,
+      "stashMaps": [
+        "bigmap"
+      ]
+    },
+    {
+      "key": "glukhar",
+      "name": "Reserve Account",
+      "tpl": "b44617c810729c8e116129c4",
+      "drainedTpl": "e0cccecc8534d5bb36d30d94",
+      "roles": [
+        "bossgluhar"
+      ],
+      "chance": null,
+      "squad": false,
+      "stash": true,
+      "stashMaps": [
+        "RezervBase"
+      ]
+    },
+    {
+      "key": "sanitar",
+      "name": "Private Practice",
+      "tpl": "827cb88b91e7c1c62ce6d18e",
+      "drainedTpl": "f37c8a67166fb10fa6b0cc1f",
+      "roles": [
+        "bosssanitar"
+      ],
+      "chance": null,
+      "squad": false,
+      "stash": true,
+      "stashMaps": [
+        "Shoreline"
+      ]
+    },
+    {
+      "key": "shturman",
+      "name": "Timberline",
+      "tpl": "d4d6151a83e4d145f77061ba",
+      "drainedTpl": "5df87ac9f648bba3b1267c7e",
+      "roles": [
+        "bosskojaniy"
+      ],
+      "chance": null,
+      "squad": false,
+      "stash": true,
+      "stashMaps": [
+        "Woods"
+      ]
+    },
+    {
+      "key": "goons",
+      "name": "Contractor Black",
+      "tpl": "73442091fdbe130e9750aa51",
+      "drainedTpl": "4a5842fb3126c1734656d013",
+      "roles": [
+        "bossknight",
+        "followerbigpipe",
+        "followerbirdeye"
+      ],
+      "chance": null,
+      "squad": false,
+      "stash": true,
+      "stashMaps": [
+        "bigmap",
+        "Woods",
+        "Shoreline",
+        "Lighthouse"
+      ]
+    },
+    {
+      "key": "zryachiy",
+      "name": "Long Watch",
+      "tpl": "0db8146c283a0501f712e7d5",
+      "drainedTpl": "45fdd5d8b9446680624c2f73",
+      "roles": [],
+      "chance": null,
+      "squad": false,
+      "stash": false,
+      "stashMaps": []
+    },
+    {
+      "key": "shadow",
+      "name": "Factory Ghost",
+      "tpl": "78d56ce03c1d42360df089d3",
+      "drainedTpl": "b0c2e3175cee1c8cdc17d226",
+      "roles": [
+        "bosstagillaagro"
+      ],
+      "chance": null,
+      "squad": false,
+      "stash": true,
+      "stashMaps": [
+        "Labyrinth",
+        "factory4_night"
+      ]
+    },
+    {
+      "key": "scourge",
+      "name": "Whip Hand",
+      "tpl": "749c97779f4c9aa45b047b9c",
+      "drainedTpl": "2300b0c36991b85bb6ce5bf5",
+      "roles": [
+        "bossscourgeeventlab"
+      ],
+      "chance": null,
+      "squad": false,
+      "stash": true,
+      "stashMaps": [
+        "laboratory"
+      ]
+    },
+    {
+      "key": "wedge",
+      "name": "Night Ledger",
+      "tpl": "7d5e7620c89f4125dc1e9927",
+      "drainedTpl": "95f88f87e76276c2b3aa6e46",
+      "roles": [
+        "bosswedge"
+      ],
+      "chance": null,
+      "squad": false,
+      "stash": true,
+      "stashMaps": []
+    },
+    {
+      "key": "blackdiv",
+      "name": "Division Issue",
+      "tpl": "a75d524a5a04728fc48e2289",
+      "drainedTpl": "cbb2614e4c2a73a5035e87e9",
+      "roles": [
+        "blackdivassault",
+        "blackdivbreacher",
+        "blackdivsupport",
+        "blackdivlead",
+        "blackdivib"
+      ],
+      "chance": null,
+      "squad": true,
+      "stash": true,
+      "stashMaps": []
+    },
+    {
+      "key": "kolontay",
+      "name": "Klimov Beat",
+      "tpl": "c48f4345cf720d351cba8074",
+      "drainedTpl": "e48f6aac3164ff21ca5f0ccb",
+      "roles": [
+        "bosskolontay"
+      ],
+      "chance": null,
+      "squad": false,
+      "stash": true,
+      "stashMaps": [
+        "TarkovStreets",
+        "Sandbox",
+        "Sandbox_high"
+      ]
+    },
+    {
+      "key": "kaban",
+      "name": "Motor Pool",
+      "tpl": "6cd4e03638b1161ed60c6fb8",
+      "drainedTpl": "cda3ea64682189d9b853b3e7",
+      "roles": [
+        "bossboar"
+      ],
+      "chance": null,
+      "squad": false,
+      "stash": true,
+      "stashMaps": [
+        "TarkovStreets"
+      ]
+    },
+    {
+      "key": "cultists",
+      "name": "Night Flock",
+      "tpl": "075dd1cbea415019fad88392",
+      "drainedTpl": "b7de6fcd0ad982237a032f94",
+      "roles": [
+        "sectantwarrior"
+      ],
+      "chance": 0.02,
+      "squad": false,
+      "stash": true,
+      "stashMaps": [
+        "bigmap",
+        "Woods",
+        "Shoreline",
+        "factory4_night",
+        "Lighthouse"
+      ]
+    },
+    {
+      "key": "priest",
+      "name": "Marked Rite",
+      "tpl": "761cedba0409c974d5508200",
+      "drainedTpl": "9a752787bdd99ff5f33a129b",
+      "roles": [
+        "sectantpriest",
+        "sectantoni",
+        "sectantpredvestnik",
+        "sectantprizrak"
+      ],
+      "chance": null,
+      "squad": false,
+      "stash": true,
+      "stashMaps": [
+        "bigmap",
+        "Woods",
+        "Shoreline"
+      ]
+    }
+  ],
+  "spawns": {
+    "scavRoles": [
+      "assault",
+      "cursedassault",
+      "marksman",
+      "crazyassaultevent"
+    ],
+    "raiderGuardRoles": [
+      "pmcbot",
+      "exusec",
+      "followerbully",
+      "followerkojaniy",
+      "followergluharassault",
+      "followergluharscout",
+      "followergluharsecurity",
+      "followersanitar",
+      "followerboar",
+      "followerboarclose1",
+      "followerboarclose2",
+      "followerkolontayassault",
+      "followerkolontaysecurity",
+      "tagillahelperagro",
+      "followerscourgeeventlab",
+      "sectantwarrior",
+      "bossboarsniper"
+    ],
+    "unnamedBossRoles": [
+      "bosspartisan"
+    ],
+    "scav": {
+      "chance": 0.22,
+      "tiers": [
+        1
+      ],
+      "weights": [
+        1
+      ],
+      "min": 15000,
+      "max": 80000
+    },
+    "pmc": [
+      {
+        "min_level": 1,
+        "max_level": 1,
+        "chance": 0.3,
+        "tiers": [
+          1,
+          2
+        ],
+        "weights": [
+          75.0,
+          25.0
+        ],
+        "min": 30000,
+        "max": 200000
+      },
+      {
+        "min_level": 2,
+        "max_level": 2,
+        "chance": 0.3,
+        "tiers": [
+          1,
+          2
+        ],
+        "weights": [
+          74.115,
+          25.885
+        ],
+        "min": 30000,
+        "max": 200000
+      },
+      {
+        "min_level": 3,
+        "max_level": 3,
+        "chance": 0.3,
+        "tiers": [
+          1,
+          2
+        ],
+        "weights": [
+          73.231,
+          26.769
+        ],
+        "min": 30000,
+        "max": 200000
+      },
+      {
+        "min_level": 4,
+        "max_level": 4,
+        "chance": 0.3,
+        "tiers": [
+          1,
+          2
+        ],
+        "weights": [
+          72.346,
+          27.654
+        ],
+        "min": 30000,
+        "max": 200000
+      },
+      {
+        "min_level": 5,
+        "max_level": 5,
+        "chance": 0.3,
+        "tiers": [
+          1,
+          2
+        ],
+        "weights": [
+          71.462,
+          28.538
+        ],
+        "min": 30000,
+        "max": 200000
+      },
+      {
+        "min_level": 6,
+        "max_level": 6,
+        "chance": 0.3,
+        "tiers": [
+          1,
+          2
+        ],
+        "weights": [
+          70.577,
+          29.423
+        ],
+        "min": 30000,
+        "max": 200000
+      },
+      {
+        "min_level": 7,
+        "max_level": 7,
+        "chance": 0.3,
+        "tiers": [
+          1,
+          2
+        ],
+        "weights": [
+          69.692,
+          30.308
+        ],
+        "min": 30000,
+        "max": 200000
+      },
+      {
+        "min_level": 8,
+        "max_level": 8,
+        "chance": 0.3,
+        "tiers": [
+          1,
+          2
+        ],
+        "weights": [
+          68.808,
+          31.192
+        ],
+        "min": 30000,
+        "max": 200000
+      },
+      {
+        "min_level": 9,
+        "max_level": 9,
+        "chance": 0.3,
+        "tiers": [
+          1,
+          2
+        ],
+        "weights": [
+          67.923,
+          32.077
+        ],
+        "min": 30000,
+        "max": 200000
+      },
+      {
+        "min_level": 10,
+        "max_level": 10,
+        "chance": 0.3,
+        "tiers": [
+          1,
+          2
+        ],
+        "weights": [
+          67.038,
+          32.962
+        ],
+        "min": 30000,
+        "max": 200000
+      },
+      {
+        "min_level": 11,
+        "max_level": 11,
+        "chance": 0.3,
+        "tiers": [
+          1,
+          2
+        ],
+        "weights": [
+          66.154,
+          33.846
+        ],
+        "min": 30000,
+        "max": 200000
+      },
+      {
+        "min_level": 12,
+        "max_level": 12,
+        "chance": 0.3,
+        "tiers": [
+          1,
+          2
+        ],
+        "weights": [
+          65.269,
+          34.731
+        ],
+        "min": 30000,
+        "max": 200000
+      },
+      {
+        "min_level": 13,
+        "max_level": 13,
+        "chance": 0.3,
+        "tiers": [
+          1,
+          2
+        ],
+        "weights": [
+          64.385,
+          35.615
+        ],
+        "min": 30000,
+        "max": 200000
+      },
+      {
+        "min_level": 14,
+        "max_level": 14,
+        "chance": 0.3,
+        "tiers": [
+          1,
+          2
+        ],
+        "weights": [
+          63.5,
+          36.5
+        ],
+        "min": 30000,
+        "max": 200000
+      },
+      {
+        "min_level": 15,
+        "max_level": 15,
+        "chance": 0.32,
+        "tiers": [
+          1,
+          2,
+          3
+        ],
+        "weights": [
+          62.615,
+          26.169,
+          11.215
+        ],
+        "min": 100000,
+        "max": 500000
+      },
+      {
+        "min_level": 16,
+        "max_level": 16,
+        "chance": 0.32,
+        "tiers": [
+          1,
+          2,
+          3
+        ],
+        "weights": [
+          61.731,
+          26.788,
+          11.481
+        ],
+        "min": 100000,
+        "max": 500000
+      },
+      {
+        "min_level": 17,
+        "max_level": 17,
+        "chance": 0.32,
+        "tiers": [
+          1,
+          2,
+          3
+        ],
+        "weights": [
+          60.846,
+          27.408,
+          11.746
+        ],
+        "min": 100000,
+        "max": 500000
+      },
+      {
+        "min_level": 18,
+        "max_level": 18,
+        "chance": 0.32,
+        "tiers": [
+          1,
+          2,
+          3
+        ],
+        "weights": [
+          59.962,
+          28.027,
+          12.012
+        ],
+        "min": 100000,
+        "max": 500000
+      },
+      {
+        "min_level": 19,
+        "max_level": 19,
+        "chance": 0.32,
+        "tiers": [
+          1,
+          2,
+          3
+        ],
+        "weights": [
+          59.077,
+          28.646,
+          12.277
+        ],
+        "min": 100000,
+        "max": 500000
+      },
+      {
+        "min_level": 20,
+        "max_level": 20,
+        "chance": 0.32,
+        "tiers": [
+          1,
+          2,
+          3
+        ],
+        "weights": [
+          58.192,
+          29.265,
+          12.542
+        ],
+        "min": 100000,
+        "max": 500000
+      },
+      {
+        "min_level": 21,
+        "max_level": 21,
+        "chance": 0.32,
+        "tiers": [
+          1,
+          2,
+          3
+        ],
+        "weights": [
+          57.308,
+          29.885,
+          12.808
+        ],
+        "min": 100000,
+        "max": 500000
+      },
+      {
+        "min_level": 22,
+        "max_level": 22,
+        "chance": 0.32,
+        "tiers": [
+          1,
+          2,
+          3
+        ],
+        "weights": [
+          56.423,
+          30.504,
+          13.073
+        ],
+        "min": 100000,
+        "max": 500000
+      },
+      {
+        "min_level": 23,
+        "max_level": 23,
+        "chance": 0.32,
+        "tiers": [
+          1,
+          2,
+          3
+        ],
+        "weights": [
+          55.538,
+          31.123,
+          13.338
+        ],
+        "min": 100000,
+        "max": 500000
+      },
+      {
+        "min_level": 24,
+        "max_level": 24,
+        "chance": 0.32,
+        "tiers": [
+          1,
+          2,
+          3
+        ],
+        "weights": [
+          54.654,
+          31.742,
+          13.604
+        ],
+        "min": 100000,
+        "max": 500000
+      },
+      {
+        "min_level": 25,
+        "max_level": 25,
+        "chance": 0.32,
+        "tiers": [
+          1,
+          2,
+          3
+        ],
+        "weights": [
+          53.769,
+          32.362,
+          13.869
+        ],
+        "min": 100000,
+        "max": 500000
+      },
+      {
+        "min_level": 26,
+        "max_level": 26,
+        "chance": 0.32,
+        "tiers": [
+          1,
+          2,
+          3
+        ],
+        "weights": [
+          52.885,
+          32.981,
+          14.135
+        ],
+        "min": 100000,
+        "max": 500000
+      },
+      {
+        "min_level": 27,
+        "max_level": 27,
+        "chance": 0.32,
+        "tiers": [
+          1,
+          2,
+          3
+        ],
+        "weights": [
+          52.0,
+          33.6,
+          14.4
+        ],
+        "min": 100000,
+        "max": 500000
+      },
+      {
+        "min_level": 28,
+        "max_level": 28,
+        "chance": 0.32,
+        "tiers": [
+          1,
+          2,
+          3
+        ],
+        "weights": [
+          51.115,
+          34.219,
+          14.665
+        ],
+        "min": 100000,
+        "max": 500000
+      },
+      {
+        "min_level": 29,
+        "max_level": 29,
+        "chance": 0.32,
+        "tiers": [
+          1,
+          2,
+          3
+        ],
+        "weights": [
+          50.231,
+          34.838,
+          14.931
+        ],
+        "min": 100000,
+        "max": 500000
+      },
+      {
+        "min_level": 30,
+        "max_level": 30,
+        "chance": 0.35,
+        "tiers": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "weights": [
+          49.346,
+          22.794,
+          17.729,
+          10.131
+        ],
+        "min": 300000,
+        "max": 1200000
+      },
+      {
+        "min_level": 31,
+        "max_level": 31,
+        "chance": 0.35,
+        "tiers": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "weights": [
+          48.462,
+          23.192,
+          18.038,
+          10.308
+        ],
+        "min": 300000,
+        "max": 1200000
+      },
+      {
+        "min_level": 32,
+        "max_level": 32,
+        "chance": 0.35,
+        "tiers": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "weights": [
+          47.577,
+          23.59,
+          18.348,
+          10.485
+        ],
+        "min": 300000,
+        "max": 1200000
+      },
+      {
+        "min_level": 33,
+        "max_level": 33,
+        "chance": 0.35,
+        "tiers": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "weights": [
+          46.692,
+          23.988,
+          18.658,
+          10.662
+        ],
+        "min": 300000,
+        "max": 1200000
+      },
+      {
+        "min_level": 34,
+        "max_level": 34,
+        "chance": 0.35,
+        "tiers": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "weights": [
+          45.808,
+          24.387,
+          18.967,
+          10.838
+        ],
+        "min": 300000,
+        "max": 1200000
+      },
+      {
+        "min_level": 35,
+        "max_level": 35,
+        "chance": 0.35,
+        "tiers": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "weights": [
+          44.923,
+          24.785,
+          19.277,
+          11.015
+        ],
+        "min": 300000,
+        "max": 1200000
+      },
+      {
+        "min_level": 36,
+        "max_level": 36,
+        "chance": 0.35,
+        "tiers": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "weights": [
+          44.038,
+          25.183,
+          19.587,
+          11.192
+        ],
+        "min": 300000,
+        "max": 1200000
+      },
+      {
+        "min_level": 37,
+        "max_level": 37,
+        "chance": 0.35,
+        "tiers": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "weights": [
+          43.154,
+          25.581,
+          19.896,
+          11.369
+        ],
+        "min": 300000,
+        "max": 1200000
+      },
+      {
+        "min_level": 38,
+        "max_level": 38,
+        "chance": 0.35,
+        "tiers": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "weights": [
+          42.269,
+          25.979,
+          20.206,
+          11.546
+        ],
+        "min": 300000,
+        "max": 1200000
+      },
+      {
+        "min_level": 39,
+        "max_level": 39,
+        "chance": 0.35,
+        "tiers": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "weights": [
+          41.385,
+          26.377,
+          20.515,
+          11.723
+        ],
+        "min": 300000,
+        "max": 1200000
+      },
+      {
+        "min_level": 40,
+        "max_level": 40,
+        "chance": 0.35,
+        "tiers": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "weights": [
+          40.5,
+          26.775,
+          20.825,
+          11.9
+        ],
+        "min": 300000,
+        "max": 1200000
+      },
+      {
+        "min_level": 41,
+        "max_level": 41,
+        "chance": 0.35,
+        "tiers": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "weights": [
+          39.615,
+          27.173,
+          21.135,
+          12.077
+        ],
+        "min": 300000,
+        "max": 1200000
+      },
+      {
+        "min_level": 42,
+        "max_level": 42,
+        "chance": 0.35,
+        "tiers": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "weights": [
+          38.731,
+          27.571,
+          21.444,
+          12.254
+        ],
+        "min": 300000,
+        "max": 1200000
+      },
+      {
+        "min_level": 43,
+        "max_level": 43,
+        "chance": 0.35,
+        "tiers": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "weights": [
+          37.846,
+          27.969,
+          21.754,
+          12.431
+        ],
+        "min": 300000,
+        "max": 1200000
+      },
+      {
+        "min_level": 44,
+        "max_level": 44,
+        "chance": 0.35,
+        "tiers": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "weights": [
+          36.962,
+          28.367,
+          22.063,
+          12.608
+        ],
+        "min": 300000,
+        "max": 1200000
+      },
+      {
+        "min_level": 45,
+        "max_level": 45,
+        "chance": 0.38,
+        "tiers": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "weights": [
+          36.077,
+          25.569,
+          22.373,
+          15.981
+        ],
+        "min": 500000,
+        "max": 2500000
+      },
+      {
+        "min_level": 46,
+        "max_level": 46,
+        "chance": 0.38,
+        "tiers": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "weights": [
+          35.192,
+          25.923,
+          22.683,
+          16.202
+        ],
+        "min": 500000,
+        "max": 2500000
+      },
+      {
+        "min_level": 47,
+        "max_level": 47,
+        "chance": 0.38,
+        "tiers": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "weights": [
+          34.308,
+          26.277,
+          22.992,
+          16.423
+        ],
+        "min": 500000,
+        "max": 2500000
+      },
+      {
+        "min_level": 48,
+        "max_level": 48,
+        "chance": 0.38,
+        "tiers": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "weights": [
+          33.423,
+          26.631,
+          23.302,
+          16.644
+        ],
+        "min": 500000,
+        "max": 2500000
+      },
+      {
+        "min_level": 49,
+        "max_level": 49,
+        "chance": 0.38,
+        "tiers": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "weights": [
+          32.538,
+          26.985,
+          23.612,
+          16.865
+        ],
+        "min": 500000,
+        "max": 2500000
+      },
+      {
+        "min_level": 50,
+        "max_level": 50,
+        "chance": 0.38,
+        "tiers": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "weights": [
+          31.654,
+          27.338,
+          23.921,
+          17.087
+        ],
+        "min": 500000,
+        "max": 2500000
+      },
+      {
+        "min_level": 51,
+        "max_level": 51,
+        "chance": 0.38,
+        "tiers": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "weights": [
+          30.769,
+          27.692,
+          24.231,
+          17.308
+        ],
+        "min": 500000,
+        "max": 2500000
+      },
+      {
+        "min_level": 52,
+        "max_level": 52,
+        "chance": 0.38,
+        "tiers": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "weights": [
+          29.885,
+          28.046,
+          24.54,
+          17.529
+        ],
+        "min": 500000,
+        "max": 2500000
+      },
+      {
+        "min_level": 53,
+        "max_level": 53,
+        "chance": 0.38,
+        "tiers": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "weights": [
+          29.0,
+          28.4,
+          24.85,
+          17.75
+        ],
+        "min": 500000,
+        "max": 2500000
+      },
+      {
+        "min_level": 54,
+        "max_level": 54,
+        "chance": 0.38,
+        "tiers": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "weights": [
+          28.115,
+          28.754,
+          25.16,
+          17.971
+        ],
+        "min": 500000,
+        "max": 2500000
+      },
+      {
+        "min_level": 55,
+        "max_level": 55,
+        "chance": 0.38,
+        "tiers": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "weights": [
+          27.231,
+          29.108,
+          25.469,
+          18.192
+        ],
+        "min": 500000,
+        "max": 2500000
+      },
+      {
+        "min_level": 56,
+        "max_level": 56,
+        "chance": 0.38,
+        "tiers": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "weights": [
+          26.346,
+          29.462,
+          25.779,
+          18.413
+        ],
+        "min": 500000,
+        "max": 2500000
+      },
+      {
+        "min_level": 57,
+        "max_level": 57,
+        "chance": 0.38,
+        "tiers": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "weights": [
+          25.462,
+          29.815,
+          26.088,
+          18.635
+        ],
+        "min": 500000,
+        "max": 2500000
+      },
+      {
+        "min_level": 58,
+        "max_level": 58,
+        "chance": 0.38,
+        "tiers": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "weights": [
+          24.577,
+          30.169,
+          26.398,
+          18.856
+        ],
+        "min": 500000,
+        "max": 2500000
+      },
+      {
+        "min_level": 59,
+        "max_level": 59,
+        "chance": 0.38,
+        "tiers": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "weights": [
+          23.692,
+          30.523,
+          26.708,
+          19.077
+        ],
+        "min": 500000,
+        "max": 2500000
+      },
+      {
+        "min_level": 60,
+        "max_level": 60,
+        "chance": 0.38,
+        "tiers": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "weights": [
+          22.808,
+          30.877,
+          27.017,
+          19.298
+        ],
+        "min": 500000,
+        "max": 2500000
+      },
+      {
+        "min_level": 61,
+        "max_level": 61,
+        "chance": 0.38,
+        "tiers": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "weights": [
+          21.923,
+          31.231,
+          27.327,
+          19.519
+        ],
+        "min": 500000,
+        "max": 2500000
+      },
+      {
+        "min_level": 62,
+        "max_level": 62,
+        "chance": 0.38,
+        "tiers": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "weights": [
+          21.038,
+          31.585,
+          27.637,
+          19.74
+        ],
+        "min": 500000,
+        "max": 2500000
+      },
+      {
+        "min_level": 63,
+        "max_level": 63,
+        "chance": 0.38,
+        "tiers": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "weights": [
+          20.154,
+          31.938,
+          27.946,
+          19.962
+        ],
+        "min": 500000,
+        "max": 2500000
+      },
+      {
+        "min_level": 64,
+        "max_level": 64,
+        "chance": 0.38,
+        "tiers": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "weights": [
+          19.269,
+          32.292,
+          28.256,
+          20.183
+        ],
+        "min": 500000,
+        "max": 2500000
+      },
+      {
+        "min_level": 65,
+        "max_level": 65,
+        "chance": 0.38,
+        "tiers": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "weights": [
+          18.385,
+          32.646,
+          28.565,
+          20.404
+        ],
+        "min": 500000,
+        "max": 2500000
+      },
+      {
+        "min_level": 66,
+        "max_level": 66,
+        "chance": 0.38,
+        "tiers": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "weights": [
+          17.5,
+          33.0,
+          28.875,
+          20.625
+        ],
+        "min": 500000,
+        "max": 2500000
+      },
+      {
+        "min_level": 67,
+        "max_level": 67,
+        "chance": 0.38,
+        "tiers": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "weights": [
+          16.615,
+          33.354,
+          29.185,
+          20.846
+        ],
+        "min": 500000,
+        "max": 2500000
+      },
+      {
+        "min_level": 68,
+        "max_level": 68,
+        "chance": 0.38,
+        "tiers": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "weights": [
+          15.731,
+          33.708,
+          29.494,
+          21.067
+        ],
+        "min": 500000,
+        "max": 2500000
+      },
+      {
+        "min_level": 69,
+        "max_level": 69,
+        "chance": 0.38,
+        "tiers": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "weights": [
+          14.846,
+          34.062,
+          29.804,
+          21.288
+        ],
+        "min": 500000,
+        "max": 2500000
+      },
+      {
+        "min_level": 70,
+        "max_level": 70,
+        "chance": 0.38,
+        "tiers": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "weights": [
+          13.962,
+          34.415,
+          30.113,
+          21.51
+        ],
+        "min": 500000,
+        "max": 2500000
+      },
+      {
+        "min_level": 71,
+        "max_level": 71,
+        "chance": 0.38,
+        "tiers": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "weights": [
+          13.077,
+          34.769,
+          30.423,
+          21.731
+        ],
+        "min": 500000,
+        "max": 2500000
+      },
+      {
+        "min_level": 72,
+        "max_level": 72,
+        "chance": 0.38,
+        "tiers": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "weights": [
+          12.192,
+          35.123,
+          30.733,
+          21.952
+        ],
+        "min": 500000,
+        "max": 2500000
+      },
+      {
+        "min_level": 73,
+        "max_level": 73,
+        "chance": 0.38,
+        "tiers": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "weights": [
+          11.308,
+          35.477,
+          31.042,
+          22.173
+        ],
+        "min": 500000,
+        "max": 2500000
+      },
+      {
+        "min_level": 74,
+        "max_level": 74,
+        "chance": 0.38,
+        "tiers": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "weights": [
+          10.423,
+          35.831,
+          31.352,
+          22.394
+        ],
+        "min": 500000,
+        "max": 2500000
+      },
+      {
+        "min_level": 75,
+        "max_level": 75,
+        "chance": 0.38,
+        "tiers": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "weights": [
+          9.538,
+          36.185,
+          31.662,
+          22.615
+        ],
+        "min": 500000,
+        "max": 2500000
+      },
+      {
+        "min_level": 76,
+        "max_level": 76,
+        "chance": 0.38,
+        "tiers": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "weights": [
+          8.654,
+          36.538,
+          31.971,
+          22.837
+        ],
+        "min": 500000,
+        "max": 2500000
+      },
+      {
+        "min_level": 77,
+        "max_level": 77,
+        "chance": 0.38,
+        "tiers": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "weights": [
+          7.769,
+          36.892,
+          32.281,
+          23.058
+        ],
+        "min": 500000,
+        "max": 2500000
+      },
+      {
+        "min_level": 78,
+        "max_level": 78,
+        "chance": 0.38,
+        "tiers": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "weights": [
+          6.885,
+          37.246,
+          32.59,
+          23.279
+        ],
+        "min": 500000,
+        "max": 2500000
+      },
+      {
+        "min_level": 79,
+        "max_level": 999,
+        "chance": 0.38,
+        "tiers": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "weights": [
+          6.0,
+          37.6,
+          32.9,
+          23.5
+        ],
+        "min": 500000,
+        "max": 2500000
+      }
+    ],
+    "minnowBalance": {
+      "min": 20000,
+      "max": 150000
+    },
+    "raiderGuard": {
+      "chance": 0.28,
+      "tiers": [
+        2,
+        3,
+        4
+      ],
+      "weights": [
+        40,
+        40,
+        20
+      ],
+      "min": 200000,
+      "max": 1200000
+    },
+    "boss": {
+      "none": 0.55,
+      "ordinary": 0.4,
+      "named": 0.05,
+      "ordinary_tiers": [
+        3,
+        4
+      ],
+      "ordinary_weights": [
+        50,
+        50
+      ],
+      "ordinary_min": 500000,
+      "ordinary_max": 2500000,
+      "named_min": 800000,
+      "named_max": 3000000,
+      "pity_boss": 5,
+      "pity_rank_and_file": 30
+    },
+    "containers": [
+      {
+        "key": "jacket",
+        "chance": 0.16,
+        "tiers": [
+          1,
+          2,
+          3
+        ],
+        "weights": [
+          65,
+          28,
+          7
+        ],
+        "min": 20000,
+        "max": 250000,
+        "containers": [
+          "578f8778245977358849a9b5",
+          "67adf4a95247ac91530fcec7",
+          "59387ac686f77401442ddd61",
+          "5914944186f774189e5e76c2"
+        ]
+      },
+      {
+        "key": "body",
+        "chance": 0.18,
+        "tiers": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "weights": [
+          53,
+          32,
+          11,
+          4
+        ],
+        "min": 30000,
+        "max": 350000,
+        "containers": [
+          "5909e4b686f7747f5b744fa4",
+          "6582e6d7b14c3f72eb071420",
+          "6582e6bb0c3b9823fe6d1840",
+          "6582e6c6edf14c4c6023adf2",
+          "658420d8085fea07e674cdb6",
+          "67adf5752fc5ee84020a9940",
+          "6a8d8368ac12ffbbc201438d"
+        ]
+      },
+      {
+        "key": "cache",
+        "chance": 0.18,
+        "tiers": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "weights": [
+          25,
+          30,
+          28,
+          17
+        ],
+        "min": 80000,
+        "max": 1500000,
+        "named_chance": 0.2,
+        "containers": [
+          "5d6d2b5486f774785c2ba8ea",
+          "5d6d2bb386f774785b07a77a"
+        ]
+      },
+      {
+        "key": "safe",
+        "chance": 0.2,
+        "tiers": [
+          2,
+          3,
+          4
+        ],
+        "weights": [
+          40,
+          38,
+          22
+        ],
+        "min": 300000,
+        "max": 1500000,
+        "named_chance": 0.25,
+        "containers": [
+          "578f8782245977354405a1e3",
+          "64d11702dd0cd96ab82c3280",
+          "66acff0a1d8e1083b303f5af"
+        ]
+      },
+      {
+        "key": "misc",
+        "chance": 0.1,
+        "tiers": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "weights": [
+          60,
+          29,
+          8,
+          3
+        ],
+        "min": 25000,
+        "max": 300000,
+        "containers": [
+          "578f87b7245977356274f2cd",
+          "578f879c24597735401e6bc6",
+          "5ad74cf586f774391278f6f0",
+          "64d116f41a9c6143a956127d",
+          "578f87a3245977356274f2cb",
+          "61aa1e9a32a4743c3453d2cf",
+          "5c052cea86f7746b2101e8d8",
+          "5d07b91b86f7745a077a9432"
+        ]
+      }
+    ]
+  },
+  "barters": {
+    "346454afa1eef1b324b71d9f": {
+      "tier": 1,
+      "min": 30000
+    },
+    "c1cd827c6281fa8e49d50b4a": {
+      "tier": 3,
+      "min": 400000
+    },
+    "1abbc70284ef53b6d3e3b412": {
+      "tier": 3,
+      "min": 800000
+    },
+    "b0e0d56e01eea7ac48ca2441": {
+      "tier": 3,
+      "min": 400000
+    },
+    "10a955491fb5a03cce31ec71": {
+      "tier": 3,
+      "min": 400000
+    },
+    "99b2040cabd7889f82be2d67": {
+      "tier": 3,
+      "min": 400000
+    },
+    "8f0fe1456d68638b1dfc9f8b": {
+      "tier": 3,
+      "min": 400000
+    },
+    "9ca7350a3c9d229ba17768ce": {
+      "tier": 3,
+      "min": 400000
+    },
+    "ae6bc70364c74fc60815577a": {
+      "tier": 4,
+      "min": 800000
+    },
+    "181281b115cfaab8aba397ee": {
+      "tier": 4,
+      "min": 800000
+    },
+    "6a59d1a92fa202b2b92bf845": {
+      "tier": 4,
+      "min": 1500000
+    },
+    "b9580c6d456bdc3252d727af": {
+      "tier": 4,
+      "min": 800000
+    },
+    "ed2f86d38cefc2276dab29fd": {
+      "tier": 4,
+      "min": 2000000
+    },
+    "80438802a127f9e981a6542f": {
+      "tier": 4,
+      "min": 1000000
+    },
+    "0d16037db5e02f70a4ee1a7e": {
+      "tier": 4,
+      "min": 1000000
+    },
+    "32332e108f35fcab69b53913": {
+      "tier": 3,
+      "min": 400000
+    },
+    "7a3e09de1379c61cebfc6db8": {
+      "tier": 3,
+      "min": 600000
+    },
+    "6aa678c322e25931948d99f1": {
+      "tier": 4,
+      "min": 800000
+    },
+    "ae9de50b3e1be40b7444bc40": {
+      "tier": 4,
+      "min": 1500000
+    },
+    "9dcb0cebe54012ba1c9ee466": {
+      "tier": 4,
+      "min": 800000
+    },
+    "68987438c47fd740c06d4cac": {
+      "tier": 4,
+      "min": 1000000
+    },
+    "c6560437a4b071af4159b16c": {
+      "tier": 4,
+      "min": 1000000
+    },
+    "1fefc17c20c55dc6da5a3c52": {
+      "tier": 4,
+      "min": 800000
+    },
+    "08ff427476b7a92b7284c489": {
+      "tier": 4,
+      "min": 1000000
+    },
+    "2bb64ce9ccb044a1d0db6e15": {
+      "tier": 4,
+      "min": 1500000
+    }
+  },
+  "questUnlocks": {
+    "32332e108f35fcab69b53913": "b34eb1b61aa6750980291cdc",
+    "7a3e09de1379c61cebfc6db8": "f901105b3f42cf11364a2a54",
+    "6aa678c322e25931948d99f1": "5a5c4be66b2f075c0c939c77",
+    "ae9de50b3e1be40b7444bc40": "f9243887632e26c64c9f5412",
+    "9dcb0cebe54012ba1c9ee466": "c11e3b8e74c198ca3e949b4f",
+    "68987438c47fd740c06d4cac": "49ef2da49e6d5978ca72369a",
+    "c6560437a4b071af4159b16c": "5faeaf93469e1f1878c7971c",
+    "1fefc17c20c55dc6da5a3c52": "7af06be5fff733d245291227",
+    "08ff427476b7a92b7284c489": "63b5f94eccc2654e16b8df6b",
+    "2bb64ce9ccb044a1d0db6e15": "a8bad18764cec73817fb7c0e"
+  },
+  "seal": "90057cf900293737118e917c",
+  "tradeValues": {
+    "2df0d0f8112a54b014af7e5b": 12000,
+    "3f9006755d7d8ccd5f58ec3a": 30000,
+    "cf1c0c3bd0bb46526a2bd089": 70000,
+    "097df8c7a43673e8a8c8a5a3": 140000,
+    "90d7d6b905509a98827479a4": 450000,
+    "087d3f9f239b837bb0667a3d": 400000,
+    "5e11d71dff1159c123939f52": 350000,
+    "b44617c810729c8e116129c4": 550000,
+    "827cb88b91e7c1c62ce6d18e": 500000,
+    "d4d6151a83e4d145f77061ba": 400000,
+    "73442091fdbe130e9750aa51": 650000,
+    "0db8146c283a0501f712e7d5": 600000,
+    "78d56ce03c1d42360df089d3": 700000,
+    "749c97779f4c9aa45b047b9c": 750000,
+    "7d5e7620c89f4125dc1e9927": 700000,
+    "a75d524a5a04728fc48e2289": 300000,
+    "c48f4345cf720d351cba8074": 550000,
+    "6cd4e03638b1161ed60c6fb8": 600000,
+    "075dd1cbea415019fad88392": 400000,
+    "761cedba0409c974d5508200": 650000,
+    "49190a76e6635e39001fc7ca": 450000,
+    "8528251a2133ac05811eda36": 400000,
+    "8f1fed4ad505d2ccf9894e1d": 350000,
+    "e0cccecc8534d5bb36d30d94": 550000,
+    "f37c8a67166fb10fa6b0cc1f": 500000,
+    "5df87ac9f648bba3b1267c7e": 400000,
+    "4a5842fb3126c1734656d013": 650000,
+    "45fdd5d8b9446680624c2f73": 600000,
+    "b0c2e3175cee1c8cdc17d226": 700000,
+    "2300b0c36991b85bb6ce5bf5": 750000,
+    "95f88f87e76276c2b3aa6e46": 700000,
+    "cbb2614e4c2a73a5035e87e9": 300000,
+    "e48f6aac3164ff21ca5f0ccb": 550000,
+    "cda3ea64682189d9b853b3e7": 600000,
+    "b7de6fcd0ad982237a032f94": 400000,
+    "9a752787bdd99ff5f33a129b": 650000
+  },
+  "economy": {
+    "due_raids": 2,
+    "rep_hit_due": -0.1,
+    "rep_hit_after": -0.15,
+    "collector_start_raid": 4,
+    "collector_base_chance": 1.0,
+    "collector_step_chance": 0.0,
+    "collector_max_chance": 1.0,
+    "lock_raid": 0,
+    "on_time_bonus": 0.03,
+    "loan_wash_discount": 0.05,
+    "wash_drip_step": 500000,
+    "wash_drip_rep": 0.01,
+    "replacement_fraction": 0.05,
+    "underTierMultiplier": 5,
+    "card_loss_rep": -0.1,
+    "rep_grace": 0.2,
+    "goodwill_buffer": 0.1,
+    "daily_rep": 0.0,
+    "weekly_rep": 0.0,
+    "daily_count": 1,
+    "weekly_count": 1,
+    "collection_card_rep": 0.0,
+    "collection_set_rep": 0.0,
+    "collection_cap_bonus": 0.0,
+    "pol_rep_hit_on_fail": 0.0,
+    "pol_restore": 0.0,
+    "pol_deadline_raids": 0,
+    "swipe_seconds": 1.1,
+    "repair_seconds": 10.0
+  },
+  "messages": {
+    "loan_taken": "Your loan of {amount} roubles is on my books at {rate}% per raid. It is due after raid {due}. That is {due} raids from now, survived or not. I trust that will not be a problem.",
+    "loan_reminder": "A reminder, between friends. Your loan is due after your next raid. Interest is already running. Outstanding: {owed} roubles.",
+    "loan_warning": "Your loan is due now. Outstanding: {owed} roubles. Pay before your next raid.",
+    "loan_overdue": "You missed the due date. My standing with you has dropped, and your rate is now {rate}% per raid. Outstanding: {owed} roubles. Pay at least the interest and we can talk again.",
+    "loan_collectors": "Another raid, another missed payment. Your standing has dropped again. I am preparing the boys. Outstanding: {owed} roubles.",
+    "loan_boys": "I am done waiting. The boys are hunting you, and they will keep hunting you every raid until I am paid. The interest no longer stops climbing. Outstanding: {owed} roubles.",
+    "card_lost_pol": "Your {tier} card did not come home. Neither did the {balance} roubles on it. My standing with you has dropped. There will be no replacement until you prove yourself again; my terms are with my other tasks.",
+    "card_lost_pol_empty": "Your {tier} card did not come home. My standing with you has dropped. There will be no replacement until you prove yourself again; my terms are with my other tasks.",
+    "transit_card": "The courier lost your {tier} card between maps. Not your fault, and not your money: the account is intact. A new card, with this message.",
+    "pol_card": "As promised. A {tier} card, with this message. When you want your {owned} account back, my counter will sell it to you.",
+    "loan_locked": "Your account is locked. Every one of my machines will decline you. I have sent you something to read. Outstanding: {owed} roubles.",
+    "loan_repaid": "Your loan is closed. My books are tidy again.",
+    "loan_repaid_bonus": "Your loan is closed, and before the due date. I notice these things.",
+    "good_faith": "Payment received. It covers what you owed in interest, so I have reset your clock to the due date and restored the normal rate. Outstanding: {owed} roubles. Do not make me regret it.",
+    "unlocked": "Your account is unlocked. Use it more carefully than last time.",
+    "pol_offered": "There is one way back. I have written it down for you. You will find it with my other tasks. It expires in {deadline} raids.",
+    "pol_failed": "Your time is up. I have seized your card and the balance on it as settlement. The debt is written off. Your standing is not.",
+    "card_lost": "Your account card did not come home. Neither did the {balance} roubles on it, nor a little of my good opinion of you. I am delighted to sell you a replacement.",
+    "card_lost_empty": "Your account card did not come home, and a little of my good opinion of you went with it. I am delighted to sell you a replacement.",
+    "collection_set": "The wall is complete. Every frame, every name. For this, my gratitude, and the next wall is already empty. Bring me another set.",
+    "collection_set_first": "The wall is complete. Every frame, every name. For this, my gratitude and a permanent increase to your credit limit. The next wall is already empty.",
+    "tier_upgraded": "Your account has been moved to {tier}. Your balance moved with it. Everything does, eventually.",
+    "tier_issued": "Your account has been moved to {tier}. Your old card is mine again; the new one comes with the job's pay, and your balance moves onto it the moment it is in your hands."
+  },
+  "quests": {
+    "main": [
+      "b369d8f1832f6939a2210fd8",
+      "7c76348b5a96743bccfd889f",
+      "4d128afff48507290bd617ea",
+      "669b5da0a74c9e54762fb221",
+      "e26e941ca10a8e46d6156d57",
+      "18d4feccb9a97e3d6e542015",
+      "2e6b050640923dafc94518a4",
+      "4ce0f1b465bfcb3a0d4b9dda",
+      "fd506fb8dfbe48065638ea82",
+      "25760c6d88d78a9fb4159f0c",
+      "f1ea389a669b20cee93d7b78",
+      "f98acfdc51c5ac25431624d4",
+      "4edc4d7d1b5456f504807317",
+      "359076924482f9328f7e5851",
+      "ead8451cff1f300c294cb12c",
+      "654f257a49f179d86bf15b7c",
+      "127a87cb943e9f3a5130798f",
+      "c3e9a62fbe2dceffebafb08a",
+      "b34eb1b61aa6750980291cdc",
+      "d0ec9866a9c5ef3424695782",
+      "845c0bd98be8c1d135ed76c8",
+      "095e7570990e804e5f1cc9a0",
+      "551e0046fc20cff39c30c0af",
+      "556154d4224fcdde6e4c5801",
+      "d37a4230b5225cd65df9c9ef",
+      "699a2b15ee077d67969e356f",
+      "bf568d63b0a4c9758fcc199c",
+      "9f734fed58ea81e36e77577f",
+      "f901105b3f42cf11364a2a54",
+      "e3a62e2f0369573e53be0749",
+      "8bfa01089d138a25fdd3ed01",
+      "a06116d9cd4a54818265afcb",
+      "a890e46cfce47a25536046f7",
+      "a0b79d1dc4cdaefd75582400",
+      "5a5c4be66b2f075c0c939c77",
+      "539921d65f2e62085f9be0c9",
+      "6ce1387216b428029666d620",
+      "32e83c04c45793b5c0ee49f2",
+      "50dc5c6bfb3dcbecbda28c89",
+      "7af06be5fff733d245291227",
+      "f9243887632e26c64c9f5412",
+      "af74c8b0f41f486c7e05d9d2",
+      "8eb9094bd50d08325b4fe377",
+      "a321228d3660a4379ca42a7d",
+      "c11e3b8e74c198ca3e949b4f",
+      "49ef2da49e6d5978ca72369a",
+      "083a635b0c4087e47ffe4dbb",
+      "fc4cd445d82d38545b8f90b3",
+      "5faeaf93469e1f1878c7971c",
+      "63b5f94eccc2654e16b8df6b",
+      "a8bad18764cec73817fb7c0e"
+    ],
+    "mainRep": {
+      "b369d8f1832f6939a2210fd8": 0.05,
+      "7c76348b5a96743bccfd889f": 0.05,
+      "4d128afff48507290bd617ea": 0.05,
+      "669b5da0a74c9e54762fb221": 0.15,
+      "e26e941ca10a8e46d6156d57": 0.15,
+      "18d4feccb9a97e3d6e542015": 0.2,
+      "2e6b050640923dafc94518a4": 0.15,
+      "4ce0f1b465bfcb3a0d4b9dda": 0.03,
+      "fd506fb8dfbe48065638ea82": 0.03,
+      "25760c6d88d78a9fb4159f0c": 0.03,
+      "f1ea389a669b20cee93d7b78": 0.03,
+      "f98acfdc51c5ac25431624d4": 0.03,
+      "4edc4d7d1b5456f504807317": 0.04,
+      "359076924482f9328f7e5851": 0.04,
+      "ead8451cff1f300c294cb12c": 0.03,
+      "654f257a49f179d86bf15b7c": 0.03,
+      "127a87cb943e9f3a5130798f": 0.03,
+      "c3e9a62fbe2dceffebafb08a": 0.04,
+      "b34eb1b61aa6750980291cdc": 0.04,
+      "d0ec9866a9c5ef3424695782": 0.06,
+      "845c0bd98be8c1d135ed76c8": 0.07,
+      "095e7570990e804e5f1cc9a0": 0.07,
+      "551e0046fc20cff39c30c0af": 0.08,
+      "556154d4224fcdde6e4c5801": 0.09,
+      "d37a4230b5225cd65df9c9ef": 0.06,
+      "699a2b15ee077d67969e356f": 0.07,
+      "bf568d63b0a4c9758fcc199c": 0.07,
+      "9f734fed58ea81e36e77577f": 0.08,
+      "f901105b3f42cf11364a2a54": 0.09,
+      "e3a62e2f0369573e53be0749": 0.06,
+      "8bfa01089d138a25fdd3ed01": 0.07,
+      "a06116d9cd4a54818265afcb": 0.07,
+      "a890e46cfce47a25536046f7": 0.08,
+      "a0b79d1dc4cdaefd75582400": 0.09,
+      "5a5c4be66b2f075c0c939c77": 0.29,
+      "539921d65f2e62085f9be0c9": 0.11,
+      "6ce1387216b428029666d620": 0.12,
+      "32e83c04c45793b5c0ee49f2": 0.13,
+      "50dc5c6bfb3dcbecbda28c89": 0.13,
+      "7af06be5fff733d245291227": 0.15,
+      "f9243887632e26c64c9f5412": 0.11,
+      "af74c8b0f41f486c7e05d9d2": 0.12,
+      "8eb9094bd50d08325b4fe377": 0.13,
+      "a321228d3660a4379ca42a7d": 0.13,
+      "c11e3b8e74c198ca3e949b4f": 0.15,
+      "49ef2da49e6d5978ca72369a": 0.11,
+      "083a635b0c4087e47ffe4dbb": 0.12,
+      "fc4cd445d82d38545b8f90b3": 0.13,
+      "5faeaf93469e1f1878c7971c": 0.13,
+      "63b5f94eccc2654e16b8df6b": 0.15,
+      "a8bad18764cec73817fb7c0e": 0.63
+    },
+    "cardQuests": {
+      "b369d8f1832f6939a2210fd8": 1,
+      "2e6b050640923dafc94518a4": 2,
+      "b34eb1b61aa6750980291cdc": 3,
+      "5a5c4be66b2f075c0c939c77": 4,
+      "a8bad18764cec73817fb7c0e": 5
+    },
+    "proof": {
+      "2": [
+        "df7a97ceff06c853334a3978",
+        "a4b6d40195a8001761c430db",
+        "35ba5a3c63a4a8c977201a13",
+        "5fecae56c26583f90acd719c",
+        "abb0b152ff72c43f6b5bc663"
+      ],
+      "3": [
+        "0c44c887e2bc77fb260d87b3",
+        "c33281b608ab6cc769ef5610",
+        "be5bbcc6c0c4aecf84e2de5e",
+        "adc481cceb32901299717312",
+        "0c2c76e5044c98421a2adbab"
+      ],
+      "4": [
+        "2f86a8c9c09e9ebd98ba7f13",
+        "4c987381f82efc13968a58a0",
+        "e351690c9a854976e40ce9ee",
+        "53539c1d10ecb4fa32c24b15",
+        "24def482f98e164ac2394284"
+      ],
+      "5": [
+        "2904d751e6faab74b873bce7",
+        "6d00e06902651129b2480300",
+        "2364219244487e8195eef5be",
+        "d05e31ea23d139d095e5b145",
+        "319aca870a38bd2fb7950f1b"
+      ]
+    },
+    "repeatables": [
+      {
+        "quest": "4d2c582c867e9652dd7126c2",
+        "kind": "daily",
+        "cat": "swipe",
+        "min": 1,
+        "max": 5
+      },
+      {
+        "quest": "d9cda620ee8384a47c740b1e",
+        "kind": "daily",
+        "cat": "repair",
+        "min": 1,
+        "max": 5
+      },
+      {
+        "quest": "5263f6d2ccae57dbd6f466b7",
+        "kind": "daily",
+        "cat": "tags",
+        "min": 1,
+        "max": 5
+      },
+      {
+        "quest": "094266089becdf64996e92c1",
+        "kind": "daily",
+        "cat": "wash",
+        "min": 1,
+        "max": 2
+      },
+      {
+        "quest": "ffaf0e68c179adb1521e6a78",
+        "kind": "daily",
+        "cat": "wash",
+        "min": 3,
+        "max": 3
+      },
+      {
+        "quest": "97773cc41d1dd4a360efcd40",
+        "kind": "daily",
+        "cat": "wash",
+        "min": 4,
+        "max": 5
+      },
+      {
+        "quest": "66c7f487cde8818a79f1ca38",
+        "kind": "daily",
+        "cat": "cards",
+        "min": 1,
+        "max": 2
+      },
+      {
+        "quest": "16dd836b2ba75f4a9c9ddc78",
+        "kind": "daily",
+        "cat": "cards",
+        "min": 3,
+        "max": 3
+      },
+      {
+        "quest": "fb35621db2fd5206f20a677b",
+        "kind": "daily",
+        "cat": "cards",
+        "min": 4,
+        "max": 5
+      },
+      {
+        "quest": "0a0b0cc2975f2b433d820f20",
+        "kind": "daily",
+        "cat": "loan",
+        "min": 1,
+        "max": 2
+      },
+      {
+        "quest": "90da0200733a6ce24945103b",
+        "kind": "daily",
+        "cat": "loan",
+        "min": 3,
+        "max": 3
+      },
+      {
+        "quest": "4c62b963c6ce4d03f14d870f",
+        "kind": "daily",
+        "cat": "loan",
+        "min": 4,
+        "max": 5
+      },
+      {
+        "quest": "1d6f0e0c2a38f0318be72c01",
+        "kind": "daily",
+        "cat": "loan",
+        "min": 1,
+        "max": 2
+      },
+      {
+        "quest": "19a97c1eebdbdd7a5c26e569",
+        "kind": "daily",
+        "cat": "loan",
+        "min": 3,
+        "max": 3
+      },
+      {
+        "quest": "9baebdf54f497d8b531ced64",
+        "kind": "daily",
+        "cat": "loan",
+        "min": 4,
+        "max": 5
+      },
+      {
+        "quest": "189841f7dbb3f27eca526c35",
+        "kind": "weekly",
+        "cat": "route",
+        "min": 1,
+        "max": 5
+      },
+      {
+        "quest": "d8c14ad06392c865c0a96c28",
+        "kind": "weekly",
+        "cat": "field",
+        "min": 1,
+        "max": 5
+      },
+      {
+        "quest": "acbb1e29a72cca1aba0fa610",
+        "kind": "weekly",
+        "cat": "streak",
+        "min": 1,
+        "max": 5
+      },
+      {
+        "quest": "c05d4af6aca79e37fecf2100",
+        "kind": "weekly",
+        "cat": "kills",
+        "min": 1,
+        "max": 5
+      },
+      {
+        "quest": "5e42399d42adc2fa43a801f8",
+        "kind": "weekly",
+        "cat": "wash",
+        "min": 1,
+        "max": 2
+      },
+      {
+        "quest": "de0760273988fb819c88fcce",
+        "kind": "weekly",
+        "cat": "wash",
+        "min": 3,
+        "max": 3
+      },
+      {
+        "quest": "498304a13f37705034153903",
+        "kind": "weekly",
+        "cat": "wash",
+        "min": 4,
+        "max": 5
+      },
+      {
+        "quest": "57bf09cc2b6fbde54bb03b90",
+        "kind": "weekly",
+        "cat": "cards",
+        "min": 1,
+        "max": 2
+      },
+      {
+        "quest": "eba0718303bd7c3098b1cd9b",
+        "kind": "weekly",
+        "cat": "cards",
+        "min": 3,
+        "max": 3
+      },
+      {
+        "quest": "a5faf6df8ffc9a4058d7c4dc",
+        "kind": "weekly",
+        "cat": "cards",
+        "min": 4,
+        "max": 5
+      }
+    ],
+    "wall": {
+      "496cdc45ce89f921a40bb34b": "killa",
+      "22329e04b60933d2de788602": "tagilla",
+      "5323636aab638f68d2dc5f9b": "reshala",
+      "7f6ad814ad49bd05baa18906": "glukhar",
+      "96d5d77be2c9912e9e8d5d85": "sanitar",
+      "e3ae293c50f8cce75bc18d18": "shturman",
+      "f35bfcac9625f62aaee822bd": "goons",
+      "14356f7173f12e68f35f371f": "shadow",
+      "a87ac0b78553eb79af2609fe": "scourge",
+      "c2f740c2417c73147af98018": "wedge",
+      "40ad94413d82fb8df9265d0a": "blackdiv",
+      "38a38111a98ae684edaf7ff5": "kolontay",
+      "74295dd3d7861958fc81a3ae": "kaban",
+      "09f9d5bbec8002e7f4b6625e": "cultists",
+      "f28925a3ceb125e8ca5a2151": "priest"
+    },
+    "retired": [
+      "7a69ffba06b6d0a63d1ef139",
+      "4a8381055ba93f8a58b6072b",
+      "629a2fa985988467a3287b06",
+      "cf544505e27fc6b9db2e12df",
+      "d266ac912ba1c84c5237c8d2",
+      "eac60b58e83a10a7ad331877",
+      "af15c5af24e1671c041575df",
+      "01995b99cac6ab57b7cfa8e8",
+      "495fb13f173077e31c3331e6",
+      "b2dbf2746493e9a22e939ec4",
+      "c78f11fae5016896ee0821a3",
+      "75fe8ac40bad13b20326bfc2",
+      "71285ea0241f8a79a92ca2a5",
+      "218439a3222ad84560c0c9bf",
+      "9d9790ebf39bfa2658f1245d",
+      "00463dde7ebfea8efb4b11eb",
+      "7f76b063644575b18a9f0937",
+      "d3627110c5498d565d9396bd",
+      "f5d59e00946473c950879641",
+      "3b07f732d44f2b0bde4c9916",
+      "149dae10b9ae221051f50fc7",
+      "f08fb7fbcb9b5576baef35da"
+    ],
+    "objectives": {
+      "d052095cefa8f471afb45093": {
+        "quest": "7c76348b5a96743bccfd889f",
+        "type": "repair",
+        "value": 1,
+        "param": 0,
+        "step": 0,
+        "group": "",
+        "ordered": false
+      },
+      "4a11e65003390b693a5b835d": {
+        "quest": "4d128afff48507290bd617ea",
+        "type": "swipe_survive",
+        "value": 1,
+        "param": 1,
+        "step": 0,
+        "group": "",
+        "ordered": false
+      },
+      "d8ee40d8951afbacff2e627a": {
+        "quest": "669b5da0a74c9e54762fb221",
+        "type": "wash",
+        "value": 100000,
+        "param": 0,
+        "step": 0,
+        "group": "",
+        "ordered": false
+      },
+      "0772694c82aabaca7f69ddf2": {
+        "quest": "18d4feccb9a97e3d6e542015",
+        "type": "borrow",
+        "value": 1,
+        "param": 50000,
+        "step": 0,
+        "group": "",
+        "ordered": true,
+        "local": true
+      },
+      "bc4563f13421e4b29c4c0d36": {
+        "quest": "18d4feccb9a97e3d6e542015",
+        "type": "loan_raids",
+        "value": 1,
+        "param": 0,
+        "step": 1,
+        "group": "",
+        "ordered": true,
+        "local": true
+      },
+      "20bff51ee9cc9faaab623405": {
+        "quest": "18d4feccb9a97e3d6e542015",
+        "type": "repay",
+        "value": 1,
+        "param": 0,
+        "step": 2,
+        "group": "",
+        "ordered": true,
+        "local": true
+      },
+      "6351771a6ed0295f344efa6a": {
+        "quest": "2e6b050640923dafc94518a4",
+        "type": "raid_repair",
+        "value": 1,
+        "param": 0,
+        "step": 0,
+        "group": "open_water:g0",
+        "ordered": true
+      },
+      "9d8e3e24ee44fdf740dd8023": {
+        "quest": "2e6b050640923dafc94518a4",
+        "type": "swipe_repaired",
+        "value": 1,
+        "param": 0,
+        "step": 0,
+        "group": "open_water:g0",
+        "ordered": true
+      },
+      "6a50fac15bf68f962709a582": {
+        "quest": "2e6b050640923dafc94518a4",
+        "type": "survive",
+        "value": 1,
+        "param": 0,
+        "step": 0,
+        "group": "open_water:g0",
+        "ordered": true
+      },
+      "454c497bb55af7e147a089ee": {
+        "quest": "2e6b050640923dafc94518a4",
+        "type": "wash",
+        "value": 200000,
+        "param": 0,
+        "step": 1,
+        "group": "",
+        "ordered": true
+      },
+      "e5ccaa6770fb5494415f406f": {
+        "quest": "f1ea389a669b20cee93d7b78",
+        "type": "wash",
+        "value": 1000000,
+        "param": 0,
+        "step": 0,
+        "group": "",
+        "ordered": false
+      },
+      "833b16c4e69b9b5e3c2bbe2b": {
+        "quest": "f98acfdc51c5ac25431624d4",
+        "type": "own_tier",
+        "value": 1,
+        "param": 2,
+        "step": 0,
+        "group": "",
+        "ordered": false
+      },
+      "6149a545f2fa5fe53c582d63": {
+        "quest": "f98acfdc51c5ac25431624d4",
+        "type": "borrow",
+        "value": 1,
+        "param": 350000,
+        "step": 10,
+        "group": "",
+        "ordered": true,
+        "local": true
+      },
+      "5b3b1bbd32c4761b0ec9dffa": {
+        "quest": "f98acfdc51c5ac25431624d4",
+        "type": "loan_raids",
+        "value": 1,
+        "param": 0,
+        "step": 11,
+        "group": "",
+        "ordered": true,
+        "local": true
+      },
+      "b11a019a1d11e43557c28d2f": {
+        "quest": "f98acfdc51c5ac25431624d4",
+        "type": "repay",
+        "value": 1,
+        "param": 0,
+        "step": 12,
+        "group": "",
+        "ordered": true,
+        "local": true
+      },
+      "5040762f36b6c06d0d6a03de": {
+        "quest": "4edc4d7d1b5456f504807317",
+        "type": "borrow",
+        "value": 1,
+        "param": 300000,
+        "step": 0,
+        "group": "",
+        "ordered": true
+      },
+      "308a022b003bd20fd754f83c": {
+        "quest": "4edc4d7d1b5456f504807317",
+        "type": "wash",
+        "value": 500000,
+        "param": 0,
+        "step": 1,
+        "group": "",
+        "ordered": true
+      },
+      "5e75df39c07d414b2fc8d0c0": {
+        "quest": "4edc4d7d1b5456f504807317",
+        "type": "repay",
+        "value": 1,
+        "param": 0,
+        "step": 2,
+        "group": "",
+        "ordered": true
+      },
+      "774a23079349f629ac872815": {
+        "quest": "359076924482f9328f7e5851",
+        "type": "swipe_amount",
+        "value": 2000000,
+        "param": 0,
+        "step": 0,
+        "group": "",
+        "ordered": false
+      },
+      "c4130d90f219d68a69d4bdc5": {
+        "quest": "ead8451cff1f300c294cb12c",
+        "type": "swipe_survive",
+        "value": 2,
+        "param": 1,
+        "step": 0,
+        "group": "",
+        "ordered": false
+      },
+      "eec507c199af3fe5255ecffc": {
+        "quest": "654f257a49f179d86bf15b7c",
+        "type": "repair",
+        "value": 3,
+        "param": 0,
+        "step": 0,
+        "group": "",
+        "ordered": false
+      },
+      "616effd2dc5ad1d56492ba12": {
+        "quest": "127a87cb943e9f3a5130798f",
+        "type": "raid_repair",
+        "value": 1,
+        "param": 0,
+        "step": 0,
+        "group": "fresh_paint:g0",
+        "ordered": false
+      },
+      "3a51635da022560cc7ceaa6a": {
+        "quest": "127a87cb943e9f3a5130798f",
+        "type": "swipe_repaired",
+        "value": 1,
+        "param": 0,
+        "step": 0,
+        "group": "fresh_paint:g0",
+        "ordered": false
+      },
+      "a86229d69a980592d553f3b0": {
+        "quest": "127a87cb943e9f3a5130798f",
+        "type": "survive",
+        "value": 1,
+        "param": 0,
+        "step": 0,
+        "group": "fresh_paint:g0",
+        "ordered": false
+      },
+      "0050659bb992624b06888711": {
+        "quest": "c3e9a62fbe2dceffebafb08a",
+        "type": "borrow",
+        "value": 1,
+        "param": 200000,
+        "step": 0,
+        "group": "",
+        "ordered": true
+      },
+      "3ef85d028b42fac00d973700": {
+        "quest": "c3e9a62fbe2dceffebafb08a",
+        "type": "raid_repair",
+        "value": 2,
+        "param": 0,
+        "step": 1,
+        "group": "night_deposit:g1",
+        "ordered": true
+      },
+      "f522b60ee438555a67c00cab": {
+        "quest": "c3e9a62fbe2dceffebafb08a",
+        "type": "survive",
+        "value": 1,
+        "param": 0,
+        "step": 1,
+        "group": "night_deposit:g1",
+        "ordered": true
+      },
+      "8b6e517c7db42a6eae04ed3c": {
+        "quest": "c3e9a62fbe2dceffebafb08a",
+        "type": "repay",
+        "value": 1,
+        "param": 0,
+        "step": 2,
+        "group": "",
+        "ordered": true
+      },
+      "525353ff0a156f1c752ce253": {
+        "quest": "b34eb1b61aa6750980291cdc",
+        "type": "borrow",
+        "value": 1,
+        "param": 500000,
+        "step": 0,
+        "group": "",
+        "ordered": true
+      },
+      "ede6810f09233dc87bb9f758": {
+        "quest": "b34eb1b61aa6750980291cdc",
+        "type": "repair_maps",
+        "value": 2,
+        "param": 0,
+        "step": 1,
+        "group": "into_the_deep:g1",
+        "ordered": true
+      },
+      "6508f8acf9221963faa54382": {
+        "quest": "b34eb1b61aa6750980291cdc",
+        "type": "raid_swipe",
+        "value": 3,
+        "param": 0,
+        "step": 1,
+        "group": "into_the_deep:g1",
+        "ordered": true
+      },
+      "44438deb7b0c561f64477aae": {
+        "quest": "b34eb1b61aa6750980291cdc",
+        "type": "extract_balance",
+        "value": 1,
+        "param": 1000000,
+        "step": 1,
+        "group": "into_the_deep:g1",
+        "ordered": true
+      },
+      "b5a501fab951d4f08a753e3e": {
+        "quest": "b34eb1b61aa6750980291cdc",
+        "type": "repay",
+        "value": 1,
+        "param": 0,
+        "step": 4,
+        "group": "",
+        "ordered": true
+      },
+      "b472b389baa8ee6a943ce56e": {
+        "quest": "d37a4230b5225cd65df9c9ef",
+        "type": "wash",
+        "value": 3000000,
+        "param": 0,
+        "step": 0,
+        "group": "",
+        "ordered": false
+      },
+      "79a61035b55fb1562f597127": {
+        "quest": "699a2b15ee077d67969e356f",
+        "type": "own_tier",
+        "value": 1,
+        "param": 3,
+        "step": 0,
+        "group": "",
+        "ordered": false
+      },
+      "5b8438aeeb6c34e8c97a242b": {
+        "quest": "699a2b15ee077d67969e356f",
+        "type": "borrow",
+        "value": 1,
+        "param": 1000000,
+        "step": 10,
+        "group": "",
+        "ordered": true,
+        "local": true
+      },
+      "1d53209adc83d58c1a4619f9": {
+        "quest": "699a2b15ee077d67969e356f",
+        "type": "loan_raids",
+        "value": 1,
+        "param": 0,
+        "step": 11,
+        "group": "",
+        "ordered": true,
+        "local": true
+      },
+      "a7f69dc1649c5fd98b583f2f": {
+        "quest": "699a2b15ee077d67969e356f",
+        "type": "repay",
+        "value": 1,
+        "param": 0,
+        "step": 12,
+        "group": "",
+        "ordered": true,
+        "local": true
+      },
+      "2c6f47a7a5b21300e7e8fc73": {
+        "quest": "bf568d63b0a4c9758fcc199c",
+        "type": "borrow",
+        "value": 1,
+        "param": 1500000,
+        "step": 0,
+        "group": "",
+        "ordered": true
+      },
+      "016e9dbf8dbdfb6af8afc319": {
+        "quest": "bf568d63b0a4c9758fcc199c",
+        "type": "loan_raids",
+        "value": 2,
+        "param": 1,
+        "step": 1,
+        "group": "",
+        "ordered": true
+      },
+      "025220717092ff319af6d4cd": {
+        "quest": "bf568d63b0a4c9758fcc199c",
+        "type": "repay",
+        "value": 1,
+        "param": 0,
+        "step": 2,
+        "group": "",
+        "ordered": true
+      },
+      "e380fa10db139dd4374daba9": {
+        "quest": "9f734fed58ea81e36e77577f",
+        "type": "borrow",
+        "value": 1,
+        "param": 1000000,
+        "step": 0,
+        "group": "",
+        "ordered": true
+      },
+      "de8fa10d219d98a4d3a11b37": {
+        "quest": "9f734fed58ea81e36e77577f",
+        "type": "extract_balance",
+        "value": 1,
+        "param": 2000000,
+        "step": 1,
+        "group": "margin_call:g1",
+        "ordered": true
+      },
+      "c2f8160a1e19049908f5ce96": {
+        "quest": "9f734fed58ea81e36e77577f",
+        "type": "wash",
+        "value": 2000000,
+        "param": 0,
+        "step": 2,
+        "group": "",
+        "ordered": true
+      },
+      "828edcfa6b08c46246c6da36": {
+        "quest": "9f734fed58ea81e36e77577f",
+        "type": "repay_ontime",
+        "value": 1,
+        "param": 0,
+        "step": 3,
+        "group": "",
+        "ordered": true
+      },
+      "ff40ea86475f2332c269156c": {
+        "quest": "f901105b3f42cf11364a2a54",
+        "type": "extract_balance",
+        "value": 1,
+        "param": 4000000,
+        "step": 0,
+        "group": "",
+        "ordered": false
+      },
+      "ad713c6524c63e9e1462ee0c": {
+        "quest": "e3a62e2f0369573e53be0749",
+        "type": "swipe_survive",
+        "value": 1,
+        "param": 3,
+        "step": 0,
+        "group": "",
+        "ordered": false
+      },
+      "195f8b712e40c5b2aaa33efe": {
+        "quest": "8bfa01089d138a25fdd3ed01",
+        "type": "repair_maps",
+        "value": 2,
+        "param": 0,
+        "step": 0,
+        "group": "",
+        "ordered": false
+      },
+      "ec4593db5c9281f893415afc": {
+        "quest": "8bfa01089d138a25fdd3ed01",
+        "type": "repair_shoreline",
+        "value": 1,
+        "param": 0,
+        "step": 1,
+        "group": "",
+        "ordered": false
+      },
+      "92487d2135d66ec241d273e9": {
+        "quest": "a06116d9cd4a54818265afcb",
+        "type": "raid_repair",
+        "value": 2,
+        "param": 0,
+        "step": 0,
+        "group": "same_machine:g0",
+        "ordered": false
+      },
+      "93f87ebf3b54fd3feca40d2e": {
+        "quest": "a06116d9cd4a54818265afcb",
+        "type": "swipe_repaired",
+        "value": 2,
+        "param": 0,
+        "step": 0,
+        "group": "same_machine:g0",
+        "ordered": false
+      },
+      "8fea28f1f7c599805b9cbe64": {
+        "quest": "a06116d9cd4a54818265afcb",
+        "type": "survive",
+        "value": 1,
+        "param": 0,
+        "step": 0,
+        "group": "same_machine:g0",
+        "ordered": false
+      },
+      "139c0fe2940ccf98c3528261": {
+        "quest": "a890e46cfce47a25536046f7",
+        "type": "swipe_maps",
+        "value": 2,
+        "param": 0,
+        "step": 0,
+        "group": "crossing:g0",
+        "ordered": false
+      },
+      "5d9ed492ee7bcdff387e3965": {
+        "quest": "a890e46cfce47a25536046f7",
+        "type": "survive",
+        "value": 1,
+        "param": 0,
+        "step": 0,
+        "group": "crossing:g0",
+        "ordered": false
+      },
+      "ac90caec82db6c790a45331b": {
+        "quest": "a0b79d1dc4cdaefd75582400",
+        "type": "borrow",
+        "value": 1,
+        "param": 300000,
+        "step": 0,
+        "group": "",
+        "ordered": true
+      },
+      "17eaac6d9cdcacda0f04f4c2": {
+        "quest": "a0b79d1dc4cdaefd75582400",
+        "type": "raid_repair",
+        "value": 3,
+        "param": 0,
+        "step": 1,
+        "group": "debtors_run:g1",
+        "ordered": true
+      },
+      "84709ee2c6f62d53ecc1cd0b": {
+        "quest": "a0b79d1dc4cdaefd75582400",
+        "type": "raid_swipe",
+        "value": 3,
+        "param": 0,
+        "step": 1,
+        "group": "debtors_run:g1",
+        "ordered": true
+      },
+      "91f0ba0a05cee336d5e99171": {
+        "quest": "a0b79d1dc4cdaefd75582400",
+        "type": "survive",
+        "value": 1,
+        "param": 0,
+        "step": 1,
+        "group": "debtors_run:g1",
+        "ordered": true
+      },
+      "17c7da5f39330a3a737f22df": {
+        "quest": "a0b79d1dc4cdaefd75582400",
+        "type": "repay",
+        "value": 1,
+        "param": 0,
+        "step": 2,
+        "group": "",
+        "ordered": true
+      },
+      "6880317e8293e2b5cba3af58": {
+        "quest": "5a5c4be66b2f075c0c939c77",
+        "type": "borrow",
+        "value": 1,
+        "param": 1500000,
+        "step": 0,
+        "group": "",
+        "ordered": true
+      },
+      "e49fe3c68128972c87caa8d3": {
+        "quest": "5a5c4be66b2f075c0c939c77",
+        "type": "repair_maps",
+        "value": 3,
+        "param": 0,
+        "step": 1,
+        "group": "apex:g1",
+        "ordered": true
+      },
+      "921b31523e2cc817f47c90cd": {
+        "quest": "5a5c4be66b2f075c0c939c77",
+        "type": "raid_swipe",
+        "value": 5,
+        "param": 0,
+        "step": 1,
+        "group": "apex:g1",
+        "ordered": true
+      },
+      "aac7f8d94da7163b8a94cf1e": {
+        "quest": "5a5c4be66b2f075c0c939c77",
+        "type": "extract_balance",
+        "value": 1,
+        "param": 4500000,
+        "step": 1,
+        "group": "apex:g1",
+        "ordered": true
+      },
+      "bf83dacb8c1d90842c62f90d": {
+        "quest": "5a5c4be66b2f075c0c939c77",
+        "type": "repay_ontime",
+        "value": 1,
+        "param": 0,
+        "step": 4,
+        "group": "",
+        "ordered": true
+      },
+      "9277d5bf4a427f8046933ace": {
+        "quest": "f9243887632e26c64c9f5412",
+        "type": "wash",
+        "value": 8000000,
+        "param": 0,
+        "step": 0,
+        "group": "",
+        "ordered": false
+      },
+      "850b5a13bfd70eb4dbe0fd00": {
+        "quest": "af74c8b0f41f486c7e05d9d2",
+        "type": "own_tier",
+        "value": 1,
+        "param": 4,
+        "step": 0,
+        "group": "",
+        "ordered": false
+      },
+      "f150f029a85e20d8beaf7481": {
+        "quest": "af74c8b0f41f486c7e05d9d2",
+        "type": "borrow",
+        "value": 1,
+        "param": 3500000,
+        "step": 10,
+        "group": "",
+        "ordered": true,
+        "local": true
+      },
+      "3c33370da3882f716b4a6953": {
+        "quest": "af74c8b0f41f486c7e05d9d2",
+        "type": "loan_raids",
+        "value": 1,
+        "param": 0,
+        "step": 11,
+        "group": "",
+        "ordered": true,
+        "local": true
+      },
+      "12a595f933874d1e11bcac77": {
+        "quest": "af74c8b0f41f486c7e05d9d2",
+        "type": "repay",
+        "value": 1,
+        "param": 0,
+        "step": 12,
+        "group": "",
+        "ordered": true,
+        "local": true
+      },
+      "96154f76e50dd31f3a233b46": {
+        "quest": "8eb9094bd50d08325b4fe377",
+        "type": "borrow",
+        "value": 1,
+        "param": 6000000,
+        "step": 0,
+        "group": "",
+        "ordered": true
+      },
+      "bf5a773eff2daa91b53ea693": {
+        "quest": "8eb9094bd50d08325b4fe377",
+        "type": "loan_raids",
+        "value": 2,
+        "param": 1,
+        "step": 1,
+        "group": "",
+        "ordered": true
+      },
+      "2df62875037577310c9f7b90": {
+        "quest": "8eb9094bd50d08325b4fe377",
+        "type": "repay",
+        "value": 1,
+        "param": 0,
+        "step": 2,
+        "group": "",
+        "ordered": true
+      },
+      "355c8b8f79828d0e4c60479e": {
+        "quest": "a321228d3660a4379ca42a7d",
+        "type": "loan_cycles",
+        "value": 3,
+        "param": 5000000,
+        "step": 0,
+        "group": "",
+        "ordered": false
+      },
+      "7bb705c2f265a083ecfcfa37": {
+        "quest": "c11e3b8e74c198ca3e949b4f",
+        "type": "extract_balance",
+        "value": 1,
+        "param": 8000000,
+        "step": 0,
+        "group": "",
+        "ordered": false
+      },
+      "500dea2c5dda3d11af31395e": {
+        "quest": "49ef2da49e6d5978ca72369a",
+        "type": "swipe_survive",
+        "value": 1,
+        "param": 4,
+        "step": 0,
+        "group": "",
+        "ordered": false
+      },
+      "027fb68822eebe02c1265b8c": {
+        "quest": "083a635b0c4087e47ffe4dbb",
+        "type": "repair_maps",
+        "value": 3,
+        "param": 0,
+        "step": 0,
+        "group": "",
+        "ordered": false
+      },
+      "a4ceb0b93c7e514af2c71f3b": {
+        "quest": "fc4cd445d82d38545b8f90b3",
+        "type": "repair_maps",
+        "value": 3,
+        "param": 0,
+        "step": 0,
+        "group": "circuit:g0",
+        "ordered": false
+      },
+      "fd246d34aa8df823f5bbb8f1": {
+        "quest": "fc4cd445d82d38545b8f90b3",
+        "type": "swipe_repaired",
+        "value": 3,
+        "param": 0,
+        "step": 0,
+        "group": "circuit:g0",
+        "ordered": false
+      },
+      "d30eaa1cfe435009bfe6306c": {
+        "quest": "fc4cd445d82d38545b8f90b3",
+        "type": "survive",
+        "value": 1,
+        "param": 0,
+        "step": 0,
+        "group": "circuit:g0",
+        "ordered": false
+      },
+      "798c88e2167dfac6163af43a": {
+        "quest": "5faeaf93469e1f1878c7971c",
+        "type": "swipe_maps",
+        "value": 4,
+        "param": 0,
+        "step": 0,
+        "group": "grand_tour:g0",
+        "ordered": false
+      },
+      "98c5598a22f3ccf668c7582f": {
+        "quest": "5faeaf93469e1f1878c7971c",
+        "type": "survive",
+        "value": 1,
+        "param": 0,
+        "step": 0,
+        "group": "grand_tour:g0",
+        "ordered": false
+      },
+      "0d6fbec2be6dcad701841a23": {
+        "quest": "63b5f94eccc2654e16b8df6b",
+        "type": "borrow",
+        "value": 1,
+        "param": 3000000,
+        "step": 0,
+        "group": "",
+        "ordered": true
+      },
+      "0a58f53940796d7df34f7275": {
+        "quest": "63b5f94eccc2654e16b8df6b",
+        "type": "raid_repair",
+        "value": 3,
+        "param": 0,
+        "step": 1,
+        "group": "night_bank:g1",
+        "ordered": true
+      },
+      "1566ea272f6bbc658eec27a8": {
+        "quest": "63b5f94eccc2654e16b8df6b",
+        "type": "raid_swipe",
+        "value": 4,
+        "param": 0,
+        "step": 1,
+        "group": "night_bank:g1",
+        "ordered": true
+      },
+      "7a424e147d442819ce34fb29": {
+        "quest": "63b5f94eccc2654e16b8df6b",
+        "type": "extract_balance",
+        "value": 1,
+        "param": 6000000,
+        "step": 1,
+        "group": "night_bank:g1",
+        "ordered": true
+      },
+      "b5d06558fe47b8ec84b5e4c7": {
+        "quest": "63b5f94eccc2654e16b8df6b",
+        "type": "repay",
+        "value": 1,
+        "param": 0,
+        "step": 2,
+        "group": "",
+        "ordered": true
+      },
+      "50af2c5834b96377002f335a": {
+        "quest": "a4b6d40195a8001761c430db",
+        "type": "raid_repair",
+        "value": 6,
+        "param": 0,
+        "step": 0,
+        "group": "pol2_night_shift:g0",
+        "ordered": false
+      },
+      "a3119460cf3506b43125470a": {
+        "quest": "a4b6d40195a8001761c430db",
+        "type": "repair_maps",
+        "value": 3,
+        "param": 0,
+        "step": 0,
+        "group": "pol2_night_shift:g0",
+        "ordered": false
+      },
+      "cd2ac340e053b874c6b34aa8": {
+        "quest": "a4b6d40195a8001761c430db",
+        "type": "survive_nocard",
+        "value": 1,
+        "param": 0,
+        "step": 0,
+        "group": "pol2_night_shift:g0",
+        "ordered": false
+      },
+      "b04f693ffa04aaec780624f8": {
+        "quest": "35ba5a3c63a4a8c977201a13",
+        "type": "survive_streak",
+        "value": 5,
+        "param": 0,
+        "step": 0,
+        "group": "",
+        "ordered": false
+      },
+      "d322d70f6ea5b847775693dc": {
+        "quest": "c33281b608ab6cc769ef5610",
+        "type": "raid_repair",
+        "value": 6,
+        "param": 0,
+        "step": 0,
+        "group": "pol3_night_shift:g0",
+        "ordered": false
+      },
+      "c0841873a8e2823eca92c74d": {
+        "quest": "c33281b608ab6cc769ef5610",
+        "type": "repair_maps",
+        "value": 3,
+        "param": 0,
+        "step": 0,
+        "group": "pol3_night_shift:g0",
+        "ordered": false
+      },
+      "77af12fe6c8f0b6bc999fdb8": {
+        "quest": "c33281b608ab6cc769ef5610",
+        "type": "survive_nocard",
+        "value": 1,
+        "param": 0,
+        "step": 0,
+        "group": "pol3_night_shift:g0",
+        "ordered": false
+      },
+      "1edad7cabca8e7a30d097196": {
+        "quest": "be5bbcc6c0c4aecf84e2de5e",
+        "type": "survive_streak",
+        "value": 5,
+        "param": 0,
+        "step": 0,
+        "group": "",
+        "ordered": false
+      },
+      "d63f685139b42b62fb5c3f01": {
+        "quest": "4c987381f82efc13968a58a0",
+        "type": "raid_repair",
+        "value": 6,
+        "param": 0,
+        "step": 0,
+        "group": "pol4_night_shift:g0",
+        "ordered": false
+      },
+      "04605730447188f14314ebb1": {
+        "quest": "4c987381f82efc13968a58a0",
+        "type": "repair_maps",
+        "value": 3,
+        "param": 0,
+        "step": 0,
+        "group": "pol4_night_shift:g0",
+        "ordered": false
+      },
+      "093829dc7db3070845d8fd46": {
+        "quest": "4c987381f82efc13968a58a0",
+        "type": "survive_nocard",
+        "value": 1,
+        "param": 0,
+        "step": 0,
+        "group": "pol4_night_shift:g0",
+        "ordered": false
+      },
+      "ecf68980bf48946b0ef1f16b": {
+        "quest": "e351690c9a854976e40ce9ee",
+        "type": "survive_streak",
+        "value": 5,
+        "param": 0,
+        "step": 0,
+        "group": "",
+        "ordered": false
+      },
+      "1e4c5c5c8426161360e44bcb": {
+        "quest": "6d00e06902651129b2480300",
+        "type": "raid_repair",
+        "value": 6,
+        "param": 0,
+        "step": 0,
+        "group": "pol5_night_shift:g0",
+        "ordered": false
+      },
+      "0e3e479a69328e42fb370a1a": {
+        "quest": "6d00e06902651129b2480300",
+        "type": "repair_maps",
+        "value": 3,
+        "param": 0,
+        "step": 0,
+        "group": "pol5_night_shift:g0",
+        "ordered": false
+      },
+      "e31f3fdd1468ea4eea896028": {
+        "quest": "6d00e06902651129b2480300",
+        "type": "survive_nocard",
+        "value": 1,
+        "param": 0,
+        "step": 0,
+        "group": "pol5_night_shift:g0",
+        "ordered": false
+      },
+      "2eac17fba1f354c74815929a": {
+        "quest": "2364219244487e8195eef5be",
+        "type": "survive_streak",
+        "value": 5,
+        "param": 0,
+        "step": 0,
+        "group": "",
+        "ordered": false
+      },
+      "dccf1b301a1df49e77713c2b": {
+        "quest": "4d2c582c867e9652dd7126c2",
+        "type": "raid_swipe",
+        "value": 2,
+        "param": 0,
+        "step": 0,
+        "group": "d_small_change:g0",
+        "ordered": false
+      },
+      "6cb0bff09bd60ac9af13fa6f": {
+        "quest": "4d2c582c867e9652dd7126c2",
+        "type": "survive",
+        "value": 1,
+        "param": 0,
+        "step": 0,
+        "group": "d_small_change:g0",
+        "ordered": false
+      },
+      "dc7e046671c00fb848f27c83": {
+        "quest": "d9cda620ee8384a47c740b1e",
+        "type": "repair",
+        "value": 2,
+        "param": 0,
+        "step": 0,
+        "group": "",
+        "ordered": false
+      },
+      "24eef7c42f0052b544cd7c45": {
+        "quest": "094266089becdf64996e92c1",
+        "type": "wash",
+        "value": 150000,
+        "param": 0,
+        "step": 0,
+        "group": "",
+        "ordered": false
+      },
+      "7d6f96b8931a8d24eef39893": {
+        "quest": "ffaf0e68c179adb1521e6a78",
+        "type": "wash",
+        "value": 500000,
+        "param": 0,
+        "step": 0,
+        "group": "",
+        "ordered": false
+      },
+      "411411655aca949238eeb6b4": {
+        "quest": "97773cc41d1dd4a360efcd40",
+        "type": "wash",
+        "value": 1000000,
+        "param": 0,
+        "step": 0,
+        "group": "",
+        "ordered": false
+      },
+      "d467db932fb306c577e04832": {
+        "quest": "0a0b0cc2975f2b433d820f20",
+        "type": "borrow",
+        "value": 1,
+        "param": 100000,
+        "step": 0,
+        "group": "",
+        "ordered": true,
+        "local": true
+      },
+      "b252a07a8122ff46edc2b296": {
+        "quest": "0a0b0cc2975f2b433d820f20",
+        "type": "loan_raids",
+        "value": 1,
+        "param": 0,
+        "step": 1,
+        "group": "",
+        "ordered": true,
+        "local": true
+      },
+      "e8a1e195add059c2747830f2": {
+        "quest": "0a0b0cc2975f2b433d820f20",
+        "type": "repay",
+        "value": 1,
+        "param": 0,
+        "step": 2,
+        "group": "",
+        "ordered": true,
+        "local": true
+      },
+      "7f3deb24604e80a62984c687": {
+        "quest": "90da0200733a6ce24945103b",
+        "type": "borrow",
+        "value": 1,
+        "param": 500000,
+        "step": 0,
+        "group": "",
+        "ordered": true,
+        "local": true
+      },
+      "97132226c013f1d080a174e2": {
+        "quest": "90da0200733a6ce24945103b",
+        "type": "loan_raids",
+        "value": 1,
+        "param": 0,
+        "step": 1,
+        "group": "",
+        "ordered": true,
+        "local": true
+      },
+      "0db3811bad04d656228d08a9": {
+        "quest": "90da0200733a6ce24945103b",
+        "type": "repay",
+        "value": 1,
+        "param": 0,
+        "step": 2,
+        "group": "",
+        "ordered": true,
+        "local": true
+      },
+      "7a2d4419e5b5c3a3520496ec": {
+        "quest": "4c62b963c6ce4d03f14d870f",
+        "type": "borrow",
+        "value": 1,
+        "param": 2000000,
+        "step": 0,
+        "group": "",
+        "ordered": true,
+        "local": true
+      },
+      "b39bdd72c345aa6420b12269": {
+        "quest": "4c62b963c6ce4d03f14d870f",
+        "type": "loan_raids",
+        "value": 1,
+        "param": 0,
+        "step": 1,
+        "group": "",
+        "ordered": true,
+        "local": true
+      },
+      "590161efd6a339bdeba33c6b": {
+        "quest": "4c62b963c6ce4d03f14d870f",
+        "type": "repay",
+        "value": 1,
+        "param": 0,
+        "step": 2,
+        "group": "",
+        "ordered": true,
+        "local": true
+      },
+      "d430798958d37bc6db5fbdfc": {
+        "quest": "1d6f0e0c2a38f0318be72c01",
+        "type": "borrow",
+        "value": 1,
+        "param": 100000,
+        "step": 0,
+        "group": "",
+        "ordered": true
+      },
+      "f9c761f33cad3d537ac06934": {
+        "quest": "1d6f0e0c2a38f0318be72c01",
+        "type": "loan_raids",
+        "value": 1,
+        "param": 1,
+        "step": 1,
+        "group": "",
+        "ordered": true
+      },
+      "8f0070f07862fd1896da80fc": {
+        "quest": "1d6f0e0c2a38f0318be72c01",
+        "type": "repay",
+        "value": 1,
+        "param": 0,
+        "step": 2,
+        "group": "",
+        "ordered": true
+      },
+      "1ea0a646e59948c103cbe030": {
+        "quest": "19a97c1eebdbdd7a5c26e569",
+        "type": "borrow",
+        "value": 1,
+        "param": 500000,
+        "step": 0,
+        "group": "",
+        "ordered": true
+      },
+      "66db4ab18e0e9486f11b0371": {
+        "quest": "19a97c1eebdbdd7a5c26e569",
+        "type": "loan_raids",
+        "value": 1,
+        "param": 1,
+        "step": 1,
+        "group": "",
+        "ordered": true
+      },
+      "1f4dfe42b7026be274850563": {
+        "quest": "19a97c1eebdbdd7a5c26e569",
+        "type": "repay",
+        "value": 1,
+        "param": 0,
+        "step": 2,
+        "group": "",
+        "ordered": true
+      },
+      "c6651ce17f6c4300b36b7583": {
+        "quest": "9baebdf54f497d8b531ced64",
+        "type": "borrow",
+        "value": 1,
+        "param": 2000000,
+        "step": 0,
+        "group": "",
+        "ordered": true
+      },
+      "27651e8ec8af719c9864e7e6": {
+        "quest": "9baebdf54f497d8b531ced64",
+        "type": "loan_raids",
+        "value": 1,
+        "param": 1,
+        "step": 1,
+        "group": "",
+        "ordered": true
+      },
+      "e1ce8a4f6cd3d8a6eeab49bf": {
+        "quest": "9baebdf54f497d8b531ced64",
+        "type": "repay",
+        "value": 1,
+        "param": 0,
+        "step": 2,
+        "group": "",
+        "ordered": true
+      },
+      "46e25464863b2000bf587bdd": {
+        "quest": "189841f7dbb3f27eca526c35",
+        "type": "repair_maps",
+        "value": 2,
+        "param": 0,
+        "step": 0,
+        "group": "",
+        "ordered": false
+      },
+      "972fc0ec1b908647256ef6ed": {
+        "quest": "189841f7dbb3f27eca526c35",
+        "type": "swipe_maps",
+        "value": 2,
+        "param": 0,
+        "step": 1,
+        "group": "",
+        "ordered": false
+      },
+      "c8008eb9bd0f568da472b504": {
+        "quest": "189841f7dbb3f27eca526c35",
+        "type": "repair",
+        "value": 6,
+        "param": 0,
+        "step": 2,
+        "group": "",
+        "ordered": false
+      },
+      "1f7b8c0d70ee1563ba8f37f6": {
+        "quest": "d8c14ad06392c865c0a96c28",
+        "type": "repair_maps_total",
+        "value": 9,
+        "param": 3,
+        "step": 0,
+        "group": "",
+        "ordered": false
+      },
+      "bd62c652ae728cc352e93554": {
+        "quest": "acbb1e29a72cca1aba0fa610",
+        "type": "survive_streak",
+        "value": 8,
+        "param": 0,
+        "step": 0,
+        "group": "",
+        "ordered": false
+      },
+      "e726de5deceb566a23e28051": {
+        "quest": "5e42399d42adc2fa43a801f8",
+        "type": "wash",
+        "value": 1500000,
+        "param": 0,
+        "step": 0,
+        "group": "",
+        "ordered": false
+      },
+      "0d2d402574fc257a783b841b": {
+        "quest": "de0760273988fb819c88fcce",
+        "type": "wash",
+        "value": 5000000,
+        "param": 0,
+        "step": 0,
+        "group": "",
+        "ordered": false
+      },
+      "8954b5c02cac3578725a841b": {
+        "quest": "498304a13f37705034153903",
+        "type": "wash",
+        "value": 12000000,
+        "param": 0,
+        "step": 0,
+        "group": "",
+        "ordered": false
+      }
+    }
+  }
+}
