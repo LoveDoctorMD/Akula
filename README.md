@@ -3,7 +3,7 @@
 A banker trader for SPT 4.1. Akula runs AKULA FINANCIAL, the last bank in Tarkov that still answers the phone. Carry his personal account card into raids, swipe the bank cards you loot at the map's ATMs, launder the dirty balance at his counter, borrow against your standing, and find out what happens when you don't pay him back.
 
 - **Author:** lovedoctor
-- **Contributors:** Harry
+- **Contributors:** Harry (My Husband)
 - **Requires:** SPT 4.1.x (built and tested on SPT 4.1.6)
 - **License:** MIT (see `LICENSE`)
 
@@ -88,4 +88,5 @@ Then build again. The card and seal models are prebuilt Unity bundles in `server
 
 - lovedoctor: design, card and trader art
 - Harry: testing
+- Built on WTT-CommonLib by the WTT team.
 - The keycard reader sounds and the ATM screen texture come from Escape from Tarkov's own game files. Akula ships them so they also play on maps that have no keycard doors.
