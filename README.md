@@ -41,7 +41,7 @@ Works alongside Fika, SAIN, QuestingBots, Looting Bots, UIFixes and large mod li
    - `BepInEx/plugins/Akula`
 3. Start the server. Its console says `Akula is open for business.`
 
-**Updating:** delete both old Akula folders, then extract the new zip. Your progress carries over. If Akula still shows his old portrait, run "Clean temp files" in the SPT launcher's settings.
+**Updating:** if you changed `SPT_Runtime/user/mods/Akula/config.jsonc`, back it up first. Then delete both old Akula folders and extract the new zip. Your progress carries over, but the new folder brings the default settings, so put your changes back afterwards (copy them over rather than restoring the old file, in case a new version adds settings). If Akula still shows his old portrait, run "Clean temp files" in the SPT launcher's settings.
 
 `Akula.Client.dll` belongs only in `BepInEx/plugins/Akula`. If the server says Akula "was built for a different version" or mentions `Assembly-CSharp`, a copy of `Akula.Client.dll` has ended up in `SPT_Runtime/user/mods/Akula`: delete that copy.
 
