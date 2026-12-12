@@ -11,7 +11,7 @@
     <SptManaged>$(SptDir)\EscapeFromTarkov_Data\Managed</SptManaged>
     <SptPlugins>$(SptDir)\BepInEx\plugins</SptPlugins>
     <SptBepInExCore>$(SptDir)\BepInEx\core</SptBepInExCore>
-    <AkulaVersion>1.2.68</AkulaVersion>
+    <AkulaVersion>1.3.0</AkulaVersion>
     <Nullable>enable</Nullable>
     <ImplicitUsings>disable</ImplicitUsings>
     <TreatWarningsAsErrors>false</TreatWarningsAsErrors>

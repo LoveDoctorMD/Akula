@@ -23,6 +23,12 @@
 
 !/shared/
 
+# Quest thumbnails: generate.py copies them into server/db (1.2.69).
+!/art/
+/art/*
+!/art/quests/
+/art/quests/*.md
+
 !/tools/
 /tools/*
 !/tools/generate.py

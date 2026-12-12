@@ -118,6 +118,7 @@ public sealed class AkulaLoader(
 
         service.Initialise(data, config, () => botTable.Types.Keys.Select(k => k.ToLowerInvariant()).ToHashSet());
         cardSpawner.Register();
+        BefriendCollectors();
 
         SetReplacementPrices(data, assort);
         service.BaseAssort = assort;
@@ -144,6 +145,39 @@ public sealed class AkulaLoader(
         {
             logger.Warning($"[Akula] config.jsonc could not be read, using the defaults. ({ex.Message})");
             return new AkulaConfig();
+        }
+    }
+
+    /// <summary>
+    /// 1.2.69 (lovedoctor): the collector Goons and raiders come as two groups (the game never puts
+    /// raiders in Knight's group), so they are made friends of each other. Only at "impossible",
+    /// the collectors' difficulty: natural Goons and raiders are left as they are.
+    /// </summary>
+    private void BefriendCollectors()
+    {
+        var goons = new[] { WildSpawnType.bossKnight, WildSpawnType.followerBigPipe, WildSpawnType.followerBirdEye };
+        void Befriend(string role, IEnumerable<WildSpawnType> friends)
+        {
+            var type = botTable.Types.FirstOrDefault(t => string.Equals(t.Key, role, StringComparison.OrdinalIgnoreCase)).Value;
+            if (type?.BotDifficulty == null || !type.BotDifficulty.TryGetValue("impossible", out var difficulty) || difficulty?.Mind == null)
+            {
+                logger.Warning($"[Akula] {role} has no impossible difficulty; the debt collectors may fight each other.");
+                return;
+            }
+
+            var list = difficulty.Mind.FriendlyBotTypes ?? new List<WildSpawnType>();
+            foreach (var friend in friends.Where(f => !list.Contains(f)))
+            {
+                list.Add(friend);
+            }
+
+            difficulty.Mind.FriendlyBotTypes = list;
+        }
+
+        Befriend("pmcbot", goons);
+        foreach (var goon in goons)
+        {
+            Befriend(goon.ToString(), new[] { WildSpawnType.pmcBot });
         }
     }
 

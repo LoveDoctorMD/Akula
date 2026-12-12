@@ -1,4 +1,4 @@
-﻿"""
+"""
 Akula content definition: the single source of truth for every item, quest,
 trader setting and line of text the mod ships.
 
@@ -343,6 +343,110 @@ ICON = {
     "easy1":     "/files/quest/icon/66562a95dadbac1a541f638f.png",
     "easy2":     "/files/quest/icon/66562aa2119b2147a07d0b35.png",
     "blood":     "/files/quest/icon/671f89bfab3a1278b204cc33.png",
+}
+
+# ---------------------------------------------------------------------------
+# 1.2.69 (lovedoctor): quest thumbnails. Quest id -> image file name (no extension) in art/quests.
+# generate.py copies art/quests into CustomQuests/<trader>/Images, where WTT-CommonLib serves each
+# file at /files/quest/icon/<name>. A quest missing here keeps its vanilla ICON. Images are 314x177.
+# ---------------------------------------------------------------------------
+QUEST_IMAGE = {
+    "b369d8f1832f6939a2210fd8": "akula_first_account",               # First Account
+    "7c76348b5a96743bccfd889f": "akula_out_of_order",                # Out of Order
+    "4d128afff48507290bd617ea": "akula_swipe_right",                 # Swipe Right
+    "669b5da0a74c9e54762fb221": "akula_dirty_money",                 # Dirty Money
+    "e26e941ca10a8e46d6156d57": "akula_collateral",                  # Collateral
+    "18d4feccb9a97e3d6e542015": "akula_first_tab",                   # First Tab
+    "2e6b050640923dafc94518a4": "akula_open_water",                  # Open Water
+    "4ce0f1b465bfcb3a0d4b9dda": "akula_bigger_plastic",              # Bigger Plastic
+    "fd506fb8dfbe48065638ea82": "akula_mixed_bag",                   # Mixed Bag
+    "25760c6d88d78a9fb4159f0c": "akula_paper_trail",                 # Paper Trail
+    "f1ea389a669b20cee93d7b78": "akula_clean_volume",                # Clean Volume
+    "f98acfdc51c5ac25431624d4": "akula_working_credit",              # Working Credit
+    "4edc4d7d1b5456f504807317": "akula_rolling_over",                # Rolling Over
+    "359076924482f9328f7e5851": "akula_deep_pockets",                # Deep Pockets
+    "ead8451cff1f300c294cb12c": "akula_two_machines",                # Two Machines
+    "654f257a49f179d86bf15b7c": "akula_maintenance_route",           # Maintenance Route
+    "127a87cb943e9f3a5130798f": "akula_fresh_paint",                 # Fresh Paint
+    "c3e9a62fbe2dceffebafb08a": "akula_night_deposit",               # Night Deposit
+    "b34eb1b61aa6750980291cdc": "akula_into_the_deep",               # Into the Deep
+    "d0ec9866a9c5ef3424695782": "akula_tiger_bait",                  # Tiger Bait
+    "845c0bd98be8c1d135ed76c8": "akula_spread_bet",                  # Spread Bet
+    "095e7570990e804e5f1cc9a0": "akula_bodyguard_detail",            # Bodyguard Detail
+    "551e0046fc20cff39c30c0af": "akula_debt_ledger",                 # Debt Ledger
+    "556154d4224fcdde6e4c5801": "akula_full_hand",                   # Full Hand
+    "d37a4230b5225cd65df9c9ef": "akula_wash_cycle",                  # Wash Cycle
+    "699a2b15ee077d67969e356f": "akula_serious_credit",              # Serious Credit
+    "bf568d63b0a4c9758fcc199c": "akula_two_raid_float",              # Two-Raid Float
+    "9f734fed58ea81e36e77577f": "akula_margin_call",                 # Margin Call
+    "f901105b3f42cf11364a2a54": "akula_high_roller",                 # High Roller
+    "e3a62e2f0369573e53be0749": "akula_hot_plastic",                 # Hot Plastic
+    "8bfa01089d138a25fdd3ed01": "akula_grid_work",                   # Grid Work
+    "a06116d9cd4a54818265afcb": "akula_same_machine",                # Same Machine
+    "a890e46cfce47a25536046f7": "akula_crossing",                    # Crossing
+    "a0b79d1dc4cdaefd75582400": "akula_debtors_run",                 # Debtor's Run
+    "5a5c4be66b2f075c0c939c77": "akula_apex",                        # Apex
+    "539921d65f2e62085f9be0c9": "akula_white_water",                 # White Water
+    "6ce1387216b428029666d620": "akula_shark_fin_soup",              # Shark Fin Soup
+    "32e83c04c45793b5c0ee49f2": "akula_boss_accounts",               # Boss Accounts
+    "50dc5c6bfb3dcbecbda28c89": "akula_debt_collection",             # Debt Collection
+    "7af06be5fff733d245291227": "akula_the_last_card",               # The Last Card
+    "f9243887632e26c64c9f5412": "akula_laundromat",                  # Laundromat
+    "af74c8b0f41f486c7e05d9d2": "akula_whale_credit",                # Whale Credit
+    "8eb9094bd50d08325b4fe377": "akula_deep_water",                  # Deep Water
+    "a321228d3660a4379ca42a7d": "akula_interest_free",               # Interest Free
+    "c11e3b8e74c198ca3e949b4f": "akula_heavy_pockets",               # Heavy Pockets
+    "49ef2da49e6d5978ca72369a": "akula_full_swipe",                  # Full Swipe
+    "083a635b0c4087e47ffe4dbb": "akula_network",                     # Network
+    "fc4cd445d82d38545b8f90b3": "akula_circuit",                     # Circuit
+    "5faeaf93469e1f1878c7971c": "akula_grand_tour",                  # Grand Tour
+    "63b5f94eccc2654e16b8df6b": "akula_night_bank",                  # Night Bank
+    "a8bad18764cec73817fb7c0e": "akula_the_wall",                    # The Wall
+    "df7a97ceff06c853334a3978": "akula_statement_of_account",        # Proof of Loyalty: Statement of Account
+    "a4b6d40195a8001761c430db": "akula_night_shift",                 # Proof of Loyalty: Night Shift
+    "35ba5a3c63a4a8c977201a13": "akula_clean_hands",                 # Proof of Loyalty: Clean Hands
+    "5fecae56c26583f90acd719c": "akula_bad_debts",                   # Proof of Loyalty: Bad Debts
+    "abb0b152ff72c43f6b5bc663": "akula_restitution",                 # Proof of Loyalty: Restitution
+    "0c44c887e2bc77fb260d87b3": "akula_statement_of_account",        # Proof of Loyalty: Statement of Account
+    "c33281b608ab6cc769ef5610": "akula_night_shift",                 # Proof of Loyalty: Night Shift
+    "be5bbcc6c0c4aecf84e2de5e": "akula_clean_hands",                 # Proof of Loyalty: Clean Hands
+    "adc481cceb32901299717312": "akula_bad_debts",                   # Proof of Loyalty: Bad Debts
+    "0c2c76e5044c98421a2adbab": "akula_restitution",                 # Proof of Loyalty: Restitution
+    "2f86a8c9c09e9ebd98ba7f13": "akula_statement_of_account",        # Proof of Loyalty: Statement of Account
+    "4c987381f82efc13968a58a0": "akula_night_shift",                 # Proof of Loyalty: Night Shift
+    "e351690c9a854976e40ce9ee": "akula_clean_hands",                 # Proof of Loyalty: Clean Hands
+    "53539c1d10ecb4fa32c24b15": "akula_bad_debts",                   # Proof of Loyalty: Bad Debts
+    "24def482f98e164ac2394284": "akula_restitution",                 # Proof of Loyalty: Restitution
+    "2904d751e6faab74b873bce7": "akula_statement_of_account",        # Proof of Loyalty: Statement of Account
+    "6d00e06902651129b2480300": "akula_night_shift",                 # Proof of Loyalty: Night Shift
+    "2364219244487e8195eef5be": "akula_clean_hands",                 # Proof of Loyalty: Clean Hands
+    "d05e31ea23d139d095e5b145": "akula_bad_debts",                   # Proof of Loyalty: Bad Debts
+    "319aca870a38bd2fb7950f1b": "akula_restitution",                 # Proof of Loyalty: Restitution
+    "4d2c582c867e9652dd7126c2": "akula_swipe_twice_and_extract",     # Swipe Twice and Extract
+    "d9cda620ee8384a47c740b1e": "akula_repair_two_atms",             # Repair Two ATMs
+    "5263f6d2ccae57dbd6f466b7": "akula_handover_dogtags",            # Hand Over Three PMC Dog Tags
+    "094266089becdf64996e92c1": "akula_launder_150k",                # Launder 150,000 Roubles
+    "ffaf0e68c179adb1521e6a78": "akula_launder_500k",                # Launder 500,000 Roubles
+    "97773cc41d1dd4a360efcd40": "akula_launder_1m",                  # Launder 1,000,000 Roubles
+    "66c7f487cde8818a79f1ca38": "akula_handover_two_minnow",         # Hand Over Two Minnow Cards
+    "16dd836b2ba75f4a9c9ddc78": "akula_handover_hammerhead",         # Hand Over a Hammerhead Card
+    "fb35621db2fd5206f20a677b": "akula_handover_tiger",              # Hand Over a Tiger Card
+    "0a0b0cc2975f2b433d820f20": "akula_borrow_small",                # Borrow 100,000, Raid, Repay
+    "90da0200733a6ce24945103b": "akula_borrow_medium",               # Borrow 500,000, Raid, Repay
+    "4c62b963c6ce4d03f14d870f": "akula_borrow_large",                # Borrow 2,000,000, Raid, Repay
+    "1d6f0e0c2a38f0318be72c01": "akula_survive_borrowed",            # Survive a Raid on Borrowed Money
+    "19a97c1eebdbdd7a5c26e569": "akula_survive_borrowed",            # Survive a Raid on Borrowed Money
+    "9baebdf54f497d8b531ced64": "akula_survive_borrowed",            # Survive a Raid on Borrowed Money
+    "189841f7dbb3f27eca526c35": "akula_keep_the_network_running",    # Keep the Network Running
+    "d8c14ad06392c865c0a96c28": "akula_repair_three_maps",           # Repair 3 ATMs on Each of 3 Maps
+    "acbb1e29a72cca1aba0fa610": "akula_extract_eight",               # Extract Eight Raids in a Row
+    "c05d4af6aca79e37fecf2100": "akula_kill_40_pmcs",                # Kill 40 PMCs on ATM Maps
+    "5e42399d42adc2fa43a801f8": "akula_launder_15m",                 # Launder 1,500,000 Roubles
+    "de0760273988fb819c88fcce": "akula_launder_5m",                  # Launder 5,000,000 Roubles
+    "498304a13f37705034153903": "akula_launder_12m",                 # Launder 12,000,000 Roubles
+    "57bf09cc2b6fbde54bb03b90": "akula_handover_8m_3h",              # Hand Over Eight Minnow and Three Hammerhead
+    "eba0718303bd7c3098b1cd9b": "akula_handover_4t_3h",              # Hand Over Four Tiger and Three Hammerhead
+    "a5faf6df8ffc9a4058d7c4dc": "akula_handover_3gw_4t",             # Hand Over Three Great White and Four Tiger
 }
 
 # ---------------------------------------------------------------------------

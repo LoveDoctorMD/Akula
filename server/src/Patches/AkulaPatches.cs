@@ -9,6 +9,7 @@ using SPTarkov.Server.Core.Models.Eft.Quests;
 using SPTarkov.Server.Core.Models.Eft.Ragfair;
 using SPTarkov.Server.Core.Models.Eft.Trade;
 using SPTarkov.Server.Core.Models.Spt.Bots;
+using SPTarkov.Server.Core.Utils.Json;
 
 namespace Akula.Server.Patches;
 
@@ -178,8 +179,11 @@ public sealed class RaidConfigurationPatch : AbstractPatch
 }
 
 /// <summary>
-/// The boys: a geared pair of raiders, at "impossible" difficulty (that is how
-/// the client recognises them), spawning early and hunting the debtor.
+/// The boys: 1.2.69 (lovedoctor): the Goons (Knight, with Big Pipe and Birdeye as supports) and
+/// three raiders, one squad, all at "impossible" difficulty (that is how the client and
+/// <see cref="CardSpawner"/> recognise them), spawning early and hunting the debtor. The map's
+/// natural Goons are taken out of that raid, so the collector Goons are the only ones there.
+/// Before 1.2.69 they were a pair of raiders.
 /// </summary>
 public sealed class CollectorSpawnPatch : AbstractPatch
 {
@@ -201,15 +205,19 @@ public sealed class CollectorSpawnPatch : AbstractPatch
                 .Split(',', StringSplitOptions.RemoveEmptyEntries | StringSplitOptions.TrimEntries)
                 .ToList();
             var spawns = (__result.BossLocationSpawn ?? new List<BossLocationSpawn>()).ToList();
+            // 1.2.69 (lovedoctor): the natural Goons step aside; the collector Goons take their place.
+            var natural = spawns.RemoveAll(s => string.Equals(s.BossName, AkulaService.CollectorBoss, StringComparison.OrdinalIgnoreCase));
             spawns.Add(new BossLocationSpawn
             {
-                BossName = "pmcBot",
+                BossName = AkulaService.CollectorBoss,
                 BossChance = 100,
                 BossZone = zones.Count > 0 ? zones[Random.Shared.Next(zones.Count)] : "",
                 BossDifficulty = "impossible",
                 BossEscortType = "pmcBot",
                 BossEscortDifficulty = "impossible",
-                BossEscortAmount = "1",
+                // The client spawns only the Supports when a wave has any, so the raiders are a
+                // support too and the plain escort stays at zero.
+                BossEscortAmount = "0",
                 IsBossPlayer = false,
                 IsRandomTimeSpawn = false,
                 Time = Random.Shared.Next(90, 360),
@@ -221,11 +229,16 @@ public sealed class CollectorSpawnPatch : AbstractPatch
                 ShowOnTarkovMapPvE = false,
                 DependKarma = false,
                 DependKarmaPVE = false,
-                Supports = new List<BossSupport>(),
+                Supports = new List<BossSupport>
+                {
+                    new() { BossEscortType = "followerBigPipe", BossEscortDifficulty = new ListOrT<string>(new List<string> { "impossible" }, null), BossEscortAmount = "1" },
+                    new() { BossEscortType = "followerBirdEye", BossEscortDifficulty = new ListOrT<string>(new List<string> { "impossible" }, null), BossEscortAmount = "1" },
+                    new() { BossEscortType = "pmcBot", BossEscortDifficulty = new ListOrT<string>(new List<string> { "impossible" }, null), BossEscortAmount = "3" }
+                },
                 SpawnMode = new List<string> { "regular", "pve" }
             });
             __result.BossLocationSpawn = spawns;
-            service.Debug($"collectors added to {__result.Id}");
+            service.Debug($"collectors added to {__result.Id} (Goons and 3 raiders; natural Goons spawns removed: {natural})");
         });
     }
 }

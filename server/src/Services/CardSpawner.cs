@@ -26,6 +26,13 @@ public sealed class CardSpawner(ItemHelper itemHelper, InventoryHelper inventory
 
         var spawns = service.Data.Spawns;
         var role = (details.RoleLowercase ?? details.Role ?? "").ToLowerInvariant();
+        // 1.2.69 (lovedoctor): Akula's debt collectors (the Goons and three raiders) carry no card.
+        if (service.IsCollectorBot(sessionId, role, details.BotDifficulty))
+        {
+            service.Debug($"no card: {role} is a debt collector");
+            return;
+        }
+
         string? tpl = null;
         string? named = null;
         int tier = 0;

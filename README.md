@@ -6,6 +6,18 @@ A banker trader for SPT 4.1. Akula runs AKULA FINANCIAL, the last bank in Tarkov
 - **Contributors:** Harry (My Husband)
 - **Requires:** SPT 4.1.x (built and tested on SPT 4.1.6)
 - **License:** MIT (see `LICENSE`)
+- **Mod page:** <https://sp-mod.com/mod/3578/akula>
+
+## What it does
+
+- **Open an account.** Akula's first task asks for a Minnow card you loot. He mails you your first personal account card.
+- **Loot cards.** Bank cards turn up on scavs, PMCs, raiders, boss guards and bosses, and in jackets, bodies, caches, safes, drawers and cash registers. Each carries a balance, and they are found in raid from the moment they spawn.
+- **Swipe at ATMs** on Interchange, Streets, Ground Zero and Shoreline, and repair the broken ones with a Toolset and a D Size battery.
+- **Extract with your account card.** The balance is only safe once your card comes home, by extracting or through transit/BTR. Die with it and the money is gone.
+- **Launder, borrow and repay** on the Services screen in Akula's trader menu. Bigger cards (Minnow, Hammerhead, Tiger, Great White, Megalodon) hold more, cost less to launder and borrow cheaper.
+- **Pay on time.** A loan is due after 2 raids. Overdue, the rate doubles and your standing drops. From the fifth overdue raid, his debt collectors come for you in every PMC raid: the Goons (Knight, Big Pipe and Birdeye) with 3 hardened raiders, one squad that takes the place of the map's own Goons. With BigBrain they move as a unit and hunt you down. They carry no Akula cards, and the game's own Goons tasks still count their kills.
+- **51 main tasks** in four bands, each with artwork in the task list, plus a daily and a weekly once you hold a Hammerhead card, and Proof of Loyalty when you lose a high-tier card.
+- **Named boss cards** with custom art, a pity counter, and tribute seals for Akula's best barters. Zryachiy's card is never asked for.
 
 ## Requirements
 
@@ -17,7 +29,7 @@ Get these from the SPT Forge (<https://sp-mod.com/>). Use the SPT 4.1 builds, no
 | WTT-ContentBackport | Required | 2.0.7 | Two of Akula's task and weekly rewards are items it adds |
 | SCOURGE | Required | 1.0.4 | Scourge and his guards carry cards, and The Wall asks for his card |
 | WTT Black Division | Required | 1.3.1 | Wedge and Black Division carry cards, and The Wall asks for their cards |
-| BigBrain | Recommended | 1.5.0 | Lets the debt collectors hunt you down instead of patrolling |
+| BigBrain | Recommended | 1.5.0 | Lets the debt collectors move as a squad and hunt you down instead of patrolling |
 
 Works alongside Fika, SAIN, QuestingBots, Looting Bots, UIFixes and large mod lists. MoreBotsAPI is not needed.
 
@@ -28,6 +40,8 @@ Works alongside Fika, SAIN, QuestingBots, Looting Bots, UIFixes and large mod li
    - `SPT_Runtime/user/mods/Akula`
    - `BepInEx/plugins/Akula`
 3. Start the server. Its console says `Akula is open for business.`
+
+**Updating:** delete both old Akula folders, then extract the new zip. Your progress carries over. If Akula still shows his old portrait, run "Clean temp files" in the SPT launcher's settings.
 
 `Akula.Client.dll` belongs only in `BepInEx/plugins/Akula`. If the server says Akula "was built for a different version" or mentions `Assembly-CSharp`, a copy of `Akula.Client.dll` has ended up in `SPT_Runtime/user/mods/Akula`: delete that copy.
 

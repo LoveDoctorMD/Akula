@@ -537,9 +537,11 @@ QUEST_TYPE = {
 
 def quest_shell(qk, name, icon, qtype):
     qid = quest_id(qk)
+    # 1.2.69 (lovedoctor): Akula's own thumbnail when the quest has one (art/quests, see copy_quest_images).
+    image = f"/files/quest/icon/{C.QUEST_IMAGE[qid]}" if qid in C.QUEST_IMAGE else C.ICON[icon]
     return qid, {
         "QuestName": name, "_id": qid, "traderId": TRADER_ID, "type": qtype, "location": "any",
-        "image": C.ICON[icon], "instantComplete": False, "isKey": False, "secretQuest": False,
+        "image": image, "instantComplete": False, "isKey": False, "secretQuest": False,
         "side": "Pmc", "sideExclusive": "Pmc",
         "description": f"{qid} description", "startedMessageText": f"{qid} startedMessageText",
         "successMessageText": f"{qid} successMessageText", "failMessageText": f"{qid} failMessageText",
@@ -1041,6 +1043,33 @@ def build_ids_cs(runtime):
     return "\n".join(lines)
 
 
+def copy_quest_images(quests, qdir):
+    """1.2.69 (lovedoctor): art/quests -> CustomQuests/<trader>/Images. WTT-CommonLib serves each file
+    there at /files/quest/icon/<name>. The folder is rebuilt every run, so a removed image does not linger."""
+    src = os.path.join(ROOT, "art", "quests")
+    dst = os.path.join(qdir, "Images")
+    if os.path.isdir(dst):
+        shutil.rmtree(dst)
+    os.makedirs(dst)
+    have = {}
+    for fn in sorted(os.listdir(src)) if os.path.isdir(src) else []:
+        stem, ext = os.path.splitext(fn)
+        if ext.lower() in (".png", ".jpg", ".jpeg", ".bmp"):
+            have[stem] = fn
+    used = set(C.QUEST_IMAGE.values())
+    missing = sorted(used - set(have))
+    if missing:
+        raise SystemExit(f"art/quests is missing quest images: {', '.join(missing)}")
+    for stem in sorted(used):
+        shutil.copyfile(os.path.join(src, have[stem]), os.path.join(dst, have[stem]))
+    unknown = sorted(set(C.QUEST_IMAGE) - set(quests))
+    if unknown:
+        raise SystemExit(f"QUEST_IMAGE names quests that do not exist: {', '.join(unknown)}")
+    plain = [q["QuestName"] for qid, q in quests.items() if qid not in C.QUEST_IMAGE]
+    if plain:
+        print(f"note: {len(plain)} quest(s) keep a vanilla icon: {', '.join(plain)}")
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--spt", default=r"C:/SPTarkov/SPT 4.1", help="SPT install, for copying the portrait")
@@ -1058,6 +1087,7 @@ def main():
     write_json(os.path.join(qdir, "Locales", "en.json"), qloc)
     write_json(os.path.join(qdir, "QuestAssort", "akula_questassort.json"),
                {"started": {}, "success": {}, "fail": {}})
+    copy_quest_images(quests, qdir)
 
     ui = dict(C.UI)
     ui[f"{TRADER_ID} FullName"] = C.TRADER["full_name"]

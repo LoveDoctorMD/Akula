@@ -972,6 +972,14 @@ public sealed class AkulaService(
                     continue;
                 }
 
+                // 1.2.69 (lovedoctor): the collector Goons carry no card, so killing them does not move
+                // the Goons' pity counter. The natural Goons are kept out of a collector raid, so any
+                // Goons killed in one are the collectors.
+                if (a.Raid.Collectors && CollectorGoonsRoles.Contains(role))
+                {
+                    continue;
+                }
+
                 // 1.2.50 (lovedoctor, Test 8: Kolontay and Kaban killed on Streets counted again when
                 // the Labs leg ended): after a transit the kill list holds every leg's kills.
                 var victimId = v.ProfileId?.ToString();
@@ -1883,6 +1891,25 @@ public sealed class AkulaService(
         var a = accounts.TryGet(profileHelper.GetFullProfile(sessionId));
         return a != null && a.Raid.Collectors && a.Raid.IsPmc;
     }
+
+    /// <summary>1.2.69 (lovedoctor): the collector squad's leader (the Goons' Knight).</summary>
+    public const string CollectorBoss = "bossKnight";
+
+    /// <summary>1.2.69: every role in the collector squad, lowercase: the Goons and the raiders.</summary>
+    public static readonly HashSet<string> CollectorRoles = new() { "bossknight", "followerbigpipe", "followerbirdeye", "pmcbot" };
+
+    /// <summary>1.2.69: the Goons part of the squad. The natural Goons never share a raid with the collectors.</summary>
+    public static readonly HashSet<string> CollectorGoonsRoles = new() { "bossknight", "followerbigpipe", "followerbirdeye" };
+
+    /// <summary>
+    /// 1.2.69 (lovedoctor): a bot from the collector squad. They carry no Akula card (no card farming by
+    /// staying in debt). Only in a raid the collectors were sent to, so an "impossible" raider
+    /// elsewhere keeps its card.
+    /// </summary>
+    public bool IsCollectorBot(MongoId sessionId, string role, string? difficulty) =>
+        string.Equals(difficulty, "impossible", StringComparison.OrdinalIgnoreCase)
+        && CollectorRoles.Contains(role)
+        && CollectorsThisRaid(sessionId);
 
     /// <summary>
     /// Called after the server has applied the raid result to the PMC profile

@@ -11,7 +11,7 @@ using UnityEngine;
 
 namespace Akula.Client;
 
-[BepInPlugin("com.lovedoctor.akula", "lovedoctor-Akula", "1.2.68")]
+[BepInPlugin("com.lovedoctor.akula", "lovedoctor-Akula", "1.3.0")]
 [BepInDependency("com.SPT.core", "4.1.0")]
 [BepInDependency("me.skwizzy.lootingbots", BepInDependency.DependencyFlags.SoftDependency)]
 [BepInDependency("xyz.drakia.bigbrain", BepInDependency.DependencyFlags.SoftDependency)]
@@ -72,6 +72,7 @@ public sealed class AkulaPlugin : BaseUnityPlugin
         Enable(new CardCellPatch());
         Enable(new TradingCardCellPatch());
         Enable(new BotCardFirPatch());
+        Enable(new Collectors.CollectorSupportsPatch());
         Enable(new RaidStartedPatch());
         Enable(new MenuShownPatch());
         Enable(new BoardNamePatch());
