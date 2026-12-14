@@ -46,7 +46,12 @@ public sealed class AkulaStaticRouter(JsonUtil jsonUtil, HttpResponseUtil http) 
     }),
     new RouteAction<AtmPowerRequest>("/akula/atmpower", async (_, info, _, _, _) =>
     {
-        var result = AkulaService.Instance?.AtmPower(info.Location) ?? new AtmPowerResponse();
+        var result = AkulaService.Instance?.AtmPower(info.Location, info.Raid) ?? new AtmPowerResponse();
+        return await new ValueTask<string>(http.NoBody(result));
+    }),
+    new RouteAction<AtmSyncRequest>("/akula/atmsync", async (_, info, sessionId, _, _) =>
+    {
+        var result = AkulaService.Instance?.AtmSync(sessionId, info) ?? new AtmSyncResponse();
         return await new ValueTask<string>(http.NoBody(result));
     })
 });

@@ -41,6 +41,13 @@ public sealed class AkulaAccount
     /// </summary>
     [JsonPropertyName("cardMailed")] public bool CardMailed { get; set; }
     /// <summary>
+    /// 1.3.1 (lovedoctor, Fika: cards swapped between players were retired at the raid's end): when
+    /// the personal card is missing after a raid the player did not die with it in, it may be in a
+    /// teammate's hands. It stays this account's card (unix time it went missing, 0 = it is home)
+    /// until it comes back, or is found on nobody once no one else is in a raid: then it is lost.
+    /// </summary>
+    [JsonPropertyName("cardAwaySince")] public long CardAwaySince { get; set; }
+    /// <summary>
     /// 1.2.51: standing owed from a card loss noticed as a raid started. The raid's end writes the
     /// game's own copy of the trader standings back over the profile, which erased a change made
     /// at the start; it is applied at the raid's end instead.
@@ -160,6 +167,12 @@ public sealed class RaidState
     [JsonPropertyName("swipedRepaired")] public List<string> SwipedRepaired { get; set; } = new();
     /// <summary>The last raid ended in a map-to-map transit, so the next start continues this raid.</summary>
     [JsonPropertyName("inTransit")] public bool InTransit { get; set; }
+    /// <summary>
+    /// 1.3.1 (lovedoctor, Fika: the client's next leg came without a transition type): where the
+    /// transit leads (lowercase, empty when the end did not say) and when it ended (unix seconds).
+    /// </summary>
+    [JsonPropertyName("transitTo")] public string TransitTo { get; set; } = "";
+    [JsonPropertyName("transitAt")] public long TransitAt { get; set; }
     /// <summary>
     /// 1.2.31 (lovedoctor: a stash card finished Fresh Paint): looted cards the player brought into
     /// the raid. Swiping one still moves its money, but no task counts it.

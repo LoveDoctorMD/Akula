@@ -38,6 +38,12 @@ public sealed class BotCardFirPatch : ModulePatch
                 return;
             }
 
+            // 1.3.1: Fika runs the same reset on the other human players in the raid; they are not bots.
+            if (FikaHumanSpawnPatch.SpawningHuman)
+            {
+                return;
+            }
+
             var restored = 0;
             foreach (var item in __instance.Inventory.GetPlayerItems(EPlayerItems.All))
             {
@@ -58,4 +64,41 @@ public sealed class BotCardFirPatch : ModulePatch
             AkulaPlugin.Debug($"bot card FIR: {ex.Message}");
         }
     }
+}
+
+/// <summary>
+/// 1.3.1 (lovedoctor, Fika review): Fika's CoopHandler.SpawnObservedPlayer calls
+/// <c>profile.SetSpawnedInSession(...)</c> for every other player it builds, humans included (its
+/// spawn object says which). BotCardFirPatch took a teammate for a bot and made his looted cards
+/// found in raid on this game's copy of him, so looting his body gave FIR cards he never had.
+/// This marks the call as a human's while that synchronous part of the method runs.
+/// </summary>
+public sealed class FikaHumanSpawnPatch : ModulePatch
+{
+    private static readonly Type CoopHandler = AccessTools.TypeByName("Fika.Core.Main.Components.CoopHandler");
+
+    [ThreadStatic] private static bool _human;
+
+    public static bool SpawningHuman => _human;
+
+    public static bool Available => CoopHandler != null && AccessTools.Method(CoopHandler, "SpawnObservedPlayer") != null;
+
+    protected override MethodBase GetTargetMethod() => AccessTools.Method(CoopHandler, "SpawnObservedPlayer");
+
+    [PatchPrefix]
+    public static void Prefix(object __0)
+    {
+        try
+        {
+            _human = __0 != null && !Traverse.Create(__0).Field("IsAI").GetValue<bool>();
+        }
+        catch
+        {
+            _human = false;
+        }
+    }
+
+    // The reset runs before the method's first await, so it is over once the method returns its task.
+    [PatchFinalizer]
+    public static void Finalizer() => _human = false;
 }

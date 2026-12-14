@@ -11,7 +11,7 @@ using UnityEngine;
 
 namespace Akula.Client;
 
-[BepInPlugin("com.lovedoctor.akula", "lovedoctor-Akula", "1.3.0")]
+[BepInPlugin("com.lovedoctor.akula", "lovedoctor-Akula", "1.3.1")]
 [BepInDependency("com.SPT.core", "4.1.0")]
 [BepInDependency("me.skwizzy.lootingbots", BepInDependency.DependencyFlags.SoftDependency)]
 [BepInDependency("xyz.drakia.bigbrain", BepInDependency.DependencyFlags.SoftDependency)]
@@ -57,6 +57,17 @@ public sealed class AkulaPlugin : BaseUnityPlugin
         _lookAtKey = Config.Bind("Advanced", "Diagnostics: log what I am looking at", new KeyboardShortcut(KeyCode.K, KeyCode.LeftControl, KeyCode.LeftAlt),
             new ConfigDescription("In raid, with Debug logging on: writes every object under the crosshair to the BepInEx log.", null, new ConfigurationManagerAttributes { IsAdvanced = true }));
 
+        // 1.3.1 (lovedoctor): drop the game's cached Akula portrait once after the portrait changes.
+        var portrait = PortraitCache.Refresh(Application.temporaryCachePath, BepInEx.Paths.ConfigPath, out var portraitDetail);
+        if (portrait == PortraitCache.Outcome.Cleared)
+        {
+            Log.LogInfo($"New Akula portrait: removed the cached old one ({portraitDetail}); the game downloads the new one.");
+        }
+        else if (portrait == PortraitCache.Outcome.Failed)
+        {
+            Log.LogWarning($"Could not refresh the cached Akula portrait: {portraitDetail}");
+        }
+
         // 1.2.68 (lovedoctor, release): the playtesting cheats (Invulnerable, Fast movement,
         // All bosses spawn) are removed from the public build.
         Enable(new AtmActionsPatch());
@@ -72,6 +83,10 @@ public sealed class AkulaPlugin : BaseUnityPlugin
         Enable(new CardCellPatch());
         Enable(new TradingCardCellPatch());
         Enable(new BotCardFirPatch());
+        if (FikaHumanSpawnPatch.Available)
+        {
+            Enable(new FikaHumanSpawnPatch());
+        }
         Enable(new Collectors.CollectorSupportsPatch());
         Enable(new RaidStartedPatch());
         Enable(new MenuShownPatch());
@@ -148,6 +163,15 @@ public sealed class AkulaPlugin : BaseUnityPlugin
             catch (Exception ex)
             {
                 Debug($"transit box ensure: {ex.Message}");
+            }
+
+            try
+            {
+                AtmShare.Tick(); // 1.3.1: a Fika raid's ATMs in step with the other players
+            }
+            catch (Exception ex)
+            {
+                Debug($"ATM share: {ex.Message}");
             }
         }
 

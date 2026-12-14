@@ -43,10 +43,14 @@ public static class AtmPower
         Decided.Clear();
         StartedWorking = 0;
 
+        // 1.3.1: in a Fika raid the draw and the machines' state belong to the raid (AtmShare).
+        var shared = AtmShare.RaidKey(location);
+        AtmShare.Begin(shared);
+
         Draw draw = null;
         try
         {
-            var json = await RequestHandler.PostJsonAsync("/akula/atmpower", JsonConvert.SerializeObject(new { location }));
+            var json = await RequestHandler.PostJsonAsync("/akula/atmpower", JsonConvert.SerializeObject(new { location, raid = shared }));
             draw = string.IsNullOrEmpty(json) ? null : JsonConvert.DeserializeObject<Draw>(json);
         }
         catch (Exception ex)
@@ -77,7 +81,15 @@ public static class AtmPower
             return;
         }
 
-        if (Roll(_draw.Seed, atm.Center) >= _draw.Share || !AtmScreen.CanLightUnattended(atm.Machine))
+        var on = Roll(_draw.Seed, atm.Center) < _draw.Share && AtmScreen.CanLightUnattended(atm.Machine);
+        if (AtmShare.Raid != null)
+        {
+            // 1.3.1: in a Fika raid the roll is only this game's word; the raid's list decides (AtmShare.Apply).
+            AtmShare.Propose(atm, on);
+            return;
+        }
+
+        if (!on)
         {
             return;
         }
@@ -90,6 +102,12 @@ public static class AtmPower
             AkulaPlugin.Debug($"ATM '{atm.Machine.name}' at {atm.Center.ToString("F1")} starts working");
         }
     }
+
+    /// <summary>1.3.1: the raid's list already has this machine; it is not rolled again here.</summary>
+    public static void MarkDecided(AkulaAtm atm) => Decided.Add(atm);
+
+    /// <summary>1.3.1: a machine the raid's list started working (AtmShare).</summary>
+    public static void CountStarted() => StartedWorking++;
 
     /// <summary>0..1 from the seed and the machine's spot (to the quarter metre, so float noise never splits players).</summary>
     private static double Roll(int seed, Vector3 center)

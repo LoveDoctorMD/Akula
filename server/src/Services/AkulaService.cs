@@ -438,6 +438,7 @@ public sealed class AkulaService(
             if (items.Any(i => i.Id.ToString() == a.CardId))
             {
                 a.CardMailed = false;
+                a.CardAwaySince = 0;
                 SwitchToEarnedCard(sessionId, items, a);
                 return;
             }
@@ -466,6 +467,18 @@ public sealed class AkulaService(
 
             if (!allowLoss)
             {
+                return;
+            }
+
+            // 1.3.1: in a teammate's hands (or waiting to be found there), not thrown away.
+            if (a.CardAwaySince > 0 || HolderOf(a.CardId, sessionId) != null)
+            {
+                if (a.CardAwaySince == 0)
+                {
+                    a.CardAwaySince = NowUnix();
+                    Debug($"personal card {a.CardId} is with another player: still this account's card");
+                }
+
                 return;
             }
 
@@ -725,6 +738,92 @@ public sealed class AkulaService(
         }
 
         return set;
+    }
+
+    /// <summary>
+    /// 1.3.1: the session of another player whose PMC or scav inventory holds this item, or null.
+    /// Only Fika lets a card move between players, so in plain SPT this is always null.
+    /// </summary>
+    private string? HolderOf(string? itemId, MongoId ownerSession)
+    {
+        if (string.IsNullOrEmpty(itemId))
+        {
+            return null;
+        }
+
+        // Every profile, not only those with an Akula account: a teammate need never have met him.
+        foreach (var (id, profile) in profileHelper.GetProfiles())
+        {
+            if (id.ToString() == ownerSession.ToString())
+            {
+                continue;
+            }
+
+            var pmcItems = profile.CharacterData?.PmcData?.Inventory?.Items;
+            var scavItems = profile.CharacterData?.ScavData?.Inventory?.Items;
+            if (pmcItems?.Any(i => i.Id.ToString() == itemId) == true || scavItems?.Any(i => i.Id.ToString() == itemId) == true)
+            {
+                return id.ToString();
+            }
+        }
+
+        return null;
+    }
+
+    /// <summary>1.3.1: sessions in a raid right now (start seen, end not yet), with when it started.</summary>
+    private readonly Dictionary<string, DateTime> _inRaid = new();
+
+    /// <summary>
+    /// 1.3.1 (lovedoctor, Fika): a personal card away from its owner stays theirs while another player
+    /// holds it, and comes home when it is back in their inventory. Found on nobody once no one
+    /// else is in a raid (dropped and left, or on a teammate who died with it), it is lost.
+    /// </summary>
+    private void ResolveAwayCards()
+    {
+        // A raid whose end never came (a crashed game) stops holding cards back after a while.
+        foreach (var stale in _inRaid.Where(p => DateTime.UtcNow - p.Value > TimeSpan.FromHours(3)).Select(p => p.Key).ToList())
+        {
+            _inRaid.Remove(stale);
+        }
+
+        var changed = new List<MongoId>();
+        foreach (var (id, profile, a) in accounts.All().ToList())
+        {
+            if (a.CardAwaySince == 0)
+            {
+                continue;
+            }
+
+            var pmc = profile.CharacterData?.PmcData;
+            if (a.CardId == null || pmc?.Inventory?.Items == null)
+            {
+                a.CardAwaySince = 0;
+                continue;
+            }
+
+            if (pmc.Inventory.Items.Any(i => i.Id.ToString() == a.CardId))
+            {
+                a.CardAwaySince = 0;
+                Debug($"personal card {a.CardId} is back with its owner, balance {a.Balance} kept");
+                changed.Add(id);
+                continue;
+            }
+
+            if (a.CardMailed || HolderOf(a.CardId, id) != null || _inRaid.Count > 0)
+            {
+                continue; // still in someone's hands, or someone in a raid may yet bring it out
+            }
+
+            Debug($"personal card {a.CardId} was found on nobody after the raids ended: lost");
+            a.CardAwaySince = 0;
+            OnCardLost(id, pmc, a);
+            changed.Add(id);
+        }
+
+        foreach (var id in changed)
+        {
+            _ = Save(id);
+        }
     }
 
     private void RetireCard(AkulaAccount a, bool silent)
@@ -1307,6 +1406,17 @@ public sealed class AkulaService(
                 a.Raid.RepairedAtms.Add(atm);
             }
 
+            // 1.3.1: the others in this Fika raid see (and hear) the machine come on.
+            if (!string.IsNullOrWhiteSpace(request.Raid) && request.Pos is { Length: >= 3 })
+            {
+                if (!_atmRaids.TryGetValue(request.Raid.Trim(), out var shared))
+                {
+                    _atmRaids[request.Raid.Trim()] = shared = new AtmRaid();
+                }
+
+                Merge(shared, new AtmMark { Pos = request.Pos, On = true, Repaired = true, By = sessionId.ToString() });
+            }
+
             AddObjective(pmc, a, "repair", 1);
             AddObjective(pmc, a, "raid_repair", 1);
             if (map == "shoreline")
@@ -1394,14 +1504,17 @@ public sealed class AkulaService(
     private static readonly HashSet<string> LoneAtmMaps = new() { "shoreline" };
 
     /// <summary>Which ATMs start this raid working: a seed the client hashes each machine with.</summary>
-    public AtmPowerResponse AtmPower(string? location)
+    public AtmPowerResponse AtmPower(string? location, string? raid = null)
     {
         lock (_gate)
         {
             var share = Math.Clamp(Config.AtmStartWorking, 0, 1);
-            var key = MapKey(location);
+            // 1.3.1 (lovedoctor, Fika: host and client saw different ATMs working): in a Fika raid the
+            // draw belongs to that raid (its code), not to whoever loads the map within five minutes.
+            // The client sends "location|raid code", so a transit's next map draws again.
+            var key = string.IsNullOrWhiteSpace(raid) ? MapKey(location) : raid.Trim();
             var now = DateTime.UtcNow;
-            if (!_atmDraws.TryGetValue(key, out var draw) || now - draw.At > AtmDrawShared)
+            if (!_atmDraws.TryGetValue(key, out var draw) || (string.IsNullOrWhiteSpace(raid) && now - draw.At > AtmDrawShared))
             {
                 draw = (Random.Shared.Next(1, int.MaxValue), now);
                 _atmDraws[key] = draw;
@@ -1410,8 +1523,112 @@ public sealed class AkulaService(
 
             // 1.2.42 (lovedoctor's sixth playtest): Shoreline has one ATM, and Grid Work asks you to
             // repair it; when it rolled working there was nothing to repair. A lone ATM is always broken.
-            var lone = LoneAtmMaps.Contains(key);
+            var lone = LoneAtmMaps.Contains(MapKey(location));
+            PruneAtmRaids(now);
             return new AtmPowerResponse { Seed = draw.Seed, Share = IsAtmMap(location) && !lone ? share : 0 };
+        }
+    }
+
+    // ----------------------------------------------------------------------------------------
+    // 1.3.1 (lovedoctor, Fika: the client's repairs never showed for the host, and the two saw
+    // different machines working). Each Fika raid (by its raid code) keeps one list of ATM marks.
+    // Every game in it sends what it decided and polls the list; the first word on a machine
+    // wins, so all of them light the same screens, and a repair shows (and sounds) for everyone.
+    // ----------------------------------------------------------------------------------------
+
+    /// <summary>Two marks this close (metres) are the same machine; a machine's copies sit within 0.6 m.</summary>
+    private const float AtmMatchDistance = 0.75f;
+
+    private sealed class AtmRaid
+    {
+        public DateTime At = DateTime.UtcNow;
+        public readonly List<AtmMark> Marks = new();
+    }
+
+    private readonly Dictionary<string, AtmRaid> _atmRaids = new();
+
+    private void PruneAtmRaids(DateTime now)
+    {
+        foreach (var old in _atmRaids.Where(p => now - p.Value.At > TimeSpan.FromHours(6)).Select(p => p.Key).ToList())
+        {
+            _atmRaids.Remove(old);
+        }
+
+        foreach (var old in _atmDraws.Where(p => p.Key.Contains('|') && now - p.Value.At > TimeSpan.FromHours(6)).Select(p => p.Key).ToList())
+        {
+            _atmDraws.Remove(old);
+        }
+    }
+
+    private static bool SameAtm(float[]? a, float[]? b)
+    {
+        if (a == null || b == null || a.Length < 3 || b.Length < 3)
+        {
+            return false;
+        }
+
+        var dx = a[0] - b[0];
+        var dy = a[1] - b[1];
+        var dz = a[2] - b[2];
+        return dx * dx + dy * dy + dz * dz <= AtmMatchDistance * AtmMatchDistance;
+    }
+
+    /// <summary>Adds a mark, or upgrades the machine's mark to repaired. True when the list changed.</summary>
+    private static bool Merge(AtmRaid raid, AtmMark mark)
+    {
+        var existing = raid.Marks.FirstOrDefault(m => SameAtm(m.Pos, mark.Pos));
+        if (existing == null)
+        {
+            raid.Marks.Add(new AtmMark { Pos = mark.Pos, On = mark.On, Repaired = mark.Repaired, By = mark.By });
+            return true;
+        }
+
+        if (mark.Repaired && !existing.On)
+        {
+            existing.On = true;
+            existing.Repaired = true;
+            existing.By = mark.By;
+            return true;
+        }
+
+        return false;
+    }
+
+    public AtmSyncResponse AtmSync(MongoId sessionId, AtmSyncRequest request)
+    {
+        lock (_gate)
+        {
+            if (string.IsNullOrWhiteSpace(request.Raid))
+            {
+                return new AtmSyncResponse();
+            }
+
+            if (!_atmRaids.TryGetValue(request.Raid.Trim(), out var raid))
+            {
+                _atmRaids[request.Raid.Trim()] = raid = new AtmRaid();
+            }
+
+            var added = 0;
+            foreach (var mark in request.Marks ?? new List<AtmMark>())
+            {
+                if (mark?.Pos == null || mark.Pos.Length < 3)
+                {
+                    continue;
+                }
+
+                // A game only proposes whether a machine starts the raid working; repairs come through /akula/repair.
+                if (Merge(raid, new AtmMark { Pos = mark.Pos, On = mark.On }))
+                {
+                    added++;
+                }
+            }
+
+            if (added > 0)
+            {
+                Debug($"ATM sync {request.Raid}: {added} machine(s) decided by {sessionId}, {raid.Marks.Count(m => m.On)} of {raid.Marks.Count} working");
+            }
+
+            return new AtmSyncResponse { Marks = raid.Marks.Select(m => m with { }).ToList() };
         }
     }
 
@@ -1748,6 +1965,8 @@ public sealed class AkulaService(
     {
         lock (_gate)
         {
+            // 1.3.1: every player, Akula account or not: a teammate's card may be on them.
+            _inRaid[sessionId.ToString()] = DateTime.UtcNow;
             var profile = profileHelper.GetFullProfile(sessionId);
             var pmc = profile?.CharacterData?.PmcData;
             if (profile == null || pmc == null)
@@ -1764,6 +1983,12 @@ public sealed class AkulaService(
             // 1.2.52 (lovedoctor, Test 8.5: the game crashed loading the next map after a transit): a
             // transit whose next leg never started leaves InTransit set. A start the client does not
             // send as a transition is a new raid, whatever the last one left behind.
+            // 1.3.1 (lovedoctor, Fika: the client's Streets leg after a Ground Zero transit came as
+            // a new raid). The Fika client sends no transition type, so a start on the map the
+            // transit led to, within 15 minutes of it, continues the raid too.
+            transition = transition || (a.Raid.InTransit
+                && NowUnix() - a.Raid.TransitAt <= 15 * 60
+                && (a.Raid.TransitTo == "" || string.Equals(a.Raid.TransitTo, location, StringComparison.OrdinalIgnoreCase)));
             var continuing = a.Raid.InTransit && transition;
 
             // 1.2.54 (lovedoctor, Test 9: the card put in the transit box on Streets never reached the
@@ -1919,10 +2144,18 @@ public sealed class AkulaService(
     {
         lock (_gate)
         {
+            // 1.3.1: out of the raid (a transit's next leg starts it again). Cards held back while
+            // this player was in the raid are settled once this raid's end is written down.
+            if (!isTransfer)
+            {
+                _inRaid.Remove(sessionId.ToString());
+            }
+
             var pmc = profile.CharacterData?.PmcData;
             var a = accounts.TryGet(profile);
             if (pmc == null || a == null)
             {
+                ResolveAwayCards();
                 return;
             }
 
@@ -1957,6 +2190,8 @@ public sealed class AkulaService(
             if (isTransfer)
             {
                 a.Raid.InTransit = true;
+                a.Raid.TransitTo = request.LocationTransit?.Location ?? "";
+                a.Raid.TransitAt = NowUnix();
                 return;
             }
 
@@ -1987,7 +2222,23 @@ public sealed class AkulaService(
             }
             else if (a.CardId != null && pmc.Inventory?.Items?.Any(i => i.Id.ToString() == a.CardId) != true)
             {
-                OnCardLost(sessionId, pmc, a);
+                // 1.3.1 (lovedoctor, Fika): only a death with the card on the body loses it here. A card
+                // that is simply not on the player (handed to a teammate, or dropped and left) waits:
+                // ResolveAwayCards keeps it theirs while someone holds it, and loses it only once it
+                // turns up on nobody. A downed player revived by Keep Me Alive never reaches this.
+                // Nobody else in a raid and nobody holding it (always so without Fika): lost here and
+                // now, in the same order as before 1.3.1.
+                if ((isDead && raidItems?.Any(i => i.Id.ToString() == a.CardId) == true)
+                    || (_inRaid.Count == 0 && HolderOf(a.CardId, sessionId) == null))
+                {
+                    OnCardLost(sessionId, pmc, a);
+                }
+                else if (a.CardAwaySince == 0)
+                {
+                    a.CardAwaySince = NowUnix();
+                    Debug($"personal card {a.CardId} not on the player at the raid's end ({(isDead ? "died without it" : "came out without it")}): waiting to see who has it, balance {a.Balance} kept");
+                }
+
                 carried = false;
             }
 
@@ -2036,6 +2287,7 @@ public sealed class AkulaService(
 
             CompleteRaid(sessionId, profile, pmc, a, extracted);
             SyncQuestFlags(pmc, a);
+            ResolveAwayCards();
         }
     }
 
@@ -2044,11 +2296,21 @@ public sealed class AkulaService(
     {
         lock (_gate)
         {
+            if (!isTransfer)
+            {
+                _inRaid.Remove(sessionId.ToString()); // 1.3.1, as in OnPmcRaidEnd
+            }
+
             var profile = profileHelper.GetFullProfile(sessionId);
             var pmc = profile?.CharacterData?.PmcData;
             var a = accounts.TryGet(profile);
             if (profile == null || pmc == null || a == null)
             {
+                if (!isTransfer)
+                {
+                    ResolveAwayCards();
+                }
+
                 return;
             }
 
@@ -2064,6 +2326,8 @@ public sealed class AkulaService(
             if (isTransfer)
             {
                 a.Raid.InTransit = true;
+                a.Raid.TransitTo = request.LocationTransit?.Location ?? "";
+                a.Raid.TransitAt = NowUnix();
                 return;
             }
 
@@ -2078,6 +2342,7 @@ public sealed class AkulaService(
             }
 
             CompleteRaid(sessionId, profile, pmc, a, !died);
+            ResolveAwayCards();
         }
     }
 
@@ -3294,6 +3559,8 @@ public sealed class AkulaService(
             var a = accounts.Get(profile);
             if (!inRaid)
             {
+                // 1.3.1: a card handed back between raids (or thrown away by whoever held it) is settled here.
+                ResolveAwayCards();
                 SyncPersonalCard(sessionId, pmc, a, allowLoss: true);
                 AdoptStashCards(sessionId, a, pmc, matchOrphans: false);
                 // Out of raid but not between the two halves of a transit: the stash is all there is.

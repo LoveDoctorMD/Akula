@@ -427,11 +427,11 @@ public static class AkulaState
         }
     }
 
-    public static async Task<RepairResult> Repair(string location, string atm)
+    public static async Task<RepairResult> Repair(string location, string atm, string raid = null, float[] pos = null)
     {
         try
         {
-            var json = await RequestHandler.PostJsonAsync("/akula/repair", JsonConvert.SerializeObject(new { location, atm }));
+            var json = await RequestHandler.PostJsonAsync("/akula/repair", JsonConvert.SerializeObject(new { location, atm, raid, pos }));
             return string.IsNullOrEmpty(json) ? new RepairResult() : JsonConvert.DeserializeObject<RepairResult>(json);
         }
         catch (Exception ex)

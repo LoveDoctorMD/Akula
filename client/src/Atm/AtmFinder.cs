@@ -60,6 +60,7 @@ public static class AtmFinder
         Found = 0;
         FoundLit = 0;
         Hooked.Clear();
+        _world = Comfort.Common.Singleton<EFT.GameWorld>.Instance;
         // 1.2.42 (lovedoctor's sixth playtest: a hitch at spawn): one scene per frame was still a whole
         // map's tree in one frame on Streets. The walk now stops for a frame every 3 ms of work.
         var clock = System.Diagnostics.Stopwatch.StartNew();
@@ -113,6 +114,9 @@ public static class AtmFinder
 
     private static bool _listening;
 
+    /// <summary>The raid world the last scan ran in.</summary>
+    private static EFT.GameWorld _world;
+
     /// <summary>
     /// Maps stream parts of themselves in as the player moves (Streets' light scenes carry the
     /// glowing screens). A scene that arrives mid-raid is walked too, so its copies join their
@@ -122,7 +126,12 @@ public static class AtmFinder
     {
         try
         {
-            if (Hooked.Count == 0 || !Comfort.Common.Singleton<EFT.GameWorld>.Instantiated)
+            // 1.3.1 (lovedoctor, Fika: after a transit to Streets no repair was shared): the next map
+            // streams in before its raid starts, while the last raid's world is still up. Hooked then,
+            // its machines were lit by the last raid's draw and skipped by the new raid's scan, which
+            // left this raid with none. Only scenes of the world that was scanned are walked now.
+            if (_world == null || !Comfort.Common.Singleton<EFT.GameWorld>.Instantiated
+                || Comfort.Common.Singleton<EFT.GameWorld>.Instance != _world)
             {
                 return;
             }

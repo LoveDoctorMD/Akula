@@ -43,6 +43,38 @@ public record RepairRequest : IRequestData
     [JsonPropertyName("location")] public string? Location { get; set; }
 
     [JsonPropertyName("atm")] public string? Atm { get; set; }
+
+    /// <summary>1.3.1: the Fika raid (raid code) the repair happened in, so the others in it see it; null outside Fika.</summary>
+    [JsonPropertyName("raid")] public string? Raid { get; set; }
+
+    /// <summary>1.3.1: the machine's centre, for the others in the raid to find it.</summary>
+    [JsonPropertyName("pos")] public float[]? Pos { get; set; }
+}
+
+/// <summary>
+/// 1.3.1: one ATM's state in a shared (Fika) raid. The first word on a machine wins: whether it started
+/// the raid working, and later its repair.
+/// </summary>
+public record AtmMark
+{
+    [JsonPropertyName("pos")] public float[] Pos { get; set; } = new float[3];
+    [JsonPropertyName("on")] public bool On { get; set; }
+    /// <summary>Repaired by a player (screen and sound), not one that started the raid working.</summary>
+    [JsonPropertyName("repaired")] public bool Repaired { get; set; }
+    /// <summary>Who repaired it (session id), so their own game does not play it twice.</summary>
+    [JsonPropertyName("by")] public string? By { get; set; }
+}
+
+/// <summary>POST /akula/atmsync, in a Fika raid every few seconds: this game's decisions in, the raid's out.</summary>
+public record AtmSyncRequest : IRequestData
+{
+    [JsonPropertyName("raid")] public string? Raid { get; set; }
+    [JsonPropertyName("marks")] public List<AtmMark>? Marks { get; set; }
+}
+
+public record AtmSyncResponse
+{
+    [JsonPropertyName("marks")] public List<AtmMark> Marks { get; set; } = new();
 }
 
 public record RepairResponse
@@ -59,6 +91,9 @@ public record RepairResponse
 public record AtmPowerRequest : IRequestData
 {
     [JsonPropertyName("location")] public string? Location { get; set; }
+
+    /// <summary>1.3.1: "location|Fika raid code"; everyone in that raid gets one draw. Null outside Fika.</summary>
+    [JsonPropertyName("raid")] public string? Raid { get; set; }
 }
 
 public record AtmPowerResponse

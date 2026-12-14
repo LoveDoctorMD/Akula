@@ -87,7 +87,7 @@ public static class AtmRepair
             AtmSounds.Granted(AtmSwipe.SoundPoint(atm));
             NotificationManager.DisplayMessageNotification("akula_atm_repaired".Localized(),
                 ENotificationDurationType.Default, ENotificationIconType.Default);
-            Report(AtmKey(atm));
+            Report(AtmKey(atm), AtmShare.Pos(atm.Center));
         }
         catch (Exception ex)
         {
@@ -136,9 +136,10 @@ public static class AtmRepair
     public static string AtmKey(AkulaAtm atm) =>
         atm == null ? "" : $"{UnityEngine.Mathf.RoundToInt(atm.Center.x)},{UnityEngine.Mathf.RoundToInt(atm.Center.y)},{UnityEngine.Mathf.RoundToInt(atm.Center.z)}";
 
-    private static async void Report(string atmKey)
+    private static async void Report(string atmKey, float[] pos)
     {
-        var result = await AkulaState.Repair(Singleton<GameWorld>.Instance?.LocationId, atmKey);
+        // 1.3.1: with the Fika raid and the machine's position, so the others in the raid see it come on.
+        var result = await AkulaState.Repair(Singleton<GameWorld>.Instance?.LocationId, atmKey, AtmShare.Raid, pos);
         AkulaPlugin.Debug($"ATM repair reported: {result?.Result} ({result?.Repairs} this raid, {result?.Maps} maps)");
         _ = AkulaState.Refresh(true);
     }

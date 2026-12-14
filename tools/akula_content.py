@@ -537,7 +537,7 @@ TASKS = [
          objectives=[[("raid_repair", 1), ("swipe_repaired", 1), ("survive",)], ("wash", 200_000)],
          description=(
              "You have learned the alphabet. Now a sentence. In one raid, wake one of my dead machines, swipe "
-             "a card at that same machine, and walk out with your account card. Then wash two hundred thousand "
+             "a card you looted at that same machine, and walk out with your account card. Then wash two hundred thousand "
              "through me. Do that and I will move you out of the shallows. Hammerhead. A real card, for a "
              "client who can find the deep end without being thrown in."),
          started="Repair it, use it, leave. In that order, in one raid.",
@@ -593,7 +593,7 @@ TASKS = [
     dict(key="deep_pockets", band=2, lane="money", level=15, name="Deep Pockets", rep=0.04, roubles=300_000, icon="easy1",
          objectives=[("swipe_amount", 2_000_000)],
          description=(
-             "Your card has a limit. Every card does, except mine. Swipe two million roubles into your account. "
+             "Your card has a limit. Every card does, except mine. Swipe two million roubles into your account from cards you loot. "
              "Wash as you go, or you will run out of room long before the city runs out of money."),
          started="Two million. Mind your capacity.",
          success="A full card is a happy card. A bigger card is a happier one."),
@@ -601,7 +601,7 @@ TASKS = [
          objectives=[("swipe_survive", 2, 1)],
          description=(
              "One lucky swipe is a story. Two is a habit, and habits are what I lend against. In two "
-             "separate raids, swipe a card at one of my machines and walk out alive with your own card "
+             "separate raids, swipe a card you looted at one of my machines and walk out alive with your own card "
              "on you. Which machines is your problem."),
          started="Two raids. Two machines. Two extracts.",
          success="A route. Every serious client of mine has one."),
@@ -636,7 +636,7 @@ TASKS = [
          description=(
              "Tiger cards are not handed out. They are taken from the water by people who can hold their "
              "breath. Borrow half a million from me. Then, in one raid, repair my machines on two different "
-             "maps, swipe three cards and extract with a million on your account card. What you already carry on it counts. Bring me "
+             "maps, swipe three cards you looted and extract with a million on your account card. What you already carry on it counts. Bring me "
              "a Hammerhead card and a Tiger card. And close the loan. Fail any part and the deep keeps you."),
          started="Borrow first. Then the raid. Then the plastic. Then my money back.",
          success=("You surfaced. Your Tiger card. Collect it with your reward; your Hammerhead account is "
@@ -718,7 +718,7 @@ TASKS = [
          objectives=[("swipe_survive", 1, 3)],
          description=(
              "Every swipe means walking up to a lit machine in the open, with your back to the street. In a "
-             "single raid, swipe three cards. Then leave with your account card on you."),
+             "single raid, swipe three cards you looted. Then leave with your account card on you."),
          started="Three cards, one raid. Count the machines you walk up to.",
          success="You lived. Most people think the money is the hard part."),
     dict(key="grid_work", band=3, lane="field", level=20, name="Grid Work", rep=0.07, roubles=300_000, icon="small",
@@ -735,14 +735,14 @@ TASKS = [
     dict(key="same_machine", band=3, lane="field", level=23, name="Same Machine", rep=0.07, roubles=400_000, icon="easy2",
          objectives=[[("raid_repair", 2), ("swipe_repaired", 2), ("survive",)]],
          description=(
-             "In one raid, repair two of my machines and swipe a card at each of them. The machine you woke "
+             "In one raid, repair two of my machines and swipe a card you looted at each of them. The machine you woke "
              "is the machine you use. Then extract with your card."),
          started="Two machines. Wake them, use them, leave.",
          success="Two machines that know your face. Do not let that go to your head."),
     dict(key="crossing", band=3, lane="field", level=26, name="Crossing", rep=0.08, roubles=400_000, icon="easy1",
          objectives=[[("swipe_maps", 2), ("survive",)]],
          description=(
-             "Swipe a card on one map, take a transit, and swipe another on the next. One raid, two maps, "
+             "Swipe a looted card on one map, take a transit, and swipe another on the next. One raid, two maps, "
              "and your card through the final extract."),
          started="Swipe, transit, swipe, extract.",
          success="The border between two maps means nothing to my network. Now it means nothing to you."),
@@ -750,7 +750,7 @@ TASKS = [
          ordered=True, objectives=[("borrow", 300_000), [("raid_repair", 3), ("raid_swipe", 3), ("survive",)], ("repay",)],
          description=(
              "Borrow at least three hundred thousand. With that debt over your head, repair three of my "
-             "machines and swipe three cards in a single raid, and extract with your card. Then repay."),
+             "machines and swipe three cards you looted, all in a single raid, and extract with your card. Then repay."),
          started="Debt first. Then work. Then pay.",
          success="You worked off a debt in the field. My father would have liked you. He did not like anyone."),
     dict(key="apex", band=3, lane="card", level=32, name="Apex", rep=0.29, roubles=1_500_000, icon="blood",
@@ -761,7 +761,7 @@ TASKS = [
                      ("repay_ontime",)],
          description=(
              "Great White is not a card. It is a reputation. Borrow a million and a half. In one raid, repair "
-             "my machines on three maps, swipe five cards and extract with four and a half million on your account card. "
+             "my machines on three maps, swipe five cards you looted and extract with four and a half million on your account card. "
              "Bring me two Tiger cards and a Great White. Then repay before the loan comes due. All of it."),
          started="One loan, one raid, three cards, one deadline.",
          success=("The apex. Your Great White card. Collect it with your reward; your Tiger account is closed "
@@ -842,7 +842,7 @@ TASKS = [
     dict(key="full_swipe", band=4, lane="field", level=33, name="Full Swipe", rep=0.11, roubles=1_000_000, icon="easy2",
          objectives=[("swipe_survive", 1, 4)],
          description=(
-             "Four swipes. One raid. Four trips to my machines with endgame money on your card while it "
+             "Four swipes of cards you looted. One raid. Four trips to my machines with endgame money on your card while it "
              "happens. Then extract with the card on you. This is not a lesson. It is an exam."),
          started="Four cards, one raid, one extract.",
          success="Four machines in the open and you still came home. I am almost impressed."),
@@ -856,7 +856,7 @@ TASKS = [
     dict(key="circuit", band=4, lane="field", level=39, name="Circuit", rep=0.13, roubles=1_200_000, icon="easy2",
          objectives=[[("repair_maps", 3), ("swipe_repaired", 3), ("survive",)]],
          description=(
-             "Three maps, one raid. On each map, repair one of my machines and swipe a card at it. Then extract "
+             "Three maps, one raid. On each map, repair one of my machines and swipe a card you looted at it. Then extract "
              "with your card from the last of them."),
          started="Repair and swipe on three maps. One raid.",
          success="A closed circuit. Current flows. Money flows. You flow."),
@@ -864,13 +864,13 @@ TASKS = [
          objectives=[[("swipe_maps", 4), ("survive",)]],
          description=(
              "Every map where I keep machines: Interchange, the Streets, Ground Zero and the Shoreline. Swipe "
-             "a card on each of them in a single raid, using transits, and extract with your card."),
+             "a looted card on each of them in a single raid, using transits, and extract with your card."),
          started="Four maps, four swipes, one raid.",
          success="The grand tour. Few have taken it. Fewer have come back to tell me about it."),
     dict(key="night_bank", band=4, lane="field", level=45, name="Night Bank", rep=0.15, roubles=2_000_000, icon="debtor",
          ordered=True, objectives=[("borrow", 3_000_000), [("raid_repair", 3), ("raid_swipe", 4), ("extract_balance", 6_000_000)], ("repay",)],
          description=(
-             "Borrow three million. Then, in one raid, repair three machines, swipe four cards and extract with "
+             "Borrow three million. Then, in one raid, repair three machines, swipe four cards you looted and extract with "
              "six million on your card. Then repay. A bank that never closes needs a client who never sleeps."),
          started="Borrow, then the night shift, then pay.",
          success="The night bank is open, and you are its best customer."),
@@ -1034,8 +1034,8 @@ REPEATABLES = [
     # 1.2.31 sizes; the repair weekly wants 3 repairs on each of 3 maps.
     dict(key="w_route", kind="weekly", cat="route", min=1, max=5, name="Keep the Network Running", roubles=250_000,
          objectives=[("repair_maps", 2), ("swipe_maps", 2), ("repair", 6)],
-         description=("Use the transits: in one raid, repair an ATM on each of two maps; in one raid, swipe a card looted "
-                      "there on two maps. Over the week, six repairs in all.")),
+         description=("Use the transits: in one raid, repair an ATM on each of two maps; in one raid, swipe looted cards "
+                      "at ATMs on two maps. Over the week, six repairs in all.")),
     dict(key="w_field_service", kind="weekly", cat="field", min=1, max=5, name="Repair 3 ATMs on Each of 3 Maps", roubles=200_000,
          objectives=[("repair_maps_total", 3, 3)],
          description=("Three of my machines on each of three different maps, repaired this week. Shoreline has only "
@@ -1398,11 +1398,11 @@ UI = {
 CONDITION_TEXT = {
     "handover_fir":  "Hand over {count} found in raid {item}",
     "handover":      "Hand over {count} {item}",
-    "swipe_survive_1":  "In one raid, swipe a card looted there and extract with your account card",
-    "swipe_survive_n":  "In {raids} separate raids, swipe a card looted there and extract with your account card",
-    "swipe_survive_many": "In one raid, swipe {per_raid} cards looted there and extract with your account card",
-    "wash":          "Launder {n} roubles swiped from cards looted in raid while this task is active",
-    "swipe_amount":  "Swipe {n} roubles at ATMs from cards looted in the same raid",
+    "swipe_survive_1":  "In one raid, loot a card, swipe it and extract with your account card. Stash cards don't count",
+    "swipe_survive_n":  "Do this in {raids} separate raids: loot a card, swipe it and extract with your account card. Stash cards don't count",
+    "swipe_survive_many": "In one raid, loot {per_raid} cards, swipe them and extract with your account card. Stash cards don't count",
+    "wash":          "Launder {n} roubles swiped from cards looted in the same raid while this task is active. Stash cards don't count",
+    "swipe_amount":  "Swipe {n} roubles at ATMs from cards looted in the same raid. Stash cards don't count",
     "loan_borrow":   "Borrow at least {n} roubles from Akula",
     "loan_raid":     "Complete a raid with that loan outstanding",
     "loan_repaid":   "Repay the loan in full",
@@ -1416,10 +1416,10 @@ CONDITION_TEXT = {
     "repair_shoreline": "Repair the only ATM on Shoreline",
     "raid_repair":   "Repair {n} broken ATMs",
     "raid_repair_1": "Repair 1 broken ATM",
-    "raid_swipe":    "Swipe {n} cards looted in the raid",
-    "swipe_maps":    "Swipe a card looted there on {n} different maps (use transits)",
-    "swipe_repaired": "Swipe a card looted there at {n} ATMs you repaired",
-    "swipe_repaired_1": "Swipe a card looted there at the ATM you repaired",
+    "raid_swipe":    "Swipe {n} cards looted in the raid. Stash cards don't count",
+    "swipe_maps":    "Swipe looted cards at ATMs on {n} different maps. Use transits. Stash cards don't count",
+    "swipe_repaired": "Swipe looted cards at {n} ATMs you repaired. Stash cards don't count",
+    "swipe_repaired_1": "Swipe a looted card at the ATM you repaired. Stash cards don't count",
     "survive":       "Extract with your account card",
     "survive_nocard": "Survive and extract",
     "raid_prefix":   "In one raid, ",
